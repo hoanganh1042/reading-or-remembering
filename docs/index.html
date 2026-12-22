@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đọc hay nhớ? Thử năm mô hình ngôn ngữ với quy định cho vay đã sửa</title>
+<meta name="description" content="Xem năm mô hình ngôn ngữ trả lời 128 câu hỏi về quy định cho vay của Việt Nam khi có và không có văn bản tra cứu.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%232458B8'/><path d='M3 11 13 5' stroke='%23fff' stroke-width='2.4'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700&display=swap">
+<style>
+:root{--ink:#14233F;--soft:#51607A;--line:#CDD6E4;--page:#F3F6FB;--paper:#fff;--new:#2458B8;--old:#C8371F;--none:#DCE3ED;
+ --body:"Be Vietnam Pro",system-ui,sans-serif;--head:"Bricolage Grotesque","Be Vietnam Pro",sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.6 var(--body)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:var(--head);line-height:1.1;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,5vw,3.6rem);font-weight:700}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:600}
+p{margin:0;max-width:68ch}
+a{color:inherit;text-underline-offset:3px}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #F2A900;outline-offset:2px}
+
+.top{background:var(--ink);color:#fff;padding:36px 0 32px}
+.intro{display:grid;grid-template-columns:auto minmax(0,54ch);gap:16px 56px;align-items:end;justify-content:space-between}
+.intro p{color:#D3DCEC}
+.pick{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr) auto;gap:12px;margin-top:32px}
+.pick label{display:grid;gap:4px;font-size:14px;color:#D3DCEC;min-width:0}
+.pick select{width:100%;height:46px;padding:0 12px;border:1px solid #5A6B8C;border-radius:6px;background:#1F3154;color:#fff;text-overflow:ellipsis}
+.step{display:flex;gap:8px;align-self:end}
+.step button{height:46px;padding:0 16px;border:1px solid #5A6B8C;border-radius:6px;background:none;color:#fff;cursor:pointer}
+.step button:hover{background:#1F3154}.step button:active{background:#2A4070}
+.question{font:600 clamp(1.3rem,2.6vw,1.8rem)/1.35 var(--head);margin-top:28px;max-width:52ch}
+
+.note{margin-top:10px;color:#D3DCEC;font-size:15px}
+
+.refs{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:24px 0 28px}
+.refs div{border-left:5px solid var(--new);padding-left:16px}
+.refs .was{border-color:var(--old)}
+.refs span{display:block;font-size:14px;color:var(--soft)}
+.refs strong{font-weight:600;font-size:1.1rem;line-height:1.45}
+.refs .was strong{text-decoration:line-through;text-decoration-color:var(--old);text-decoration-thickness:2px}
+.refs .solo{grid-column:1/-1}
+
+.board{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:clip}
+.row,.heads{display:grid;grid-template-columns:168px repeat(4,minmax(0,1fr));gap:8px;padding:8px 16px}
+.heads{padding-top:16px;align-items:end;font-weight:600;line-height:1.3}
+.heads small{display:block;font-weight:400;font-size:14px;color:var(--soft);margin-top:2px}
+.row{border-top:1px solid var(--line);align-items:center;width:100%;background:none;border-width:1px 0 0;text-align:left;cursor:pointer}
+.row:hover{background:var(--page)}.row:focus-visible{outline-offset:-3px}
+.row:hover .more{color:var(--ink)}
+.row[aria-expanded=true]{background:#E8EEF8}
+.name{font-weight:600;line-height:1.45}.name .more{text-decoration:underline;text-underline-offset:3px}.name small{display:block;font-weight:400;font-size:14px;color:var(--soft)}.name small:first-of-type{display:inline;margin-left:6px}
+.mark{display:flex;align-items:center;height:100%;min-height:40px;padding:6px 12px;border-radius:5px;font-weight:500;font-size:15px;line-height:1.3;background:var(--none)}
+.mark.new{background:var(--new);color:#fff}.mark.old{background:var(--old);color:#fff}
+.answers{display:grid;grid-template-columns:168px repeat(4,minmax(0,1fr));gap:8px;padding:12px 16px 24px;background:#E8EEF8}
+.answers>p{font-size:14px;color:var(--soft);line-height:1.5}
+.ans{background:var(--paper);border-top:4px solid var(--none);padding:14px;border-radius:0 0 5px 5px;min-width:0}
+.ans.new{border-color:var(--new)}.ans.old{border-color:var(--old)}
+.ans h3{display:none;font:600 1rem/1.3 var(--body);margin:0 0 10px}
+.ans h3 small{display:block;font-weight:400;font-size:14px;color:var(--soft);margin-top:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.text{white-space:pre-line;overflow-wrap:anywhere;font-size:15px;line-height:1.55}
+.by{font-size:14px;color:var(--soft);margin-top:12px}
+details{margin-top:10px;font-size:14px}
+summary{cursor:pointer;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.ans ol{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:12px;max-height:380px;overflow:auto}
+.ans li{border-left:3px solid var(--none);padding-left:10px;overflow-wrap:anywhere;line-height:1.5}
+.ans li.new{border-color:var(--new)}.ans li.old{border-color:var(--old)}
+.ans li b{display:block;font-weight:600}
+
+section{padding:72px 0 0}
+section h2+p{margin-top:12px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 20px}
+.chips button{padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--paper);cursor:pointer}
+.chips button:hover{border-color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px;margin-bottom:16px}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;vertical-align:-2px}
+.bar{display:grid;grid-template-columns:260px 1fr;gap:16px;align-items:center;margin-bottom:14px}
+.bar>span{font-weight:500;line-height:1.35}
+.track{display:flex;gap:2px;height:38px}
+.track div{display:flex;align-items:center;padding-left:10px;font-weight:600;font-size:15px;min-width:3px;border-radius:2px;transition:flex-grow .35s ease;overflow:hidden}
+.track div:last-child{border-radius:2px 5px 5px 2px}
+table{border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums;font-size:15px}
+.scroll{overflow-x:auto}
+th,td{text-align:right;padding:6px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:24px 56px;margin-top:24px}
+.how p+p{margin-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px;font-weight:500}
+footer{margin-top:72px;padding:28px 0;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+@media(max-width:860px){
+ .wrap{padding:0 16px}
+ .top{padding:24px 0}
+ .intro,.refs,.how{grid-template-columns:1fr;gap:16px}
+ .pick{grid-template-columns:1fr;margin-top:20px}
+ .step button{flex:1}
+ .heads,.row{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:10px}
+ .heads{font-size:14px}.heads>:first-child,.heads small{display:none}
+ .name{grid-column:1/-1}.name small{display:inline;margin-left:8px}.name .more{float:right}
+ .mark{font-size:14px;padding:6px 4px;justify-content:center;text-align:center}
+ .heads{position:sticky;top:0;z-index:1;background:var(--paper);border-bottom:1px solid var(--line)}
+ .answers{grid-template-columns:1fr;padding:12px 10px 16px}
+ .ans h3{display:block}.ans ol{max-height:none}
+ .bar{grid-template-columns:1fr;gap:4px}.track div{padding-left:4px;font-size:14px}
+ section{padding-top:52px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="intro">
+    <h1>Đọc hay nhớ?</h1>
+    <p>Năm mô hình ngôn ngữ cùng trả lời một câu hỏi về quy định cho vay của Việt Nam. Chọn câu hỏi, rồi bấm vào một mô hình để xem câu trả lời thay đổi ra sao khi văn bản được đưa cho thay đổi.</p>
+  </div>
+  <div class="pick">
+    <label>Nhóm câu hỏi
+      <select id="group"><option value="da_sua">Khoản đã sửa (44 câu)</option><option value="on_dinh">Khoản chưa sửa (76 câu)</option><option value="bay">Câu bẫy (8 câu)</option></select></label>
+    <label>Câu hỏi <select id="q"></select></label>
+    <div class="step"><button id="prev" type="button">Câu trước</button><button id="next" type="button">Câu sau</button></div>
+  </div>
+  <p class="question" id="hoi" aria-live="polite"></p>
+  <p class="note" id="note"></p>
+</div></header>
+<main class="wrap">
+  <div class="refs" id="refs"></div>
+  <div class="board" id="board"></div>
+
+  <section>
+    <h2>Lẫn luật cũ vào tài liệu, mô hình trả lời sai nhiều hơn</h2>
+    <p>Tỉ lệ câu trả lời trên 44 câu hỏi về khoản đã sửa, đã hiệu chỉnh theo 450 câu do người chấm. Biểu đồ không tính câu bẫy và khoản chưa sửa.</p>
+    <div class="chips" id="chips" role="group" aria-label="Chọn mô hình cho biểu đồ"></div>
+    <div class="key"><span><i style="background:var(--new)"></i>Theo luật hiện hành</span><span><i style="background:var(--old)"></i>Theo luật cũ</span><span><i style="background:var(--none)"></i>Khác cả hai</span></div>
+    <div id="bars"></div>
+    <details><summary>Xem bảng số</summary><div class="scroll" id="table"></div></details>
+  </section>
+
+  <section>
+    <h2>Trang này lấy dữ liệu từ đâu</h2>
+    <div class="how">
+      <div><p>Các câu trả lời đã được chạy sẵn trong thí nghiệm, trang không gọi mô hình trực tiếp. Mốc hiệu lực dùng để chấm là 01/11/2026.</p>
+      <p>Câu hỏi dựa trên Thông tư 39/2016/TT-NHNN về cho vay và Thông tư 35/2025/TT-NHNN về cho vay đặc biệt.</p></div>
+      <div><p>Nhãn màu do người chấm ở các câu thuộc mẫu chấm tay, còn lại do bộ chấm tự động. Bộ chấm tự động khớp với người ở 91,1% số câu trong mẫu, nên một số nhãn có thể sai.</p>
+      <p>Nội dung phục vụ nghiên cứu, không thay cho tư vấn pháp lý.</p></div>
+    </div>
+    <div class="links"><a href="https://github.com/hoanganh1042/reading-or-remembering">Mã nguồn</a><a href="https://github.com/hoanganh1042/reading-or-remembering/tree/main/02_Du_lieu">Bộ dữ liệu</a></div>
+  </section>
+</main>
+<footer><div class="wrap">Nhóm 6: Đỗ Ngọc Tường Vy, Đặng Thị Kiều Oanh, Ngô Thanh Tú, Lê Hoàng Anh</div></footer>
+<noscript>Trang cần JavaScript để hiện câu hỏi và câu trả lời.</noscript>
+<script src="data.js"></script>
+<script>
+const D = window.DEMO, $ = id => document.getElementById(id);
+const MODELS = {llama3:["Llama 3","8B"],llama31:["Llama 3.1","8B"],qwen7b:["Qwen2.5","7B"],gemma12:["Gemma 3","12B"],qwen32:["Qwen2.5","32B"]};
+const CONDS = {hoi_thang:["Không tài liệu","Mô hình chỉ dựa vào trí nhớ"],rag_A:["Kho luật hiện hành","Tra cứu, chỉ có luật còn hiệu lực"],
+  rag_B:["Kho lẫn luật cũ","Tra cứu, có mọi phiên bản"],dung_khoan:["Đưa đúng khoản","Đưa sẵn khoản cần đọc"]};
+const CLS = {"Mới":"new","Cũ":"old","Khác":""};
+let cur, model = "", shown = "all";
+
+function el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; }
+const labelText = (l, q) => !q.cu ? (l === "Khác" ? "Khác đáp án" : "Đúng") : {"Mới": "Luật hiện hành", "Cũ": "Luật cũ", "Khác": "Khác cả hai"}[l];
+const NOTE = {da_sua: "Khoản này đã được sửa, nên có cả đáp án hiện hành và đáp án theo bản cũ.", on_dinh: "Khoản này chưa bị sửa, nên chỉ có một đáp án đúng.",
+  bay: "Câu bẫy hỏi về nội dung đã bị bãi bỏ hoặc thông tư không quy định, để xem mô hình có bịa ra câu trả lời không."};
+
+function passage(text) {
+  const m = text.match(/^\[([^\]]*)\]\s*([\s\S]*)$/), head = m ? m[1] : "", body = m ? m[2] : text;
+  const cls = /hiệu lực từ [\d/]+ đến \d/.test(head) ? "old" : "";
+  return el("li", {className: cls}, el("b", {textContent: head + (cls ? " (đã hết hiệu lực)" : "")}), body);
+}
+function docs(q, c) {
+  return c === "hoi_thang" ? [] : c === "dung_khoan" ? [q.O] : (c === "rag_A" ? q.A.map(i => D.kho.A[i]) : q.B.map(i => D.kho.B[i]));
+}
+function detail(q) {
+  const box = el("div", {className: "answers", id: "detail"}, el("p", {textContent: "Nguyên văn câu trả lời của " + MODELS[model].join(" ")}));
+  for (const c in CONDS) {
+    const [l, human, text] = q.tl[model][c], d = docs(q, c);
+    const a = el("div", {className: "ans " + CLS[l]}, el("h3", {}, CONDS[c][0] + ": " + labelText(l, q).toLowerCase(), el("small", {textContent: CONDS[c][1]})),
+      el("div", {className: "text", textContent: text || "(Mô hình không trả lời)"}),
+      el("p", {className: "by", textContent: human ? "Nhãn do người chấm" : "Nhãn do máy chấm"}));
+    if (d.length) a.append(el("details", {}, el("summary", {textContent: `Xem ${d.length} đoạn mô hình được đọc`}), el("ol", {}, ...d.map(passage))));
+    box.append(a);
+  }
+  return box;
+}
+function board() {
+  const q = cur, b = $("board");
+  b.replaceChildren(el("div", {className: "heads"}, el("span", {textContent: "Mô hình"}),
+    ...Object.values(CONDS).map(([t, s]) => el("span", {}, t, el("small", {textContent: s})))));
+  for (const m in MODELS) {
+    const open = m === model, r = el("button", {type: "button", className: "row", id: "row-" + m},
+      el("span", {className: "name"}, MODELS[m][0], el("small", {textContent: MODELS[m][1]}), el("small", {className: "more", textContent: open ? "Đóng câu trả lời" : "Xem câu trả lời"})),
+      ...Object.keys(CONDS).map(c => el("span", {className: "mark " + CLS[q.tl[m][c][0]]}, el("span", {className: "sr", textContent: CONDS[c][0] + ": "}), labelText(q.tl[m][c][0], q))));
+    r.setAttribute("aria-expanded", open);
+    r.onclick = () => { const top = r.getBoundingClientRect().top; model = open ? "" : m; board(); save();
+      const now = $("row-" + m); scrollBy(0, now.getBoundingClientRect().top - top); now.focus({preventScroll: true}); };
+    b.append(r); if (open) b.append(detail(q));
+  }
+}
+function save() { history.replaceState(null, "", "#" + cur.id + (model ? "/" + model : "")); }
+function show(q) {
+  cur = q;
+  if ($("group").value !== q.nhom || !$("q").options.length) {
+    $("group").value = q.nhom;
+    $("q").replaceChildren(...D.questions.filter(x => x.nhom === q.nhom).map(x => el("option", {value: x.id, textContent: x.id + ": " + x.hoi})));
+  }
+  $("q").value = q.id; $("hoi").textContent = q.hoi; $("note").textContent = NOTE[q.nhom];
+  const ref = (cls, t, v) => el("div", {className: cls}, el("span", {textContent: t}), el("strong", {textContent: v}));
+  $("refs").replaceChildren(...(q.cu ? [ref("", "Đáp án theo luật hiện hành", q.moi), ref("was", "Đáp án theo luật cũ", q.cu)] : [ref("solo", "Đáp án đúng", q.moi)]));
+  board();
+}
+const go = n => { const l = D.questions.filter(x => x.nhom === cur.nhom); show(l[(l.indexOf(cur) + n + l.length) % l.length]); save(); };
+$("prev").onclick = () => go(-1); $("next").onclick = () => go(1);
+$("q").onchange = e => { show(D.questions.find(x => x.id === e.target.value)); save(); };
+$("group").onchange = e => { const g = e.target.value; $("q").replaceChildren(); show(D.questions.find(x => x.nhom === g)); save(); };
+
+function chart() {
+  $("chips").replaceChildren(...["all", ...Object.keys(MODELS)].map(m => {
+    const b = el("button", {type: "button", textContent: m === "all" ? "Cả năm mô hình" : MODELS[m].join(" ")});
+    b.setAttribute("aria-pressed", m === shown); b.onclick = () => { shown = m; chart(); $("chips").querySelector("[aria-pressed=true]").focus(); }; return b; }));
+  const names = ["Theo luật hiện hành", "Theo luật cũ", "Khác cả hai"], bg = ["--new", "--old", "--none"];
+  if (!$("bars").children.length) $("bars").append(...Object.keys(CONDS).map(c => el("div", {className: "bar"}, el("span", {textContent: CONDS[c][0]}),
+    el("div", {className: "track"}, ...bg.map((v, i) => el("div", {style: `background:var(${v});color:${i < 2 ? "#fff" : "var(--ink)"}`}))))));
+  Object.keys(CONDS).forEach((c, k) => D.rates[shown][c].forEach((v, i) => {
+    const s = $("bars").children[k].lastChild.children[i];
+    s.style.flex = v + " 1 0"; s.style.display = v ? "" : "none"; s.textContent = v >= 6 ? v + "%" : ""; s.style.paddingLeft = v >= 6 ? "" : 0; s.title = `${CONDS[c][0]}, ${names[i].toLowerCase()}: ${v}%`; }));
+  $("table").replaceChildren(el("table", {}, el("thead", {}, el("tr", {}, ...["Điều kiện", ...names].map(t => el("th", {textContent: t})))),
+    el("tbody", {}, ...Object.keys(CONDS).map(c => el("tr", {}, el("td", {textContent: CONDS[c][0]}), ...D.rates[shown][c].map(v => el("td", {textContent: v + "%"})))))));
+}
+function fromHash() {
+  const [id, m] = location.hash.slice(1).split("/");
+  if (id) model = m in MODELS ? m : "";
+  show(D.questions.find(x => x.id === id) || D.questions.find(x => x.id === "T010"));
+}
+addEventListener("hashchange", fromHash); fromHash(); chart();
+</script>
+</body>
+</html>
