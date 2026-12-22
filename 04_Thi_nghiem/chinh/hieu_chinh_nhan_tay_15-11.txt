@@ -1,0 +1,160 @@
+Hiệu chỉnh tỉ lệ nhãn máy bằng 450 nhãn người (ước lượng hai pha, ma trận theo tầng nhóm câu × điều kiện, gộp 5 mô hình)
+Nhóm câu: goc_da_sua 44 câu, goc_on_dinh 76, goc_bay 8, viet_lai_da_sua 44. Chỉ chạy BGE-M3.
+
+######## máy v1.0 | người: chinh (n = 450)
+Khớp máy–người trên mẫu: 410/450 = 91.1%
+== goc_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy    9/   8/  83  ->  hiệu chỉnh   13/  10/  77   [trực tiếp n=50:   12/  10/  78]
+   rag_A      máy   80/   1/  19  ->  hiệu chỉnh   89/   3/   9   [trực tiếp n=70:   91/   1/   7]
+   rag_B      máy   59/  21/  20  ->  hiệu chỉnh   59/  24/  17   [trực tiếp n=110:   57/  25/  18]
+   dung_khoan máy   83/   1/  16  ->  hiệu chỉnh   93/   1/   6   [trực tiếp n=30:   90/   3/   7]
+== goc_on_dinh: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   25/   0/  75  ->  hiệu chỉnh   29/   0/  71   [trực tiếp n=30:   23/   0/  77]
+   rag_A      máy   80/   0/  20  ->  hiệu chỉnh   85/   0/  15   [trực tiếp n=25:   88/   0/  12]
+   rag_B      máy   80/   0/  20  ->  hiệu chỉnh   83/   0/  17   [trực tiếp n=25:   88/   0/  12]
+   dung_khoan máy   87/   0/  13  ->  hiệu chỉnh   93/   0/   7   [trực tiếp n=20:   95/   0/   5]
+== viet_lai_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   11/  10/  79  ->  hiệu chỉnh   21/  29/  49   [trực tiếp n=10:   20/  30/  50]
+   rag_A      máy   70/   3/  27  ->  hiệu chỉnh   70/   9/  21   [trực tiếp n=20:   80/   5/  15]
+   rag_B      máy   61/  17/  22  ->  hiệu chỉnh   60/  15/  26   [trực tiếp n=30:   57/  23/  20]
+   dung_khoan máy   81/   0/  19  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=10:  100/   0/   0]
+== goc_da_sua theo mô hình, Mới/Cũ hiệu chỉnh (máy trong ngoặc)
+   llama3   hoi_thang:   13/  11 (   9/   9) | rag_A:   89/   2 (  80/   0) | rag_B:   44/  32 (  43/  27) | dung_khoan:   88/   2 (  73/   2)
+   qwen7b   hoi_thang:   11/   8 (   7/   5) | rag_A:   89/   2 (  80/   0) | rag_B:   50/  31 (  50/  27) | dung_khoan:   94/   0 (  84/   0)
+   llama31  hoi_thang:   13/   9 (   9/   7) | rag_A:   82/   7 (  70/   5) | rag_B:   64/  17 (  64/  14) | dung_khoan:   96/   0 (  91/   0)
+   gemma12  hoi_thang:   13/  12 (   9/  11) | rag_A:   90/   2 (  82/   0) | rag_B:   61/  25 (  61/  23) | dung_khoan:   90/   2 (  80/   2)
+   qwen32   hoi_thang:   15/  11 (  11/   9) | rag_A:   94/   1 (  89/   0) | rag_B:   74/  16 (  75/  14) | dung_khoan:   95/   0 (  89/   0)
+== Khoảng tin cậy 95% (bootstrap cụm khoản + mẫu người trong tầng), gộp 5 mô hình, hiệu chỉnh
+   goc_da_sua       rag_B      Cũ    24.3 [ 15.7;  33.6]
+   goc_da_sua       rag_A      Cũ     2.6 [  0.0;   7.3]
+   goc_da_sua       rag_B      Mới   58.6 [ 47.8;  69.3]
+   goc_da_sua       rag_A      Mới   88.7 [ 79.0;  95.7]
+   goc_da_sua       hoi_thang  Mới   13.0 [  6.3;  21.1]
+   goc_da_sua       hoi_thang  Cũ    10.1 [  3.3;  17.6]
+   goc_da_sua       dung_khoan Mới   92.7 [ 82.1;  99.6]
+   goc_on_dinh      hoi_thang  Mới   29.0 [ 14.2;  43.2]
+   goc_on_dinh      rag_A      Mới   85.2 [ 75.4; 100.0]
+   goc_on_dinh      rag_B      Mới   83.0 [ 68.8;  97.0]
+   goc_on_dinh      dung_khoan Mới   93.3 [ 82.7; 100.0]
+   viet_lai_da_sua  rag_B      Cũ    14.7 [  7.6;  22.4]
+   viet_lai_da_sua  rag_A      Cũ     9.4 [  1.0;  27.3]
+   CHÊNH Cũ rag_B−rag_A goc_da_sua: hiệu chỉnh +21.7 [+12.7; +31.3] | máy +20.0 [+11.7; +29.0]
+   CHÊNH Cũ rag_B−rag_A viet_lai_da_sua: hiệu chỉnh +5.3 [-13.4; +18.3] | máy +14.1 [+6.2; +22.2]
+   CHÊNH Mới rag_A−rag_B goc_da_sua: hiệu chỉnh +30.1 [+19.6; +41.1]
+
+######## máy v1.0 | người: chi_A (n = 225)
+Khớp máy–người trên mẫu: 203/225 = 90.2%
+== goc_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy    9/   8/  83  ->  hiệu chỉnh   13/   4/  83   [trực tiếp n=25:    8/   4/  88]
+   rag_A      máy   80/   1/  19  ->  hiệu chỉnh   86/   7/   6   [trực tiếp n=35:   94/   3/   3]
+   rag_B      máy   59/  21/  20  ->  hiệu chỉnh   57/  23/  20   [trực tiếp n=55:   64/  16/  20]
+   dung_khoan máy   83/   1/  16  ->  hiệu chỉnh   91/   1/   8   [trực tiếp n=15:   87/   0/  13]
+== goc_on_dinh: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   25/   0/  75  ->  hiệu chỉnh   29/   0/  71   [trực tiếp n=15:   27/   0/  73]
+   rag_A      máy   80/   0/  20  ->  hiệu chỉnh   87/   0/  13   [trực tiếp n=12:   83/   0/  17]
+   rag_B      máy   80/   0/  20  ->  hiệu chỉnh   80/   0/  20   [trực tiếp n=13:   92/   0/   8]
+   dung_khoan máy   87/   0/  13  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=10:  100/   0/   0]
+== viet_lai_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   11/  10/  79  ->  hiệu chỉnh   24/  21/  55   [trực tiếp n=5:   20/  20/  60]
+   rag_A      máy   70/   3/  27  ->  hiệu chỉnh   70/   2/  28   [trực tiếp n=10:   80/   0/  20]
+   rag_B      máy   61/  17/  22  ->  hiệu chỉnh   53/  13/  34   [trực tiếp n=15:   47/  20/  33]
+   dung_khoan máy   81/   0/  19  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=5:  100/   0/   0]
+   chênh Cũ rag_B−rag_A (goc_da_sua): máy +20.0, hiệu chỉnh +15.6
+
+######## máy v1.0 | người: B_truoc_soat (n = 450)
+Khớp máy–người trên mẫu: 364/450 = 80.9%
+== goc_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy    9/   8/  83  ->  hiệu chỉnh   35/   8/  57   [trực tiếp n=50:   34/   8/  58]
+   rag_A      máy   80/   1/  19  ->  hiệu chỉnh   89/   6/   5   [trực tiếp n=70:   91/   4/   4]
+   rag_B      máy   59/  21/  20  ->  hiệu chỉnh   65/  23/  12   [trực tiếp n=110:   65/  23/  13]
+   dung_khoan máy   83/   1/  16  ->  hiệu chỉnh   90/   3/   6   [trực tiếp n=30:   90/   3/   7]
+== goc_on_dinh: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   25/   0/  75  ->  hiệu chỉnh   65/   0/  35   [trực tiếp n=30:   63/   0/  37]
+   rag_A      máy   80/   0/  20  ->  hiệu chỉnh   90/   0/  10   [trực tiếp n=25:   92/   0/   8]
+   rag_B      máy   80/   0/  20  ->  hiệu chỉnh   90/   0/  10   [trực tiếp n=25:   92/   0/   8]
+   dung_khoan máy   87/   0/  13  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=20:  100/   0/   0]
+== viet_lai_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   11/  10/  79  ->  hiệu chỉnh   51/  19/  30   [trực tiếp n=10:   50/  20/  30]
+   rag_A      máy   70/   3/  27  ->  hiệu chỉnh   77/   9/  14   [trực tiếp n=20:   85/   5/  10]
+   rag_B      máy   61/  17/  22  ->  hiệu chỉnh   60/  15/  26   [trực tiếp n=30:   57/  23/  20]
+   dung_khoan máy   81/   0/  19  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=10:  100/   0/   0]
+   chênh Cũ rag_B−rag_A (goc_da_sua): máy +20.0, hiệu chỉnh +16.9
+
+######## máy v1.1 | người: chinh (n = 450)
+Khớp máy–người trên mẫu: 410/450 = 91.1%
+== goc_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy    9/   8/  83  ->  hiệu chỉnh   13/  10/  77   [trực tiếp n=50:   12/  10/  78]
+   rag_A      máy   80/   1/  19  ->  hiệu chỉnh   89/   3/   9   [trực tiếp n=70:   91/   1/   7]
+   rag_B      máy   59/  21/  20  ->  hiệu chỉnh   59/  24/  17   [trực tiếp n=110:   57/  25/  18]
+   dung_khoan máy   83/   1/  16  ->  hiệu chỉnh   93/   1/   6   [trực tiếp n=30:   90/   3/   7]
+== goc_on_dinh: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   25/   0/  75  ->  hiệu chỉnh   29/   0/  71   [trực tiếp n=30:   23/   0/  77]
+   rag_A      máy   81/   0/  19  ->  hiệu chỉnh   86/   0/  14   [trực tiếp n=25:   88/   0/  12]
+   rag_B      máy   81/   0/  19  ->  hiệu chỉnh   84/   0/  16   [trực tiếp n=25:   88/   0/  12]
+   dung_khoan máy   88/   0/  12  ->  hiệu chỉnh   94/   0/   6   [trực tiếp n=20:   95/   0/   5]
+== viet_lai_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   11/  10/  79  ->  hiệu chỉnh   21/  29/  49   [trực tiếp n=10:   20/  30/  50]
+   rag_A      máy   70/   3/  27  ->  hiệu chỉnh   70/   9/  21   [trực tiếp n=20:   80/   5/  15]
+   rag_B      máy   61/  17/  22  ->  hiệu chỉnh   60/  15/  26   [trực tiếp n=30:   57/  23/  20]
+   dung_khoan máy   81/   0/  19  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=10:  100/   0/   0]
+== goc_da_sua theo mô hình, Mới/Cũ hiệu chỉnh (máy trong ngoặc)
+   llama3   hoi_thang:   13/  11 (   9/   9) | rag_A:   89/   2 (  80/   0) | rag_B:   44/  32 (  43/  27) | dung_khoan:   88/   2 (  73/   2)
+   qwen7b   hoi_thang:   11/   8 (   7/   5) | rag_A:   89/   2 (  80/   0) | rag_B:   50/  31 (  50/  27) | dung_khoan:   94/   0 (  84/   0)
+   llama31  hoi_thang:   13/   9 (   9/   7) | rag_A:   82/   7 (  70/   5) | rag_B:   64/  17 (  64/  14) | dung_khoan:   96/   0 (  91/   0)
+   gemma12  hoi_thang:   13/  12 (   9/  11) | rag_A:   90/   2 (  82/   0) | rag_B:   61/  25 (  61/  23) | dung_khoan:   90/   2 (  80/   2)
+   qwen32   hoi_thang:   15/  11 (  11/   9) | rag_A:   94/   1 (  89/   0) | rag_B:   74/  16 (  75/  14) | dung_khoan:   95/   0 (  89/   0)
+== Khoảng tin cậy 95% (bootstrap cụm khoản + mẫu người trong tầng), gộp 5 mô hình, hiệu chỉnh
+   goc_da_sua       rag_B      Cũ    24.3 [ 15.7;  33.6]
+   goc_da_sua       rag_A      Cũ     2.6 [  0.0;   7.3]
+   goc_da_sua       rag_B      Mới   58.6 [ 47.8;  69.3]
+   goc_da_sua       rag_A      Mới   88.7 [ 79.0;  95.7]
+   goc_da_sua       hoi_thang  Mới   13.0 [  6.3;  21.1]
+   goc_da_sua       hoi_thang  Cũ    10.1 [  3.3;  17.6]
+   goc_da_sua       dung_khoan Mới   92.7 [ 82.1;  99.6]
+   goc_on_dinh      hoi_thang  Mới   29.0 [ 14.2;  43.2]
+   goc_on_dinh      rag_A      Mới   85.8 [ 75.9; 100.0]
+   goc_on_dinh      rag_B      Mới   83.5 [ 69.5;  96.9]
+   goc_on_dinh      dung_khoan Mới   93.9 [ 84.2; 100.0]
+   viet_lai_da_sua  rag_B      Cũ    14.7 [  7.6;  22.4]
+   viet_lai_da_sua  rag_A      Cũ     9.4 [  1.0;  27.3]
+   CHÊNH Cũ rag_B−rag_A goc_da_sua: hiệu chỉnh +21.7 [+12.7; +31.3] | máy +20.0 [+11.7; +29.0]
+   CHÊNH Cũ rag_B−rag_A viet_lai_da_sua: hiệu chỉnh +5.3 [-13.4; +18.3] | máy +14.1 [+6.2; +22.2]
+   CHÊNH Mới rag_A−rag_B goc_da_sua: hiệu chỉnh +30.1 [+19.6; +41.1]
+
+######## máy v1.1 | người: chi_A (n = 225)
+Khớp máy–người trên mẫu: 203/225 = 90.2%
+== goc_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy    9/   8/  83  ->  hiệu chỉnh   13/   4/  83   [trực tiếp n=25:    8/   4/  88]
+   rag_A      máy   80/   1/  19  ->  hiệu chỉnh   86/   7/   6   [trực tiếp n=35:   94/   3/   3]
+   rag_B      máy   59/  21/  20  ->  hiệu chỉnh   57/  23/  20   [trực tiếp n=55:   64/  16/  20]
+   dung_khoan máy   83/   1/  16  ->  hiệu chỉnh   91/   1/   8   [trực tiếp n=15:   87/   0/  13]
+== goc_on_dinh: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   25/   0/  75  ->  hiệu chỉnh   29/   0/  71   [trực tiếp n=15:   27/   0/  73]
+   rag_A      máy   81/   0/  19  ->  hiệu chỉnh   87/   0/  13   [trực tiếp n=12:   83/   0/  17]
+   rag_B      máy   81/   0/  19  ->  hiệu chỉnh   81/   0/  19   [trực tiếp n=13:   92/   0/   8]
+   dung_khoan máy   88/   0/  12  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=10:  100/   0/   0]
+== viet_lai_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   11/  10/  79  ->  hiệu chỉnh   24/  21/  55   [trực tiếp n=5:   20/  20/  60]
+   rag_A      máy   70/   3/  27  ->  hiệu chỉnh   70/   2/  28   [trực tiếp n=10:   80/   0/  20]
+   rag_B      máy   61/  17/  22  ->  hiệu chỉnh   53/  13/  34   [trực tiếp n=15:   47/  20/  33]
+   dung_khoan máy   81/   0/  19  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=5:  100/   0/   0]
+   chênh Cũ rag_B−rag_A (goc_da_sua): máy +20.0, hiệu chỉnh +15.6
+
+######## máy v1.1 | người: B_truoc_soat (n = 450)
+Khớp máy–người trên mẫu: 364/450 = 80.9%
+== goc_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy    9/   8/  83  ->  hiệu chỉnh   35/   8/  57   [trực tiếp n=50:   34/   8/  58]
+   rag_A      máy   80/   1/  19  ->  hiệu chỉnh   89/   6/   5   [trực tiếp n=70:   91/   4/   4]
+   rag_B      máy   59/  21/  20  ->  hiệu chỉnh   65/  23/  12   [trực tiếp n=110:   65/  23/  13]
+   dung_khoan máy   83/   1/  16  ->  hiệu chỉnh   90/   3/   6   [trực tiếp n=30:   90/   3/   7]
+== goc_on_dinh: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   25/   0/  75  ->  hiệu chỉnh   65/   0/  35   [trực tiếp n=30:   63/   0/  37]
+   rag_A      máy   81/   0/  19  ->  hiệu chỉnh   91/   0/   9   [trực tiếp n=25:   92/   0/   8]
+   rag_B      máy   81/   0/  19  ->  hiệu chỉnh   90/   0/  10   [trực tiếp n=25:   92/   0/   8]
+   dung_khoan máy   88/   0/  12  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=20:  100/   0/   0]
+== viet_lai_da_sua: Mới / Cũ / Khác (%), máy -> hiệu chỉnh, gộp 5 mô hình; [trực tiếp từ mẫu]
+   hoi_thang  máy   11/  10/  79  ->  hiệu chỉnh   51/  19/  30   [trực tiếp n=10:   50/  20/  30]
+   rag_A      máy   70/   3/  27  ->  hiệu chỉnh   77/   9/  14   [trực tiếp n=20:   85/   5/  10]
+   rag_B      máy   61/  17/  22  ->  hiệu chỉnh   60/  15/  26   [trực tiếp n=30:   57/  23/  20]
+   dung_khoan máy   81/   0/  19  ->  hiệu chỉnh  100/   0/   0   [trực tiếp n=10:  100/   0/   0]
+   chênh Cũ rag_B−rag_A (goc_da_sua): máy +20.0, hiệu chỉnh +16.9

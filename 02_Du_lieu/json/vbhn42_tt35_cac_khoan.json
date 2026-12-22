@@ -1,0 +1,1967 @@
+{
+ "issued": {
+  "35/2025/TT-NHNN": "14/10/2025",
+  "02/2026/TT-NHNN": "31/03/2026"
+ },
+ "rows": [
+  {
+   "dieu": "1",
+   "ten_dieu": "Phạm vi điều chỉnh",
+   "khoan": "",
+   "fns": [
+    4
+   ],
+   "text": "Thông tư này quy định về việc cho vay đặc biệt của Ngân hàng Nhà nước Việt Nam (sau đây gọi là Ngân hàng Nhà nước), tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác đối với tổ chức tín dụng; việc cho vay đặc biệt của Ngân hàng Nhà nước đối với tổ chức bảo hiểm tiền gửi.",
+   "amendments": [
+    {
+     "circular": "02/2026/TT-NHNN",
+     "kind": "sửa đổi",
+     "effective": "01/05/2026",
+     "note": "Điều này được sửa đổi theo quy định tại Điều 1 của Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026."
+    }
+   ]
+  },
+  {
+   "dieu": "2",
+   "ten_dieu": "Đối tượng áp dụng",
+   "khoan": "1",
+   "fns": [
+    5
+   ],
+   "text": "Tổ chức tín dụng được thành lập và hoạt động theo quy định của Luật Các tổ chức tín dụng.",
+   "amendments": [
+    {
+     "circular": "02/2026/TT-NHNN",
+     "kind": "sửa đổi",
+     "effective": "01/05/2026",
+     "note": "Điều này được sửa đổi theo quy định tại Điều 2 của Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 6 Khoản này được sửa đổi theo quy định tại khoản 1 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 7 Khoản này được sửa đổi theo quy định tại khoản 2 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 8 Khoản này được sửa đổi theo quy định tại khoản 3 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026."
+    }
+   ]
+  },
+  {
+   "dieu": "2",
+   "ten_dieu": "Đối tượng áp dụng",
+   "khoan": "2",
+   "fns": [
+    5
+   ],
+   "text": "Tổ chức bảo hiểm tiền gửi.",
+   "amendments": [
+    {
+     "circular": "02/2026/TT-NHNN",
+     "kind": "sửa đổi",
+     "effective": "01/05/2026",
+     "note": "Điều này được sửa đổi theo quy định tại Điều 2 của Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 6 Khoản này được sửa đổi theo quy định tại khoản 1 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 7 Khoản này được sửa đổi theo quy định tại khoản 2 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 8 Khoản này được sửa đổi theo quy định tại khoản 3 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026."
+    }
+   ]
+  },
+  {
+   "dieu": "2",
+   "ten_dieu": "Đối tượng áp dụng",
+   "khoan": "3",
+   "fns": [
+    5
+   ],
+   "text": "Tổ chức, cá nhân khác có liên quan đến việc cho vay đặc biệt của Ngân hàng Nhà nước, của tổ chức bảo hiểm tiền gửi, của tổ chức tín dụng khác đối với tổ chức tín dụng; việc cho vay đặc biệt của Ngân hàng Nhà nước đối với tổ chức bảo hiểm tiền gửi.",
+   "amendments": [
+    {
+     "circular": "02/2026/TT-NHNN",
+     "kind": "sửa đổi",
+     "effective": "01/05/2026",
+     "note": "Điều này được sửa đổi theo quy định tại Điều 2 của Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 6 Khoản này được sửa đổi theo quy định tại khoản 1 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 7 Khoản này được sửa đổi theo quy định tại khoản 2 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 8 Khoản này được sửa đổi theo quy định tại khoản 3 Điều 3 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026."
+    }
+   ]
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "",
+   "fns": [],
+   "text": "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "1",
+   "fns": [
+    6
+   ],
+   "text": "Bên cho vay đặc biệt là Ngân hàng Nhà nước, tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác cho vay đặc biệt đối với tổ chức tín dụng; Ngân hàng Nhà nước cho vay đặc biệt đối với tổ chức bảo hiểm tiền gửi.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "2",
+   "fns": [],
+   "text": "Bên nhận chuyển giao bắt buộc là bên nhận chuyển giao bắt buộc ngân hàng thương mại được kiểm soát đặc biệt theo quy định tại Mục 4 Chương X của Luật Các tổ chức tín dụng năm 2024 được sửa đổi, bổ sung năm 2024, năm 2025 (sau đây gọi là Luật Các tổ chức tín dụng).",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "3",
+   "fns": [
+    7
+   ],
+   "text": "Bên vay đặc biệt là tổ chức tín dụng vay đặc biệt tại Ngân hàng Nhà nước, tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác; tổ chức bảo hiểm tiền gửi vay đặc biệt tại Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "4",
+   "fns": [],
+   "text": "Gia hạn thời hạn cho vay đặc biệt là việc kéo dài thêm một khoảng thời gian vượt quá thời hạn cho vay đặc biệt quy định tại khoản 14 Điều này.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "5",
+   "fns": [],
+   "text": "Khoản lãi phải thu là quyền đòi nợ của tổ chức tín dụng đối với số dư nợ lãi phát sinh từ hợp đồng, thỏa thuận cấp tín dụng của tổ chức tín dụng đối với khách hàng (không bao gồm khách hàng là tổ chức tín dụng).",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "6",
+   "fns": [],
+   "text": "Ngân hàng Nhà nước Khu vực là Ngân hàng Nhà nước chi nhánh Khu vực nơi bên vay đặc biệt đặt trụ sở chính.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "7",
+   "fns": [],
+   "text": "Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt là Ngân hàng Nhà nước chi nhánh Khu vực đang thực hiện hạch toán khoản cho vay đặc biệt của Ngân hàng Nhà nước đối với bên vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "8",
+   "fns": [],
+   "text": "Phương án chuyển giao bắt buộc là phương án cơ cấu lại quy định tại khoản 28 Điều 4 và Mục 4 Chương X của Luật Các tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "9",
+   "fns": [],
+   "text": "Phương án cơ cấu lại là phương án phục hồi; phương án sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp; phương án chuyển giao bắt buộc được xây dựng và phê duyệt theo Luật Các tổ chức tín dụng hoặc phương án chuyển giao bắt buộc đã được phê duyệt trước ngày Thông tư này có hiệu lực thi hành mà đã được sửa đổi, bổ sung theo Luật Các tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "10",
+   "fns": [],
+   "text": "Phương án phục hồi là phương án cơ cấu lại quy định tại Mục 2 Chương X của Luật Các tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "11",
+   "fns": [],
+   "text": "Phương án sáp nhập, hợp nhất, chuyển nhượng toàn bộ cổ phần, phần vốn góp là phương án cơ cấu lại quy định tại Mục 3 Chương X của Luật Các tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "12",
+   "fns": [],
+   "text": "Quy trình cho vay đặc biệt là văn bản do Ngân hàng Nhà nước ban hành để hướng dẫn ngân hàng thương mại được chuyển giao bắt buộc, bên nhận chuyển giao bắt buộc và các đơn vị có liên quan thực hiện việc cho vay đặc biệt theo phương án chuyển giao bắt buộc đã được phê duyệt trước ngày Thông tư này có hiệu lực thi hành.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "13",
+   "fns": [],
+   "text": "Quyền đòi nợ gốc là quyền đòi nợ của tổ chức tín dụng đối với số dư nợ gốc phát sinh từ hợp đồng, thỏa thuận cấp tín dụng của tổ chức tín dụng đối với khách hàng (không bao gồm khách hàng là tổ chức tín dụng).",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "14",
+   "fns": [
+    8
+   ],
+   "text": "Quyết định cho vay đặc biệt của Ngân hàng Nhà nước là Quyết định của Thống đốc Ngân hàng Nhà nước, Giám đốc Ngân hàng Nhà nước Khu vực về việc cho vay đặc biệt đối với tổ chức tín dụng trong trường hợp việc cho vay đặc biệt thuộc thẩm quyền quyết định của Ngân hàng Nhà nước hoặc Quyết định của Thống đốc Ngân hàng Nhà nước để thực hiện cho vay đặc biệt theo Quyết định của Thủ tướng Chính phủ trong trường hợp khoản cho vay đặc biệt đã được Thủ tướng Chính phủ quyết định theo quy định tại khoản 4 Điều 193 Luật Các tổ chức tín dụng số 32/2024/QH15 hoặc Quyết định của Thống đốc Ngân hàng Nhà nước về việc cho vay đặc biệt đối với tổ chức bảo hiểm tiền gửi.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "15",
+   "fns": [],
+   "text": "Thời hạn cho vay đặc biệt là khoảng thời gian được tính từ ngày tiếp theo liền kề ngày bên cho vay đặc biệt giải ngân tiền cho vay đặc biệt đến ngày bên vay đặc biệt phải trả hết nợ gốc, lãi tiền vay theo Quyết định cho vay đặc biệt của Ngân hàng Nhà nước (đối với trường hợp Ngân hàng Nhà nước cho vay đặc biệt) hoặc theo thỏa thuận giữa bên cho vay đặc biệt và bên vay đặc biệt (đối với trường hợp tổ chức bảo hiểm tiền gửi9, tổ chức tín dụng khác cho vay đặc biệt).",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Giải thích từ ngữ",
+   "khoan": "16",
+   "fns": [],
+   "text": "Tổ chức tín dụng hỗ trợ là tổ chức tín dụng quy định tại khoản 39 Điều 4 của Luật Các tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "4",
+   "ten_dieu": "Các trường hợp cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [
+    10
+   ],
+   "text": "Ngân hàng Nhà nước cho vay đặc biệt bằng nguồn tiền từ thực hiện chức năng của ngân hàng trung ương về phát hành tiền trong các trường hợp sau:\na) Cho vay đặc biệt đối với tổ chức tín dụng bị rút tiền hàng loạt và được kiểm soát đặc biệt là ngân hàng thương mại, ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô để chi trả tiền gửi cho người gửi tiền;\nb) Cho vay đặc biệt đối với tổ chức tín dụng được kiểm soát đặc biệt là ngân hàng thương mại, ngân hàng hợp tác xã, công ty tài chính tổng hợp, công ty tài chính chuyên ngành, tổ chức tài chính vi mô để thực hiện phương án phục hồi đã được phê duyệt;\nc) Cho vay đặc biệt đối với ngân hàng thương mại được kiểm soát đặc biệt để thực hiện phương án chuyển giao bắt buộc đã được phê duyệt;\nd) Cho vay đặc biệt đối với ngân hàng thương mại đã được chuyển giao bắt buộc để thực hiện phương án chuyển giao bắt buộc đã được phê duyệt trước ngày Thông tư này có hiệu lực thi hành.\nđ) Cho vay đặc biệt lãi suất 0%/năm, không có tài sản bảo đảm đối với tổ chức bảo hiểm tiền gửi trong trường hợp quy định tại khoản 1 Điều 38 Luật Bảo hiểm tiền gửi số 111/2025/QH15 (sau đây gọi là Luật số 111/2025/QH15). 1a.11 Tổ chức bảo hiểm tiền gửi cho vay đặc biệt đối với tổ chức tín dụng từ quỹ dự phòng nghiệp vụ trong các trường hợp quy định tại khoản 1 Điều 35 Luật số 111/2025/QH15.",
+   "amendments": [
+    {
+     "circular": "02/2026/TT-NHNN",
+     "kind": "bổ sung",
+     "effective": "01/05/2026",
+     "note": "Điểm này được bổ sung theo quy định tại khoản 1 Điều 4 của Thông tư số 02/2026/TT- NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 11 Khoản này được bổ sung theo quy định tại khoản 2 Điều 4 của Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026. 12 Khoản này được bổ sung theo quy định tại khoản 1 Điều 5 của Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026."
+    }
+   ]
+  },
+  {
+   "dieu": "4",
+   "ten_dieu": "Các trường hợp cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Ngân hàng Hợp tác xã Việt Nam cho vay đặc biệt trong các trường hợp sau:\na) Cho vay đặc biệt đối với quỹ tín dụng nhân dân bị rút tiền hàng loạt để chi trả tiền gửi cho người gửi tiền;\nb) Cho vay đặc biệt đối với quỹ tín dụng nhân dân được kiểm soát đặc biệt để thực hiện phương án phục hồi đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "4",
+   "ten_dieu": "Các trường hợp cho vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Tổ chức tín dụng khác (trừ Ngân hàng Hợp tác xã Việt Nam) cho vay đặc biệt trong các trường hợp sau:\na) Cho vay đặc biệt đối với tổ chức tín dụng bị rút tiền hàng loạt là ngân hàng thương mại, ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô để chi trả tiền gửi cho người gửi tiền;\nb) Cho vay đặc biệt đối với tổ chức tín dụng được kiểm soát đặc biệt là ngân hàng thương mại, ngân hàng hợp tác xã, công ty tài chính tổng hợp, công ty tài chính chuyên ngành, tổ chức tài chính vi mô để thực hiện phương án phục hồi đã được phê duyệt;\nc) Cho vay đặc biệt đối với ngân hàng thương mại được kiểm soát đặc biệt để thực hiện phương án chuyển giao bắt buộc đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "1",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt đã vay theo quy định tại điểm a khoản 1 Điều 4 Thông tư này, sau khi phương án cơ cấu lại bên vay đặc biệt được phê duyệt, việc xử lý khoản cho vay đặc biệt, bao gồm khoản cho vay đặc biệt có tài sản bảo đảm hoặc không có tài sản bảo đảm, thời hạn, tài sản bảo đảm (nếu có) của khoản cho vay đặc biệt và các nội dung khác có liên quan được thực hiện theo phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại bên vay đặc biệt đã được phê duyệt; đối với nội dung không được quy định tại phương án cơ cấu lại bên vay đặc biệt đã được phê duyệt thì tiếp tục thực hiện theo quy định tại Chương II Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "2",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại điểm b, điểm c khoản 1 Điều 4 Thông tư này, việc cho vay đặc biệt được thực hiện theo quy định tại Chương III Thông tư này và phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "3",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại điểm d khoản 1 Điều 4 Thông tư này, việc cho vay đặc biệt được thực hiện theo phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt, Quyết định của Thủ tướng Chính phủ về cho vay đặc biệt đã được ban hành trước ngày Thông tư này có hiệu lực thi hành, Quyết định cho vay đặc biệt của Ngân hàng Nhà nước và Quy trình cho vay đặc biệt. 3a.12 Đối với khoản cho vay đặc biệt quy định tại điểm đ khoản 1 Điều 4 Thông tư này, việc cho vay đặc biệt thực hiện theo quy định tại Chương IIIa Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "4",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại khoản 1a13, khoản 2, khoản 3 Điều 4 Thông tư này, số tiền cho vay đặc biệt, mục đích sử dụng tiền vay đặc biệt, việc cho vay đặc biệt có tài sản bảo đảm hoặc không có tài sản bảo đảm, lãi suất, thời hạn, tài sản bảo đảm (nếu có) của khoản cho vay đặc biệt, việc ký hợp đồng cho vay đặc biệt, nhận tài sản bảo đảm (nếu có), giải ngân, trả nợ cho vay đặc biệt, việc miễn, giảm tiền lãi cho vay đặc biệt, việc xử lý đối với khoản cho vay đặc biệt đã cho vay (bao gồm cả việc gia hạn thời hạn cho vay đặc biệt, lãi suất đối với nợ gốc cho vay đặc biệt quá hạn) và các nội dung khác có liên quan thực hiện theo quy định nội bộ của bên cho vay đặc biệt, thỏa thuận giữa bên cho vay đặc biệt và bên vay đặc biệt, phù hợp với quy định của pháp luật về cho vay đặc biệt và phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt (nếu có). 4a.14 Quỹ tín dụng nhân dân không được cho vay đặc biệt đối với quỹ tín dụng nhân dân khác.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "5",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt của Ngân hàng Nhà nước, đồng tiền cho vay, trả nợ là đồng Việt Nam.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "6",
+   "fns": [],
+   "text": "Khoản vay đặc biệt được ưu tiên hoàn trả theo quy định tại khoản 1 Điều 194 của Luật Các tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "7",
+   "fns": [],
+   "text": "Trong trường hợp một bên vay đặc biệt phải trả nợ nhiều khoản vay đặc biệt từ nhiều bên cho vay đặc biệt, nếu bên vay đặc biệt không đủ nguồn để trả hết nợ vay đặc biệt thì trả nợ theo tỷ lệ phần trăm tương ứng với số dư nợ (bao gồm cả gốc, lãi) của từng bên cho vay đặc biệt tại thời điểm trả nợ.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "8",
+   "fns": [],
+   "text": "Việc nhận, xử lý tài sản bảo đảm cho khoản vay đặc biệt thực hiện theo quy định tại Thông tư này và quy định của pháp luật về bảo đảm thực hiện nghĩa vụ.",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Nguyên tắc cho vay đặc biệt, xử lý khoản cho vay đặc biệt đã vay",
+   "khoan": "9",
+   "fns": [
+    15
+   ],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại khoản 1a Điều 4 Thông tư này, sau khi phương án phá sản bên vay đặc biệt được phê duyệt, số tiền tổ chức bảo hiểm tiền gửi đã cho vay đặc biệt được xử lý theo quy định tại khoản 2 Điều 37 Luật số 111/2025/QH15.",
+   "amendments": []
+  },
+  {
+   "dieu": "6",
+   "ten_dieu": "Thẩm quyền quyết định việc cho vay đặc biệt của Ngân hàng",
+   "khoan": "",
+   "fns": [],
+   "text": "Nhà nước",
+   "amendments": []
+  },
+  {
+   "dieu": "6",
+   "ten_dieu": "Thẩm quyền quyết định việc cho vay đặc biệt của Ngân hàng",
+   "khoan": "1",
+   "fns": [
+    16
+   ],
+   "text": "Thống đốc Ngân hàng Nhà nước quyết định việc cho vay đặc biệt của Ngân hàng Nhà nước đối với tổ chức tín dụng, tổ chức bảo hiểm tiền gửi thuộc trường hợp quy định tại điểm a, điểm b, điểm c, điểm đ khoản 1 Điều 4 Thông tư này, trừ tổ chức tín dụng là quỹ tín dụng nhân dân.",
+   "amendments": []
+  },
+  {
+   "dieu": "6",
+   "ten_dieu": "Thẩm quyền quyết định việc cho vay đặc biệt của Ngân hàng",
+   "khoan": "2",
+   "fns": [],
+   "text": "Giám đốc Ngân hàng Nhà nước Khu vực quyết định việc cho vay đặc biệt của Ngân hàng Nhà nước đối với quỹ tín dụng nhân dân có trụ sở đặt trên địa bàn thuộc trường hợp quy định tại điểm a khoản 1 Điều 4 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Chuyển khoản vay tái cấp vốn tại Ngân hàng Nhà nước, khoản",
+   "khoan": "",
+   "fns": [],
+   "text": "vay của quỹ tín dụng nhân dân tại Ngân hàng Hợp tác xã Việt Nam thành khoản vay đặc biệt",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Chuyển khoản vay tái cấp vốn tại Ngân hàng Nhà nước, khoản",
+   "khoan": "1",
+   "fns": [],
+   "text": "Kể từ ngày tổ chức tín dụng được đặt vào kiểm soát đặc biệt, khoản vay tái cấp vốn của tổ chức tín dụng đó tại Ngân hàng Nhà nước được chuyển thành khoản vay đặc biệt:\na) Trong trường hợp số dư vay tái cấp vốn còn trong hạn, số dư nợ gốc vay tái cấp vốn được chuyển thành số dư nợ gốc vay đặc biệt, số dư nợ lãi vay tái cấp vốn được chuyển thành số dư nợ lãi vay đặc biệt;\nb) Trong trường hợp số dư vay tái cấp vốn đã quá hạn, số dư nợ gốc vay tái cấp vốn quá hạn được chuyển thành số dư nợ gốc vay đặc biệt quá hạn, số dư nợ lãi vay tái cấp vốn chậm trả (kể cả số dư nợ lãi phát sinh đối với số tiền tái cấp vốn tổ chức tín dụng phải trả theo quy định nhưng chưa được trả đúng hạn) chuyển thành số dư nợ lãi vay đặc biệt chậm trả;\nc) Ngoài các yếu tố quy định tại điểm a và điểm b khoản này, trong thời gian tổ chức tín dụng chưa có phương án cơ cấu lại đã được phê duyệt, các yếu tố còn lại của khoản vay đặc biệt được tiếp tục thực hiện theo cơ chế vay tái cấp vốn của khoản vay tái cấp vốn;\nd) Sau khi tổ chức tín dụng có phương án cơ cấu lại đã được phê duyệt, khoản vay đặc biệt được thực hiện theo phương án xử lý khoản vay đặc biệt đã vay trong phương án cơ cấu lại đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Chuyển khoản vay tái cấp vốn tại Ngân hàng Nhà nước, khoản",
+   "khoan": "2",
+   "fns": [],
+   "text": "Kể từ ngày quỹ tín dụng nhân dân được đặt vào kiểm soát đặc biệt, dư nợ gốc, lãi của khoản vay của quỹ tín dụng nhân dân tại Ngân hàng Hợp tác xã Việt Nam được chuyển thành dư nợ gốc, lãi của khoản vay đặc biệt và tiếp tục thực hiện theo cơ chế cho vay của Ngân hàng Hợp tác xã Việt Nam đối với quỹ tín dụng nhân dân.",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Chuyển khoản vay tái cấp vốn tại Ngân hàng Nhà nước, khoản",
+   "khoan": "3",
+   "fns": [],
+   "text": "Việc chuyển khoản vay tái cấp vốn tại Ngân hàng Nhà nước thành khoản vay đặc biệt được quy định tại văn bản của Ngân hàng Nhà nước đặt tổ chức tín dụng vào kiểm soát đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "8",
+   "ten_dieu": "Thẩm quyền ký các văn bản trong hồ sơ đề nghị của bên vay",
+   "khoan": "",
+   "fns": [],
+   "text": "đặc biệt, hợp đồng cho vay đặc biệt Thẩm quyền ký các văn bản của bên vay đặc biệt trong hồ sơ đề nghị vay đặc biệt, hồ sơ đề nghị gia hạn thời hạn vay đặc biệt, hồ sơ đề nghị sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, hợp đồng cho vay đặc biệt, văn bản đề nghị bổ sung, thay thế, chấm dứt cầm cố, chấm dứt thế chấp tài sản bảo đảm tài sản bảo đảm cho khoản vay đặc biệt là người đại diện theo pháp luật hoặc người đại diện theo ủy quyền (sau đây gọi là người đại diện hợp pháp) của bên vay đặc biệt. Trường hợp người đại diện theo ủy quyền ký, hồ sơ đề nghị vay đặc biệt, hồ sơ đề nghị gia hạn thời hạn vay đặc biệt, hồ sơ đề nghị sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, hợp đồng cho vay đặc biệt, văn bản đề nghị bổ sung, thay thế, chấm dứt cầm cố, chấm dứt thế chấp tài sản bảo đảm cho khoản vay đặc biệt phải có văn bản ủy quyền được lập phù hợp với quy định của pháp luật.",
+   "amendments": []
+  },
+  {
+   "dieu": "9",
+   "ten_dieu": "Sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng",
+   "khoan": "",
+   "fns": [],
+   "text": "Nhà nước",
+   "amendments": []
+  },
+  {
+   "dieu": "9",
+   "ten_dieu": "Sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng",
+   "khoan": "1",
+   "fns": [],
+   "text": "Trên cơ sở phương án cơ cấu lại bên vay đặc biệt đã được phê duyệt, trong đó sửa đổi, bổ sung nội dung của khoản cho vay đặc biệt đã vay, nội dung của biện pháp miễn tiền lãi vay đặc biệt (nếu có), Ngân hàng Nhà nước, bên vay đặc biệt và Ban kiểm soát đặc biệt thực hiện sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước theo trình tự quy định tại khoản 2, khoản 3 và khoản 4 Điều này.",
+   "amendments": []
+  },
+  {
+   "dieu": "9",
+   "ten_dieu": "Sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng",
+   "khoan": "2",
+   "fns": [],
+   "text": "Bên vay đặc biệt gửi Ban kiểm soát đặc biệt 03 bộ hồ sơ đề nghị Thống đốc Ngân hàng Nhà nước (trường hợp bên vay đặc biệt không phải là quỹ tín dụng nhân dân) hoặc Giám đốc Ngân hàng Nhà nước Khu vực (trường hợp bên vay đặc biệt là quỹ tín dụng nhân dân) sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước. Hồ sơ đề nghị bao gồm:\na) Giấy đề nghị sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, trong đó nêu rõ nội dung đề nghị sửa đổi, bổ sung, căn cứ đề nghị và cam kết tuân thủ quy định của pháp luật về cho vay đặc biệt;\nb) Văn bản, tài liệu liên quan đến đề nghị sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "9",
+   "ten_dieu": "Sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 03 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị quy định tại khoản 2 Điều này, Ban kiểm soát đặc biệt gửi 02 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ) trong trường hợp bên vay đặc biệt không phải là quỹ tín dụng nhân dân hoặc đến Ngân hàng Nhà nước Khu vực trong trường hợp bên vay đặc biệt là quỹ tín dụng nhân dân. Khi gửi hồ sơ đề nghị, Ban kiểm soát đặc biệt gửi kèm theo văn bản của Ban kiểm soát đặc biệt kiến nghị cụ thể nội dung sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "9",
+   "ten_dieu": "Sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng",
+   "khoan": "4",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 30 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị của bên vay đặc biệt và văn bản ý kiến của Ban kiểm soát đặc biệt quy định tại khoản 2, khoản 3 Điều này, Thống đốc Ngân hàng Nhà nước hoặc Giám đốc Ngân hàng Nhà nước Khu vực ban hành Quyết định sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "10",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Bên vay đặc biệt chỉ được sử dụng tiền vay đặc biệt để chi trả tiền gửi của người gửi tiền là cá nhân tại bên vay đặc biệt; việc sử dụng tiền vay đặc biệt để chi trả tiền gửi của người gửi tiền là tổ chức do Thống đốc Ngân hàng Nhà nước hoặc Giám đốc Ngân hàng Nhà nước Khu vực quyết định đối với từng bên vay đặc biệt cụ thể trên cơ sở đề xuất của Ban kiểm soát đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "10",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Các đối tượng người gửi tiền được chi trả quy định tại khoản 1 Điều này không bao gồm:\na) Người có liên quan của bên vay đặc biệt theo quy định tại khoản 24 Điều 4 của Luật Các tổ chức tín dụng;\nb) Người điều hành, người quản lý của bên vay đặc biệt theo quy định tại khoản 25, khoản 26 Điều 4 của Luật Các tổ chức tín dụng, trừ người điều hành, người quản lý do cơ quan nhà nước có thẩm quyền cử, chỉ định, bổ nhiệm;\nc) Người có liên quan của cá nhân, tổ chức là người quản lý, người điều hành (trừ người quản lý, người điều hành do cơ quan nhà nước có thẩm quyền cử, chỉ định, bổ nhiệm), thành viên góp vốn hoặc cổ đông sở hữu từ 5% vốn điều lệ hoặc vốn cổ phần có quyền biểu quyết trở lên của bên vay đặc biệt theo quy định tại khoản 24 Điều 4 của Luật Các tổ chức tín dụng và hướng dẫn của Ngân hàng Nhà nước về người có liên quan của cá nhân, tổ chức (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "10",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Đối tượng quy định tại điểm a, điểm b và điểm c khoản 2 Điều này được xác định kể từ ngày:\na) Bên vay đặc biệt có văn bản báo cáo Ngân hàng Nhà nước khi bị rút tiền hàng loạt theo quy định tại khoản 1 Điều 191 của Luật Các tổ chức tín dụng;\nb) Ngân hàng Nhà nước có văn bản đặt bên vay đặc biệt vào kiểm soát đặc biệt (trong trường hợp bên vay đặc biệt được kiểm soát đặc biệt trước ngày được quy định tại điểm a khoản này).",
+   "amendments": []
+  },
+  {
+   "dieu": "11",
+   "ten_dieu": "Số tiền cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "Ngân hàng Nhà nước xem xét, quyết định số tiền cho vay đặc biệt trên cơ sở đề nghị của tổ chức tín dụng về nhu cầu chi trả tiền gửi cho người gửi tiền trong vòng 07 ngày.",
+   "amendments": []
+  },
+  {
+   "dieu": "12",
+   "ten_dieu": "Thời hạn cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Ngân hàng Nhà nước xem xét, quyết định thời hạn cho vay đặc biệt, bảo đảm dưới 12 tháng.",
+   "amendments": []
+  },
+  {
+   "dieu": "12",
+   "ten_dieu": "Thời hạn cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Ngân hàng Nhà nước xem xét gia hạn thời hạn cho vay đặc biệt trên cơ sở tình hình khả năng chi trả của bên vay đặc biệt hoặc phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại bên vay đặc biệt đang trình Ngân hàng Nhà nước (nếu có); thời gian gia hạn mỗi lần dưới 12 tháng.",
+   "amendments": []
+  },
+  {
+   "dieu": "13",
+   "ten_dieu": "Lãi suất",
+   "khoan": "1",
+   "fns": [],
+   "text": "Lãi suất đối với nợ gốc cho vay đặc biệt, bao gồm nợ gốc trong hạn, nợ gốc được gia hạn thời hạn và nợ gốc quá hạn là 0%/năm.",
+   "amendments": []
+  },
+  {
+   "dieu": "13",
+   "ten_dieu": "Lãi suất",
+   "khoan": "2",
+   "fns": [],
+   "text": "Không áp dụng lãi suất đối với nợ lãi chậm trả.",
+   "amendments": []
+  },
+  {
+   "dieu": "14",
+   "ten_dieu": "Tài sản bảo đảm cho khoản cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Trường hợp khoản cho vay đặc biệt có tài sản bảo đảm thì tài sản bảo đảm theo thứ tự ưu tiên như sau:\na) Cầm cố: Tín phiếu Ngân hàng Nhà nước; trái phiếu Chính phủ (gồm: tín phiếu Kho bạc, trái phiếu Kho bạc, trái phiếu công trình Trung ương, công trái xây dựng Tổ quốc, trái phiếu Chính phủ do Ngân hàng Phát triển Việt Nam (trước đây là Quỹ Hỗ trợ phát triển) được Thủ tướng Chính phủ chỉ định phát hành); trái phiếu được Chính phủ bảo lãnh thanh toán 100% giá trị gốc, lãi khi đến hạn; trái phiếu Chính quyền địa phương trong Danh mục giấy tờ có giá được sử dụng trong các giao dịch của Ngân hàng Nhà nước;\nb) Cầm cố trái phiếu được phát hành bởi ngân hàng thương mại do Nhà nước nắm giữ trên 50% vốn điều lệ;\nc) Cầm cố trái phiếu được phát hành bởi tổ chức tín dụng không được kiểm soát đặc biệt (trừ ngân hàng thương mại quy định tại điểm b khoản này), trái phiếu được phát hành bởi doanh nghiệp khác.",
+   "amendments": []
+  },
+  {
+   "dieu": "14",
+   "ten_dieu": "Tài sản bảo đảm cho khoản cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trường hợp bên vay đặc biệt đã sử dụng hết tài sản bảo đảm quy định tại khoản 1 Điều này, bên vay đặc biệt được sử dụng các tài sản sau đây làm tài sản bảo đảm để vay đặc biệt, gia hạn thời hạn vay đặc biệt:\na) Thế chấp quyền đòi nợ gốc;\nb) Thế chấp khoản lãi phải thu.",
+   "amendments": []
+  },
+  {
+   "dieu": "14",
+   "ten_dieu": "Tài sản bảo đảm cho khoản cho vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Giá trị, giá trị quy đổi của tài sản bảo đảm:\na) Giá trị của tài sản bảo đảm quy định tại khoản 1, khoản 2 Điều này được xác định theo Phụ lục IV ban hành kèm theo Thông tư này;\nb) Giá trị quy đổi của từng tài sản bảo đảm được xác định theo công thức sau: GT TL Trong đó: TS: Giá trị quy đổi của từng tài sản bảo đảm; GT: Giá trị của từng tài sản bảo đảm được xác định theo Phụ lục IV ban hành kèm theo Thông tư này; TL: Tỷ lệ quy đổi tài sản bảo đảm tương ứng với từng tài sản bảo đảm.\nc) Tỷ lệ quy đổi tài sản bảo đảm (TL) được xác định như sau: (i) Đối với giấy tờ có giá quy định tại điểm a khoản 1 Điều này, TL bằng tỷ lệ tối thiểu giữa giá trị giấy tờ có giá và số tiền cho vay có bảo đảm bằng cầm cố giấy tờ có giá của Ngân hàng Nhà nước đối với tổ chức tín dụng theo quy định của Ngân hàng Nhà nước về cho vay có bảo đảm bằng cầm cố giấy tờ có giá của Ngân hàng Nhà nước đối với tổ chức tín dụng; (ii) Đối với tài sản bảo đảm quy định tại điểm b, điểm c khoản 1, khoản 2 Điều này, TL bằng 120%;\nd) Tại thời điểm đề nghị vay đặc biệt, gia hạn thời hạn vay đặc biệt, tổ chức tín dụng phải bảo đảm tổng giá trị quy đổi của các tài sản bảo đảm cho khoản cho vay đặc biệt đáp ứng đủ các điều kiện quy định tại Thông tư này (sau đây gọi là tài sản bảo đảm đủ điều kiện) không thấp hơn số tiền đề nghị vay đặc biệt, đề nghị gia hạn thời hạn vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "14",
+   "ten_dieu": "Tài sản bảo đảm cho khoản cho vay đặc biệt",
+   "khoan": "4",
+   "fns": [],
+   "text": "Trường hợp có tài sản bảo đảm quy định tại điểm c khoản 1 Điều này không đáp ứng đủ các điều kiện quy định tại khoản 2 Điều 15 Thông tư này dẫn đến tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện thấp hơn số dư nợ gốc vay đặc biệt thì bên vay đặc biệt phải bổ sung, thay thế tài sản bảo đảm để tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện không thấp hơn số dư nợ gốc vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "14",
+   "ten_dieu": "Tài sản bảo đảm cho khoản cho vay đặc biệt",
+   "khoan": "5",
+   "fns": [],
+   "text": "Việc bổ sung, thay thế tài sản bảo đảm quy định tại khoản 4 Điều này được thực hiện như sau:\na) Định kỳ hàng tháng, trường hợp tổng giá trị quy đổi của tài sản bảo đảm đủ điều kiện tại ngày làm việc cuối cùng của tháng trước liền kề (tháng T-1) thấp hơn số dư nợ gốc vay đặc biệt, trong thời hạn tối đa 05 ngày làm việc đầu tiên của tháng hiện hành (tháng T), bên vay đặc biệt gửi Ban kiểm soát đặc biệt văn bản đề nghị bổ sung, thay thế tài sản bảo đảm kèm theo Danh mục tài sản bảo đảm đề nghị bổ sung, Danh mục tài sản bảo đảm đề nghị thay thế được lập theo Phụ lục IIIA ban hành kèm theo Thông tư này;\nb) Trong thời hạn tối đa 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị và Danh mục tài sản bảo đảm của bên vay đặc biệt quy định tại điểm a khoản này, Ban kiểm soát đặc biệt gửi Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt văn bản phê duyệt việc bổ sung, thay thế tài sản bảo đảm kèm theo các văn bản của bên vay đặc biệt quy định tại điểm a khoản này;\nc) Sau khi nhận được các văn bản do Ban kiểm soát đặc biệt gửi theo quy định tại điểm b khoản này, Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt thực hiện hoặc phối hợp với đơn vị liên quan thực hiện ký phụ lục hợp đồng cho vay đặc biệt xác nhận việc bổ sung, thay thế tài sản bảo đảm cho khoản cho vay đặc biệt bảo đảm hoàn thành chậm nhất ngày làm việc cuối cùng của tháng hiện hành (tháng T).",
+   "amendments": []
+  },
+  {
+   "dieu": "14",
+   "ten_dieu": "Tài sản bảo đảm cho khoản cho vay đặc biệt",
+   "khoan": "6",
+   "fns": [],
+   "text": "Bên vay đặc biệt không phải thực hiện quy định tại khoản 4, khoản 5 Điều này trong các trường hợp sau đây:\na) Bên vay đặc biệt đang sử dụng các tài sản quy định tại điểm a, điểm b khoản 2 Điều này làm tài sản bảo đảm cho khoản vay đặc biệt;\nb) Bên vay đặc biệt đang có khoản vay đặc biệt không có tài sản bảo đảm theo quy định tại Điều 16 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "14",
+   "ten_dieu": "Tài sản bảo đảm cho khoản cho vay đặc biệt",
+   "khoan": "7",
+   "fns": [],
+   "text": "Chấm dứt cầm cố, chấm dứt thế chấp tài sản bảo đảm trong trường hợp bên vay đặc biệt trả nợ một phần nợ gốc vay đặc biệt:\na) Tài sản bảo đảm cho khoản vay đặc biệt được chấm dứt cầm cố, chấm dứt thế chấp sau khi bên vay đặc biệt trả nợ gốc số tiền không thấp hơn giá trị của tài sản bảo đảm trong Danh mục tài sản bảo đảm mới nhất kèm theo hợp đồng cho vay đặc biệt đã ký;\nb) Trường hợp có nhu cầu chấm dứt cầm cố, chấm dứt thế chấp tài sản bảo đảm khi bảo đảm quy định tại điểm a khoản này, bên vay đặc biệt gửi văn bản đề nghị chấm dứt cầm cố, chấm dứt thế chấp tài sản bảo đảm đến Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt; Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt và bên vay đặc biệt ký phụ lục hợp đồng để xác nhận sự thay đổi của Danh mục tài sản bảo đảm cho khoản cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "15",
+   "ten_dieu": "Điều kiện tài sản bảo đảm",
+   "khoan": "1",
+   "fns": [],
+   "text": "Giấy tờ có giá quy định tại điểm a, điểm b khoản 1 Điều 14 Thông tư này phải đáp ứng đầy đủ các điều kiện sau:\na) Được phát hành bằng đồng Việt Nam;\nb) Đang được lưu ký tại Ngân hàng Nhà nước, bao gồm cả trực tiếp lưu ký tại Ngân hàng Nhà nước hoặc lưu ký tại Tài khoản khách hàng của Ngân hàng Nhà nước tại Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam;\nc) Không phải là giấy tờ có giá do bên vay đặc biệt phát hành (đối với giấy tờ có giá quy định tại điểm b khoản 1 Điều 14 Thông tư này);\nd) Thời hạn còn lại của giấy tờ có giá không ngắn hơn thời hạn của khoản vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "15",
+   "ten_dieu": "Điều kiện tài sản bảo đảm",
+   "khoan": "2",
+   "fns": [],
+   "text": "Ngoài các điều kiện quy định tại khoản 1 Điều này, trái phiếu quy định tại điểm c khoản 1 Điều 14 Thông tư này phải đáp ứng đầy đủ các điều kiện sau:\na) Đang được niêm yết theo quy định của pháp luật;\nb) Có tài sản bảo đảm và giá trị tài sản bảo đảm theo kết quả đánh giá theo quy định nội bộ của tổ chức tín dụng tại thời điểm gần nhất với thời điểm nộp hồ sơ đề nghị vay đặc biệt, hồ sơ đề nghị gia hạn thời hạn vay đặc biệt hoặc thời điểm đánh giá tài sản bảo đảm theo quy định nội bộ của tổ chức tín dụng trong thời gian vay đặc biệt không thấp hơn mệnh giá trái phiếu.",
+   "amendments": []
+  },
+  {
+   "dieu": "15",
+   "ten_dieu": "Điều kiện tài sản bảo đảm",
+   "khoan": "3",
+   "fns": [],
+   "text": "Khoản cấp tín dụng theo hợp đồng, thỏa thuận cấp tín dụng phát sinh quyền đòi nợ gốc, khoản lãi phải thu quy định tại khoản 2 Điều 14 Thông tư này phải là khoản cấp tín dụng đang được bảo đảm bằng tài sản.",
+   "amendments": []
+  },
+  {
+   "dieu": "16",
+   "ten_dieu": "Cho vay đặc biệt không có tài sản bảo đảm",
+   "khoan": "",
+   "fns": [],
+   "text": "Ngân hàng Nhà nước xem xét, quyết định khoản cho vay đặc biệt không có tài sản bảo đảm đối với tổ chức tín dụng đáp ứng đủ các điều kiện sau đây:",
+   "amendments": []
+  },
+  {
+   "dieu": "16",
+   "ten_dieu": "Cho vay đặc biệt không có tài sản bảo đảm",
+   "khoan": "1",
+   "fns": [],
+   "text": "Tổ chức tín dụng được kiểm soát đặc biệt, bị rút tiền hàng loạt, đã có báo cáo Ngân hàng Nhà nước về tình trạng bị rút tiền hàng loạt và việc thực hiện quy định tại khoản 1 Điều 191 Luật Các tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "16",
+   "ten_dieu": "Cho vay đặc biệt không có tài sản bảo đảm",
+   "khoan": "2",
+   "fns": [],
+   "text": "Khi đề nghị vay đặc biệt hoặc đề nghị gia hạn thời hạn vay đặc biệt, tổ chức tín dụng chưa có Danh mục tài sản bảo đảm được tổ chức tín dụng lập và Ban kiểm soát đặc biệt xác nhận theo quy định tại điểm đ khoản 1 Điều 18 và Phụ lục IIIA ban hành kèm theo Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "17",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Khi khoản vay đặc biệt đến hạn, bên vay đặc biệt phải trả hết nợ cho Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "17",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Bên vay đặc biệt có thể trả nợ vay đặc biệt trước hạn; bên vay đặc biệt không phải trả phí trả nợ trước hạn.",
+   "amendments": []
+  },
+  {
+   "dieu": "17",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Bên vay đặc biệt phải trả nợ Ngân hàng Nhà nước trong các trường hợp sau:\na) Trường hợp bên vay đặc biệt có tiền thu hồi từ tài sản bảo đảm cho khoản vay đặc biệt (sau đây gọi là tiền thu hồi từ tài sản bảo đảm), trong thời hạn 05 ngày làm việc đầu tháng tiếp theo (tháng T+1), bên vay đặc biệt phải trả nợ gốc của khoản vay đặc biệt này theo thứ tự từ khế ước nhận nợ còn dư nợ được ký sớm nhất, số tiền trả nợ bằng tổng số tiền thu hồi từ tài sản bảo đảm phát sinh trong tháng hiện hành (tháng T). Trường hợp đã trả hết nợ gốc của khoản vay đặc biệt có tài sản bảo đảm mà tiếp tục phát sinh tiền thu hồi từ tài sản bảo đảm của khoản vay đặc biệt này, trong thời hạn 05 ngày làm việc đầu tháng tiếp theo (tháng T+1), bên vay đặc biệt phải trả nợ gốc của khoản vay đặc biệt không có tài sản bảo đảm (nếu có) theo thứ tự từ khế ước nhận nợ còn dư nợ được ký sớm nhất;\nb) Trường hợp bên vay đặc biệt không thực hiện trách nhiệm của mình trong việc bổ sung, thay thế tài sản bảo đảm quy định tại khoản 5 Điều 14 Thông tư này, trong thời hạn 03 ngày làm việc đầu tiên của tháng tiếp theo liền kề (tháng T+1), bên vay đặc biệt phải trả nợ gốc vay đặc biệt số tiền tối thiểu bằng số chênh lệch giữa số dư nợ gốc vay đặc biệt so với tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện;\nc) Đối với khoản vay đặc biệt từ Ngân hàng Nhà nước không có tài sản bảo đảm, trường hợp bên vay đặc biệt có nguồn thu (trừ tiền thu hồi từ tài sản bảo đảm), trong thời hạn 05 ngày làm việc đầu tháng tiếp theo (tháng T+1), bên vay đặc biệt phải sử dụng số tiền thu được trong tháng hiện hành (tháng T) để trả nợ gốc của khoản vay đặc biệt không có tài sản bảo đảm theo thứ tự từ khế ước nhận nợ còn dư nợ được ký sớm nhất, trừ trường hợp bên vay đặc biệt đang bị rút tiền hàng loạt và sử dụng số tiền thu được để chi trả tiền gửi cho đối tượng được chi trả tiền gửi quy định tại Điều 10 Thông tư này hoặc trường hợp bên vay đặc biệt sử dụng số tiền thu được cho mục đích cấp thiết do Thống đốc Ngân hàng Nhà nước hoặc Giám đốc Ngân hàng Nhà nước Khu vực quyết định đối với từng bên vay đặc biệt cụ thể trên cơ sở đề xuất của Ban kiểm soát đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "17",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "4",
+   "fns": [],
+   "text": "Trường hợp bị phát hiện sử dụng tiền vay đặc biệt không đúng mục đích, trong thời hạn 07 ngày làm việc kể từ ngày Ngân hàng Nhà nước có văn bản thông báo vi phạm quy định tại điểm c khoản 2, điểm b khoản 3, điểm i khoản 5 Điều 36 Thông tư này (sau đây gọi là ngày Ngân hàng Nhà nước có thông báo), bên vay đặc biệt phải trả nợ:\na) Số tiền vay đặc biệt bị phát hiện sử dụng không đúng mục đích;\nb) Số tiền lãi phát sinh trên số tiền vay đặc biệt bị phát hiện sử dụng không đúng mục đích với mức lãi suất bằng lãi suất cho vay có bảo đảm bằng cầm cố giấy tờ có giá của Ngân hàng Nhà nước (sau đây gọi là lãi suất cho vay cầm cố của Ngân hàng Nhà nước) tại ngày Ngân hàng Nhà nước có thông báo, kể từ ngày bên vay đặc biệt nhận giải ngân số tiền vay đặc biệt bị phát hiện sử dụng không đúng mục đích đến ngày bên vay đặc biệt trả số tiền vay đặc biệt bị phát hiện sử dụng không đúng mục đích.",
+   "amendments": []
+  },
+  {
+   "dieu": "17",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "5",
+   "fns": [],
+   "text": "Trường hợp bên vay đặc biệt không trả nợ theo quy định tại khoản 1 Điều này và không được gia hạn thời hạn vay đặc biệt hoặc bên vay đặc biệt không trả nợ theo quy định tại khoản 4 Điều này, Ngân hàng Nhà nước xử lý như sau:\na) Trường hợp bên vay đặc biệt không trả nợ theo quy định tại khoản 1 Điều này và không được gia hạn thời hạn vay đặc biệt, Ngân hàng Nhà nước chuyển dư nợ khoản cho vay đặc biệt sang theo dõi quá hạn theo quy định của Ngân hàng Nhà nước về phương pháp tính và hạch toán thu, trả lãi trong hoạt động nhận tiền gửi và cho vay giữa Ngân hàng Nhà nước với tổ chức tín dụng;\nb) Trích tài khoản của bên vay đặc biệt tại Ngân hàng Nhà nước để thu hồi số tiền bên vay đặc biệt phải trả (bao gồm số nợ gốc chưa được trả và số tiền lãi phải trả) trong thời hạn 10 ngày làm việc kể ngày có văn bản thông báo cho bên vay đặc biệt về việc trích tài khoản để thu hồi nợ; trường hợp chưa thu hồi đủ số tiền bên vay đặc biệt phải trả, Ngân hàng Nhà nước tiếp tục theo dõi, trích tài khoản của bên vay đặc biệt cho đến khi thu hồi hết nợ;\nc) Thu hồi nợ (gốc, lãi) cho vay đặc biệt từ tiền bên vay đặc biệt thu hồi được từ xử lý các tài sản bảo đảm cho khoản cho vay đặc biệt;\nd) Thu hồi nợ (gốc, lãi) cho vay đặc biệt từ các nguồn khác của bên vay đặc biệt (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "17",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "6",
+   "fns": [],
+   "text": "Trường hợp bên vay đặc biệt không trả nợ theo quy định tại khoản 3 Điều này, Ngân hàng Nhà nước xử lý như sau:\na) Áp dụng lãi suất bằng lãi suất cho vay cầm cố của Ngân hàng Nhà nước tại ngày kết thúc thời hạn trả nợ đối với số nợ gốc chưa được trả, trong khoảng thời gian từ ngày tiếp theo ngày kết thúc thời hạn trả nợ đến ngày bên vay đặc biệt trả số nợ gốc chưa được trả;\nb) Trích tài khoản của bên vay đặc biệt tại Ngân hàng Nhà nước để thu hồi số tiền bên vay đặc biệt phải trả (bao gồm số nợ gốc chưa được trả và số tiền lãi quy định tại điểm a khoản này) trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản thông báo của Ban kiểm soát đặc biệt về việc bên vay đặc biệt không trả nợ theo quy định tại khoản 3 Điều này;\nc) Thu hồi nợ (gốc, lãi) cho vay đặc biệt từ các nguồn khác của bên vay đặc biệt (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "18",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Khi có nhu cầu vay đặc biệt, tổ chức tín dụng được kiểm soát đặc biệt gửi đến Ban kiểm soát đặc biệt 03 bộ hồ sơ đề nghị Ngân hàng Nhà nước cho vay đặc biệt. Hồ sơ đề nghị gồm:\na) Giấy đề nghị vay đặc biệt, trong đó nêu rõ: tên tổ chức tín dụng; số tài khoản bằng đồng Việt Nam mở tại Ngân hàng Nhà nước Khu vực (nếu có); lý do đề nghị vay đặc biệt do bị rút tiền hàng loạt, số tiền đề nghị vay đặc biệt (không vượt quá tổng giá trị quy đổi của các tài sản bảo đảm trong Danh mục quy định tại điểm đ khoản này trong trường hợp đề nghị vay đặc biệt có tài sản bảo đảm), thời hạn, tài sản bảo đảm (nếu có) đề nghị vay đặc biệt; mục đích sử dụng tiền vay đặc biệt để chi trả tiền gửi cho người gửi tiền (nêu rõ người gửi tiền là cá nhân và/hoặc tổ chức); tổ chức tín dụng có hay chưa có phương án cơ cấu lại đã được phê duyệt; cam kết sử dụng tiền vay đúng mục đích và tuân thủ quy định của pháp luật về cho vay đặc biệt;\nb) Báo cáo về tình hình bị rút tiền hàng loạt; trong đó, nêu rõ: Tình hình khả năng chi trả, nguy cơ mất khả năng chi trả hoặc mất khả năng chi trả do bị rút tiền hàng loạt; việc thực hiện quy định tại khoản 1 Điều 191 Luật Các tổ chức tín dụng; các biện pháp dự kiến áp dụng để khắc phục tình trạng rút tiền hàng loạt; giải trình số tiền, thời hạn đề nghị vay đặc biệt;\nc) Số liệu tiền gửi bằng đồng Việt Nam theo Phụ lục I ban hành kèm theo Thông tư này;\nd) Số liệu về nguồn vốn, sử dụng vốn bằng đồng Việt Nam theo Phụ lục II ban hành kèm theo Thông tư này;\nđ) Danh mục tài sản bảo đảm theo Phụ lục IIIA ban hành kèm theo Thông tư này đối với trường hợp đề nghị vay đặc biệt có tài sản bảo đảm hoặc giải trình rõ lý do tổ chức tín dụng chưa có Danh mục tài sản bảo đảm cho khoản vay đặc biệt tại thời điểm đề nghị vay đặc biệt đối với trường hợp đề nghị vay đặc biệt không có tài sản bảo đảm theo quy định tại Điều 16 Thông tư này;\ne) Nghị quyết của Hội đồng quản trị thông qua việc đề nghị vay đặc biệt Ngân hàng Nhà nước (trường hợp tổ chức tín dụng là công ty cổ phần đề nghị vay đặc biệt với mức giá trị thuộc thẩm quyền thông qua của Hội đồng quản trị theo quy định tại khoản 10 Điều 70 Luật Các tổ chức tín dụng); Nghị quyết của Hội đồng quản trị (trường hợp tổ chức tín dụng là Ngân hàng Hợp tác xã Việt Nam, quỹ tín dụng nhân dân), Hội đồng thành viên (trường hợp tổ chức tín dụng là công ty trách nhiệm hữu hạn) thông qua việc đề nghị vay đặc biệt Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "18",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 03 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị quy định tại khoản 1 Điều này, trường hợp kiến nghị cho vay đặc biệt đối với tổ chức tín dụng, Ban kiểm soát đặc biệt gửi 02 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ) đối với trường hợp tổ chức tín dụng không phải là quỹ tín dụng nhân dân hoặc gửi 01 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước Khu vực đối với trường hợp tổ chức tín dụng là quỹ tín dụng nhân dân. Khi gửi hồ sơ đề nghị, Ban kiểm soát đặc biệt gửi kèm theo văn bản của Ban kiểm soát đặc biệt có ý kiến về các nội dung sau:\na) Ý kiến cụ thể về việc tổ chức tín dụng bị rút tiền hàng loạt; tình hình hoạt động, khả năng chi trả của tổ chức tín dụng;\nb) Ý kiến về việc tổ chức tín dụng thực hiện quy định tại khoản 1 Điều 191 Luật Các tổ chức tín dụng; tổ chức tín dụng có hay chưa có phương án cơ cấu lại đã được phê duyệt;\nc) Ý kiến cụ thể về việc tổ chức tín dụng đã sử dụng hết tài sản bảo đảm quy định tại khoản 1 Điều 14 Thông tư này đối với trường hợp tổ chức tín dụng đề nghị sử dụng tài sản bảo đảm quy định tại khoản 2 Điều 14 Thông tư này hoặc ý kiến cụ thể đối với giải trình của tổ chức tín dụng về việc tổ chức tín dụng chưa có Danh mục tài sản bảo đảm cho khoản vay đặc biệt tại thời điểm đề nghị vay đặc biệt đối với trường hợp đề nghị vay đặc biệt không có tài sản bảo đảm theo quy định tại Điều 16 Thông tư này;\nd) Kiến nghị cho vay đặc biệt đối với tổ chức tín dụng, ý kiến cụ thể về sự cần thiết cho vay đặc biệt, số tiền, thời hạn, tài sản bảo đảm (nếu có), mục đích sử dụng tiền cho vay đặc biệt (trong trường hợp đề xuất chi trả tiền gửi cho người gửi tiền là tổ chức, Ban kiểm soát đặc biệt có ý kiến cụ thể về việc không sử dụng tiền vay đặc biệt để chi trả tiền gửi cho người gửi tiền là tổ chức có ảnh hưởng đến an toàn hoạt động của tổ chức tín dụng).",
+   "amendments": []
+  },
+  {
+   "dieu": "18",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 20 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị của tổ chức tín dụng, văn bản ý kiến của Ban kiểm soát đặc biệt quy định tại khoản 1 và khoản 2 Điều này, Thống đốc Ngân hàng Nhà nước hoặc Giám đốc Ngân hàng Nhà nước Khu vực xem xét, quyết định việc cho vay đặc biệt đối với tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "19",
+   "ten_dieu": "Gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Khi có nhu cầu gia hạn thời hạn vay đặc biệt khi chưa có phương án cơ cấu lại đã được phê duyệt hoặc thay đổi phương án cơ cấu lại nhưng chưa được phê duyệt, trong thời hạn tối thiểu 40 ngày làm việc trước ngày đến hạn trả nợ, bên vay đặc biệt phải gửi đến Ban kiểm soát đặc biệt 03 bộ hồ sơ đề nghị gia hạn thời hạn vay đặc biệt. Hồ sơ đề nghị gồm:\na) Giấy đề nghị gia hạn thời hạn vay đặc biệt, trong đó nêu rõ: tên tổ chức tín dụng, số tiền đề nghị gia hạn (không vượt quá tổng giá trị quy đổi của tài sản bảo đảm trong Danh mục tài sản bảo đảm quy định tại điểm d khoản này trong trường hợp đề nghị gia hạn thời hạn vay đặc biệt có tài sản bảo đảm), thời hạn, tài sản bảo đảm (nếu có) đề nghị gia hạn; bên vay đặc biệt có hay chưa có phương án cơ cấu lại đã được phê duyệt; cam kết tuân thủ quy định của pháp luật về cho vay đặc biệt;\nb) Báo cáo về tình hình khả năng chi trả của bên vay đặc biệt; việc bên vay đặc biệt thực hiện các biện pháp để khắc phục tình trạng rút tiền hàng loạt; phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại đang trình Ngân hàng Nhà nước (nếu có); giải trình lý do bên vay đặc biệt chưa trả nợ vay đặc biệt và thời hạn đề nghị gia hạn vay đặc biệt; biện pháp dự kiến thực hiện để trả nợ vay đặc biệt;\nc) Số liệu về nguồn vốn, sử dụng vốn bằng đồng Việt Nam theo Phụ lục II ban hành kèm theo Thông tư này;\nd) Danh mục tài sản bảo đảm theo Phụ lục IIIA ban hành kèm theo Thông tư này trong trường hợp đề nghị gia hạn thời hạn vay đặc biệt có tài sản bảo đảm hoặc giải trình rõ lý do bên vay đặc biệt chưa có Danh mục tài sản bảo đảm cho khoản vay đặc biệt tại thời điểm đề nghị gia hạn thời hạn vay đặc biệt đối với trường hợp đề nghị gia hạn thời hạn vay đặc biệt không có tài sản bảo đảm theo quy định tại Điều 16 Thông tư này;\nđ) Nghị quyết của Hội đồng quản trị thông qua việc đề nghị gia hạn thời hạn vay đặc biệt Ngân hàng Nhà nước (trường hợp bên vay đặc biệt là công ty cổ phần đề nghị gia hạn thời hạn vay đặc biệt với mức giá trị thuộc thẩm quyền thông qua của Hội đồng quản trị theo quy định tại khoản 10 Điều 70 Luật Các tổ chức tín dụng); Nghị quyết của Hội đồng quản trị (trường hợp bên vay đặc biệt là Ngân hàng Hợp tác xã Việt Nam, quỹ tín dụng nhân dân), Hội đồng thành viên (trường hợp bên vay đặc biệt là công ty trách nhiệm hữu hạn) thông qua việc đề nghị gia hạn thời hạn vay đặc biệt Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "19",
+   "ten_dieu": "Gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 03 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị quy định tại khoản 1 Điều này, trường hợp kiến nghị gia hạn thời hạn cho vay đặc biệt đối với bên vay đặc biệt, Ban kiểm soát đặc biệt gửi 02 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ) đối với trường hợp bên vay đặc biệt không phải là quỹ tín dụng nhân dân hoặc gửi 01 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước Khu vực đối với trường hợp bên vay đặc biệt là quỹ tín dụng nhân dân. Khi gửi hồ sơ đề nghị, Ban kiểm soát đặc biệt gửi kèm theo văn bản của Ban kiểm soát đặc biệt có ý kiến về các nội dung sau:\na) Tình hình hoạt động, khả năng chi trả của bên vay đặc biệt; việc bên vay đặc biệt khắc phục tình trạng rút tiền hàng loạt; ý kiến cụ thể về việc bên vay đặc biệt đã sử dụng hết tài sản bảo đảm quy định tại khoản 1 Điều 14 Thông tư này đối với trường hợp bên vay đặc biệt đề nghị sử dụng tài sản bảo đảm quy định tại khoản 2 Điều 14 Thông tư này hoặc ý kiến cụ thể đối với giải trình của bên vay đặc biệt về việc bên vay đặc biệt chưa có Danh mục tài sản bảo đảm cho khoản vay đặc biệt tại thời điểm đề nghị gia hạn thời hạn vay đặc biệt đối với trường hợp đề nghị gia hạn thời hạn vay đặc biệt không có tài sản bảo đảm theo quy định tại Điều 16 Thông tư này;\nb) Bên vay đặc biệt chưa có phương án cơ cấu lại đã được phê duyệt hoặc thay đổi phương án cơ cấu lại nhưng chưa được phê duyệt; phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại đang trình Ngân hàng Nhà nước (nếu có);\nc) Kiến nghị gia hạn thời hạn cho vay đặc biệt đối với bên vay đặc biệt, lý do kiến nghị; ý kiến cụ thể về số tiền, thời hạn, tài sản bảo đảm (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "19",
+   "ten_dieu": "Gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 20 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị của bên vay đặc biệt và văn bản ý kiến của Ban kiểm soát đặc biệt quy định tại khoản 1, khoản 2 Điều này, Thống đốc Ngân hàng Nhà nước hoặc Giám đốc Ngân hàng Nhà nước Khu vực xem xét, quyết định việc gia hạn thời hạn cho vay đặc biệt đối với bên vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "20",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt; nhận cầm cố, nhận thế chấp tài",
+   "khoan": "",
+   "fns": [],
+   "text": "sản bảo đảm; giải ngân cho vay đặc biệt",
+   "amendments": []
+  },
+  {
+   "dieu": "20",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt; nhận cầm cố, nhận thế chấp tài",
+   "khoan": "1",
+   "fns": [],
+   "text": "Ký hợp đồng cho vay đặc biệt, nhận cầm cố, nhận thế chấp tài sản bảo đảm (nếu có):\na) Trong thời hạn tối đa 03 ngày làm việc kể từ ngày nhận được Quyết định cho vay đặc biệt của Ngân hàng Nhà nước (trường hợp bên vay đặc biệt không phải là quỹ tín dụng nhân dân) hoặc kể từ ngày ký ban hành Quyết định cho vay đặc biệt của Ngân hàng Nhà nước (trường hợp bên vay đặc biệt là quỹ tín dụng nhân dân), căn cứ Quyết định này và các quy định của pháp luật có liên quan, Giám đốc Ngân hàng Nhà nước Khu vực ký hợp đồng cho vay đặc biệt, trong đó có nội dung về nhận cầm cố, nhận thế chấp tài sản bảo đảm đối với trường hợp cho vay đặc biệt có tài sản bảo đảm. Trường hợp tài sản bảo đảm là quyền đòi nợ gốc, khoản lãi phải thu theo quy định tại khoản 2 Điều 14 Thông tư này, bên vay đặc biệt bảo quản, lưu giữ các hồ sơ tín dụng phát sinh quyền đòi nợ, khoản lãi phải thu theo hướng dẫn của Ban kiểm soát đặc biệt;\nb) Trường hợp khoản vay đặc biệt có tài sản bảo đảm là giấy tờ có giá, trong thời hạn 01 ngày làm việc kể từ ngày ký hợp đồng cho vay đặc biệt, Ngân hàng Nhà nước Khu vực gửi hợp đồng cho vay đặc biệt đã ký cho Sở Giao dịch Ngân hàng Nhà nước và bên vay đặc biệt gửi Sở Giao dịch Ngân hàng Nhà nước văn bản cần thiết để thực hiện thủ tục cầm cố giấy tờ có giá theo quy định của Thống đốc Ngân hàng Nhà nước về việc lưu ký và sử dụng giấy tờ có giá tại Ngân hàng Nhà nước;\nc) Trong thời hạn 02 ngày làm việc kể từ ngày nhận được hợp đồng cho vay đặc biệt đã ký và văn bản của bên vay đặc biệt gửi theo quy định tại điểm b khoản này, Sở Giao dịch Ngân hàng Nhà nước thực hiện hạch toán, cầm cố tài sản bảo đảm là giấy tờ có giá tại Danh mục tài sản bảo đảm đính kèm hợp đồng cho vay đặc biệt đã ký và thông báo bằng văn bản cho Ngân hàng Nhà nước Khu vực về việc đã hoàn thành hạch toán, cầm cố các giấy tờ có giá này.",
+   "amendments": []
+  },
+  {
+   "dieu": "20",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt; nhận cầm cố, nhận thế chấp tài",
+   "khoan": "2",
+   "fns": [],
+   "text": "Giải ngân cho vay đặc biệt đối với tổ chức tín dụng được kiểm soát đặc biệt:\na) Khi có nhu cầu được giải ngân vốn vay đặc biệt, bên vay đặc biệt gửi văn bản đề nghị giải ngân đến Ban kiểm soát đặc biệt, trong đó nêu rõ số tiền, thời điểm, lý do đề nghị giải ngân;\nb) Trên cơ sở nhu cầu sử dụng vốn vay đặc biệt của bên vay đặc biệt, Ban kiểm soát đặc biệt xem xét, có ý kiến đối với văn bản đề nghị giải ngân của bên vay đặc biệt. Trường hợp đồng ý, trong thời hạn 02 ngày làm việc kể từ ngày nhận được văn bản đề nghị giải ngân, Ban kiểm soát đặc biệt có văn bản nêu rõ số tiền, thời điểm giải ngân kèm theo văn bản đề nghị giải ngân của bên vay đặc biệt gửi Ngân hàng Nhà nước Khu vực;\nc) Trên cơ sở hợp đồng cho vay đặc biệt đã ký, trong thời hạn 03 ngày làm việc kể từ ngày nhận được đầy đủ các văn bản từ Ban kiểm soát đặc biệt quy định tại điểm b khoản này và văn bản thông báo của Sở Giao dịch Ngân hàng Nhà nước quy định tại điểm c khoản 1 Điều này (nếu có), Ngân hàng Nhà nước Khu vực giải ngân cho vay đặc biệt;\nd) Ngân hàng Nhà nước Khu vực chỉ giải ngân cho vay đặc biệt sau khi đã hoàn thành thủ tục nhận tài sản bảo đảm đối với khoản cho vay đặc biệt có tài sản bảo đảm.",
+   "amendments": []
+  },
+  {
+   "dieu": "21",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "Bên vay đặc biệt được sử dụng tiền vay đặc biệt để thực hiện hoạt động ngân hàng, hoạt động kinh doanh (bao gồm hoạt động chi trả tiền gửi, tiền vay cho tổ chức, cá nhân) theo quy định tại Giấy phép và phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "22",
+   "ten_dieu": "Số tiền, thời hạn cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Số tiền, thời hạn cho vay đặc biệt thực hiện theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "22",
+   "ten_dieu": "Số tiền, thời hạn cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Thời hạn cho vay đặc biệt không vượt quá thời hạn thực hiện phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "23",
+   "ten_dieu": "Lãi suất",
+   "khoan": "1",
+   "fns": [],
+   "text": "Lãi suất cho vay đặc biệt bằng 0%/năm.",
+   "amendments": []
+  },
+  {
+   "dieu": "23",
+   "ten_dieu": "Lãi suất",
+   "khoan": "2",
+   "fns": [],
+   "text": "Lãi suất đối với nợ gốc cho vay đặc biệt quá hạn bằng lãi suất cho vay cầm cố của Ngân hàng Nhà nước tại ngày chuyển nợ quá hạn.",
+   "amendments": []
+  },
+  {
+   "dieu": "23",
+   "ten_dieu": "Lãi suất",
+   "khoan": "3",
+   "fns": [],
+   "text": "Không áp dụng lãi suất đối với nợ lãi chậm trả.",
+   "amendments": []
+  },
+  {
+   "dieu": "24",
+   "ten_dieu": "Tài sản bảo đảm, điều kiện tài sản bảo đảm",
+   "khoan": "1",
+   "fns": [],
+   "text": "Tài sản bảo đảm bao gồm các tài sản quy định tại khoản 1, điểm a khoản 2 Điều 14 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "24",
+   "ten_dieu": "Tài sản bảo đảm, điều kiện tài sản bảo đảm",
+   "khoan": "2",
+   "fns": [],
+   "text": "Điều kiện tài sản bảo đảm thực hiện theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt và phải đáp ứng các điều kiện sau đây:\na) Tài sản bảo đảm là giấy tờ có giá quy định tại điểm a khoản 1 Điều 14 Thông tư này phải đáp ứng đầy đủ các điều kiện quy định tại điểm a, điểm b khoản 1 Điều 15 Thông tư này;\nb) Tài sản bảo đảm là giấy tờ có giá quy định tại điểm b khoản 1 Điều 14 Thông tư này phải đáp ứng đầy đủ các điều kiện quy định tại điểm a, điểm b và điểm c khoản 1 Điều 15 Thông tư này;\nc) Tài sản bảo đảm là trái phiếu quy định tại điểm c khoản 1 Điều 14 Thông tư này phải đáp ứng đầy đủ các điều kiện quy định tại điểm a, điểm b, điểm c khoản 1 Điều 15 Thông tư này và đang được bảo đảm bằng tài sản;\nd) Đối với tài sản bảo đảm là quyền đòi nợ gốc, khoản cấp tín dụng theo hợp đồng, thỏa thuận cấp tín dụng phát sinh quyền đòi nợ gốc phải là khoản cấp tín dụng bằng đồng Việt Nam, đang được bảo đảm bằng tài sản, đang được phân loại nợ vào nhóm 1 (nợ đủ tiêu chuẩn) theo quy định của Ngân hàng Nhà nước về phân loại tài sản có của tổ chức tín dụng, không bao gồm khoản cho vay được cơ cấu lại thời hạn trả nợ theo quy định của Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "24",
+   "ten_dieu": "Tài sản bảo đảm, điều kiện tài sản bảo đảm",
+   "khoan": "3",
+   "fns": [],
+   "text": "Giá trị tài sản bảo đảm\na) Giá trị của các tài sản bảo đảm quy định tại khoản 1 Điều này được xác định theo Phụ lục IV ban hành kèm theo Thông tư này;\nb) Giá trị quy đổi (nếu có) của tài sản bảo đảm được xác định theo phương án phục hồi, phương án chuyển giao bắt buộc;\nc) Tại thời điểm đề nghị vay đặc biệt, tổ chức tín dụng phải bảo đảm tổng giá trị hoặc tổng giá trị quy đổi (trường hợp phương án phục hồi, phương án chuyển giao bắt buộc có nội dung về giá trị quy đổi) của các tài sản bảo đảm đủ điều kiện không thấp hơn số tiền đề nghị vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "24",
+   "ten_dieu": "Tài sản bảo đảm, điều kiện tài sản bảo đảm",
+   "khoan": "4",
+   "fns": [],
+   "text": "Bổ sung, thay thế tài sản bảo đảm\na) Trường hợp có tài sản bảo đảm không đáp ứng đủ các điều kiện quy định tại khoản 2 Điều này dẫn đến tổng giá trị hoặc tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện thấp hơn số dư nợ gốc vay đặc biệt thì bên vay đặc biệt phải thực hiện bổ sung, thay thế tài sản bảo đảm để tổng giá trị hoặc tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện không thấp hơn số dư nợ gốc vay đặc biệt;\nb) Việc theo dõi, đánh giá điều kiện của tài sản bảo đảm, trình tự bổ sung, thay thế tài sản bảo đảm (bao gồm cả bổ sung tài sản bảo đảm để tiếp tục giải ngân vốn vay đặc biệt) thực hiện theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "25",
+   "ten_dieu": "Cho vay đặc biệt không có tài sản bảo đảm",
+   "khoan": "",
+   "fns": [],
+   "text": "Tổ chức tín dụng được vay đặc biệt không có tài sản bảo đảm trong trường hợp phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt có biện pháp hỗ trợ vay đặc biệt không có tài sản bảo đảm từ Ngân hàng Nhà nước và tổ chức tín dụng chưa có Danh mục tài sản bảo đảm được tổ chức tín dụng lập, Ban kiểm soát đặc biệt xác nhận theo quy định tại điểm b khoản 1 Điều 27 và Phụ lục IIIB ban hành kèm theo Thông tư này khi đề nghị vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "26",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Bên vay đặc biệt phải trả nợ vay đặc biệt cho Ngân hàng Nhà nước theo lộ trình tại phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "26",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Bên vay đặc biệt có thể trả nợ vay đặc biệt trước hạn; bên vay đặc biệt không phải trả phí trả nợ trước hạn.",
+   "amendments": []
+  },
+  {
+   "dieu": "26",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trường hợp không bổ sung, thay thế tài sản bảo đảm theo quy định tại khoản 4 Điều 24 Thông tư này, bên vay đặc biệt phải trả nợ gốc với số tiền tối thiểu bằng số chênh lệch giữa số dư nợ gốc cho vay đặc biệt so với tổng giá trị hoặc tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện; thời hạn trả nợ thực hiện theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "26",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "4",
+   "fns": [],
+   "text": "Trường hợp bị phát hiện sử dụng tiền vay đặc biệt không đúng mục đích, bên vay đặc biệt phải trả nợ như sau:\na) Số tiền phải trả nợ bao gồm số tiền vay đặc biệt bị phát hiện sử dụng không đúng mục đích và số tiền lãi phát sinh trên số tiền vay đặc biệt bị phát hiện sử dụng không đúng mục đích với mức lãi suất bằng lãi suất cho vay cầm cố của Ngân hàng Nhà nước;\nb) Thời hạn trả nợ, cách xác định số tiền lãi phải trả thực hiện theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "26",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "5",
+   "fns": [],
+   "text": "Trường hợp bên vay đặc biệt không trả nợ theo quy định tại khoản 1, khoản 3 hoặc khoản 4 Điều này, Ngân hàng Nhà nước xử lý như sau:\na) Trường hợp bên vay đặc biệt không trả nợ theo quy định tại khoản 1 Điều này, Ngân hàng Nhà nước chuyển dư nợ khoản cho vay đặc biệt sang theo dõi quá hạn và áp dụng lãi suất quy định tại khoản 2 Điều 23 Thông tư này đối với số tiền nợ gốc cho vay đặc biệt không trả đúng hạn theo quy định của Ngân hàng Nhà nước về phương pháp tính và hạch toán thu, trả lãi trong hoạt động nhận tiền gửi và cho vay giữa Ngân hàng Nhà nước với tổ chức tín dụng;\nb) Trường hợp bên vay đặc biệt không trả nợ theo quy định tại khoản 3 Điều này, Ngân hàng Nhà nước áp dụng lãi suất bằng lãi suất cho vay cầm cố của Ngân hàng Nhà nước tại ngày kết thúc thời hạn bổ sung, thay thế tài sản bảo đảm đối với số nợ gốc chưa được trả, trong khoảng thời gian từ ngày tiếp theo ngày kết thúc thời hạn trả nợ đến ngày bên vay đặc biệt trả số nợ gốc chưa được trả;\nc) Trích tài khoản của bên vay đặc biệt tại Ngân hàng Nhà nước để thu hồi số tiền bên vay đặc biệt phải trả (bao gồm số nợ gốc chưa được trả và số tiền lãi phải trả) trong thời hạn 05 ngày làm việc kể ngày có văn bản thông báo cho bên vay đặc biệt về việc trích tài khoản để thu hồi nợ; trường hợp chưa thu hồi đủ số tiền bên vay đặc biệt phải trả, Ngân hàng Nhà nước tiếp tục theo dõi, trích tài khoản của bên vay đặc biệt cho đến khi thu hồi hết nợ;\nd) Thu hồi nợ (gốc, lãi) cho vay đặc biệt từ tiền bên vay đặc biệt thu hồi được từ xử lý các tài sản bảo đảm cho khoản cho vay đặc biệt;\nđ) Thu hồi nợ (gốc, lãi) cho vay đặc biệt từ các nguồn khác của bên vay đặc biệt (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "26",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "6",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt được sử dụng để thanh toán tiền mua nợ, mua tài sản khác của tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt mà bên vay đặc biệt không trả nợ theo quy định tại khoản 1, khoản 3 hoặc khoản 4 Điều này, ngoài các biện pháp xử lý quy định tại khoản 5 Điều này, Ngân hàng Nhà nước, tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc thực hiện các biện pháp xử lý như sau:\na) Tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc cho vay, mua tài sản của bên vay đặc biệt, thực hiện các biện pháp khác để bên vay đặc biệt có nguồn hoàn trả đầy đủ khoản vay đặc biệt cho Ngân hàng Nhà nước; thời hạn thực hiện các biện pháp xử lý này theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt;\nb) Ngân hàng Nhà nước trích tài khoản tại Ngân hàng Nhà nước của tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc là tổ chức tín dụng trong nước để thu hồi nợ cho vay đặc biệt trong trường hợp tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc không thực hiện quy định tại điểm a khoản này; việc trích tài khoản được thực hiện kể từ ngày làm việc tiếp theo của ngày kết thúc thời hạn thực hiện biện pháp xử lý quy định tại điểm a khoản này cho đến khi thu hồi hết nợ.",
+   "amendments": []
+  },
+  {
+   "dieu": "27",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Sau khi phương án chuyển giao bắt buộc, phương án phục hồi đã được phê duyệt, khi có nhu cầu vay đặc biệt, tổ chức tín dụng được kiểm soát đặc biệt gửi đến Ban kiểm soát đặc biệt 03 bộ hồ sơ đề nghị Ngân hàng Nhà nước cho vay đặc biệt. Hồ sơ đề nghị bao gồm:\na) Giấy đề nghị vay đặc biệt, trong đó nêu rõ: tên tổ chức tín dụng; số tài khoản bằng đồng Việt Nam mở tại Ngân hàng Nhà nước Khu vực; số tiền, mục đích sử dụng tiền vay đặc biệt, khoản vay đặc biệt có tài sản bảo đảm hoặc không có tài sản bảo đảm, thời hạn, việc trả nợ vay đặc biệt; cam kết sử dụng tiền vay đúng mục đích, tuân thủ quy định của pháp luật về cho vay đặc biệt và các nội dung đề nghị vay đặc biệt phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt;\nb) Danh mục tài sản bảo đảm cho khoản vay đặc biệt theo Phụ lục IIIB ban hành kèm theo Thông tư này đối với trường hợp đề nghị vay đặc biệt có tài sản bảo đảm.",
+   "amendments": []
+  },
+  {
+   "dieu": "27",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 02 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị quy định tại khoản 1 Điều này, trường hợp kiến nghị cho vay đặc biệt đối với tổ chức tín dụng, Ban kiểm soát đặc biệt gửi 02 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ) đối với trường hợp tổ chức tín dụng không phải là quỹ tín dụng nhân dân hoặc gửi 01 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước Khu vực đối với trường hợp tổ chức tín dụng là quỹ tín dụng nhân dân. Khi gửi hồ sơ đề nghị, Ban kiểm soát đặc biệt gửi kèm theo văn bản của Ban kiểm soát đặc biệt kiến nghị cụ thể về số tiền, mục đích sử dụng tiền cho vay đặc biệt, khoản vay đặc biệt có tài sản bảo đảm hoặc không có tài sản bảo đảm, thời hạn, việc trả nợ khoản cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "27",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 35 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị của tổ chức tín dụng và văn bản ý kiến của Ban kiểm soát đặc biệt quy định tại khoản 1, khoản 2 Điều này, Thống đốc Ngân hàng Nhà nước xem xét, quyết định việc cho vay đặc biệt đối với tổ chức tín dụng không phải là quỹ tín dụng nhân dân, Giám đốc Ngân hàng Nhà nước Khu vực xem xét, quyết định việc cho vay đặc biệt đối với tổ chức tín dụng là quỹ tín dụng nhân dân.",
+   "amendments": []
+  },
+  {
+   "dieu": "28",
+   "ten_dieu": "Miễn tiền lãi vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "Tổ chức tín dụng được miễn tiền lãi vay đặc biệt từ Ngân hàng Nhà nước trong trường hợp phương án cơ cấu lại đã được phê duyệt có biện pháp hỗ trợ miễn tiền lãi vay đặc biệt từ Ngân hàng Nhà nước và tổ chức tín dụng có lỗ lũy kế lớn hơn 50% giá trị của vốn điều lệ và các quỹ dự trữ ghi trong báo cáo tài chính đã được kiểm toán gần nhất hoặc theo kết luận thanh tra, kiểm toán của cơ quan nhà nước có thẩm quyền.",
+   "amendments": []
+  },
+  {
+   "dieu": "29",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt; nhận cầm cố, nhận thế chấp tài",
+   "khoan": "",
+   "fns": [],
+   "text": "sản bảo đảm; giải ngân cho vay đặc biệt",
+   "amendments": []
+  },
+  {
+   "dieu": "29",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt; nhận cầm cố, nhận thế chấp tài",
+   "khoan": "1",
+   "fns": [],
+   "text": "Việc ký hợp đồng cho vay đặc biệt, nhận cầm cố, nhận thế chấp tài sản bảo đảm (nếu có), giải ngân cho vay đặc biệt thực hiện theo quy định tại Điều 20 Thông tư này, trừ quy định tại khoản 2 Điều này.",
+   "amendments": []
+  },
+  {
+   "dieu": "29",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt; nhận cầm cố, nhận thế chấp tài",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trường hợp tài sản bảo đảm là quyền đòi nợ gốc, việc bảo quản, lưu giữ các hồ sơ tín dụng phát sinh quyền đòi nợ gốc thực hiện theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "29",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt; nhận cầm cố, nhận thế chấp tài",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trong thời hạn cho vay đặc biệt, trường hợp dư nợ gốc vay đặc biệt thấp hơn dư nợ gốc vay đặc biệt tối đa theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt, bên vay đặc biệt được giải ngân thêm vốn vay đặc biệt; việc giải ngân thêm vốn vay đặc biệt thực hiện theo quy định tại khoản 2 Điều 20 Thông tư này và theo phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt. Chương IIIa17",
+   "amendments": []
+  },
+  {
+   "dieu": "29a",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt, số tiền, thời hạn, lãi suất",
+   "khoan": "",
+   "fns": [],
+   "text": "cho vay đặc biệt",
+   "amendments": []
+  },
+  {
+   "dieu": "29a",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt, số tiền, thời hạn, lãi suất",
+   "khoan": "1",
+   "fns": [],
+   "text": "Tổ chức bảo hiểm tiền gửi chỉ được sử dụng tiền vay đặc biệt để chi trả tiền bảo hiểm.",
+   "amendments": []
+  },
+  {
+   "dieu": "29a",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt, số tiền, thời hạn, lãi suất",
+   "khoan": "2",
+   "fns": [],
+   "text": "Số tiền cho vay đặc biệt do Ngân hàng Nhà nước quyết định theo đề nghị của tổ chức bảo hiểm tiền gửi và không vượt quá số tiền trong quỹ dự phòng nghiệp vụ không đủ để trả tiền bảo hiểm theo quy định tại khoản 1 Điều 38 Luật số 111/2025/QH15.",
+   "amendments": []
+  },
+  {
+   "dieu": "29a",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt, số tiền, thời hạn, lãi suất",
+   "khoan": "3",
+   "fns": [],
+   "text": "Thời hạn cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt theo đề nghị của tổ chức bảo hiểm tiền gửi phù hợp với dự kiến của tổ chức bảo hiểm tiền gửi về các nguồn trả nợ vay đặc biệt theo quy định tại khoản 2 Điều 38 Luật số",
+   "amendments": []
+  },
+  {
+   "dieu": "29a",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt, số tiền, thời hạn, lãi suất",
+   "khoan": "4",
+   "fns": [],
+   "text": "Lãi suất cho vay đặc biệt:\na) Lãi suất đối với nợ gốc cho vay đặc biệt, bao gồm nợ gốc trong hạn, nợ gốc được gia hạn thời hạn và nợ gốc quá hạn là 0%/năm;\nb) Không áp dụng lãi suất đối với nợ lãi chậm trả.",
+   "amendments": []
+  },
+  {
+   "dieu": "29b",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Khi có nhu cầu vay đặc biệt, tổ chức bảo hiểm tiền gửi gửi 02 bộ hồ sơ đề nghị cho vay đặc biệt đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ). Hồ sơ đề nghị gồm:\na) Giấy đề nghị vay đặc biệt, trong đó nêu rõ: số tiền, thời hạn đề nghị vay đặc biệt, mục đích sử dụng tiền vay đặc biệt; lý do đề nghị vay đặc biệt; số tài khoản bằng đồng Việt Nam mở tại Sở Giao dịch - Ngân hàng Nhà nước; cam kết sử dụng tiền vay đúng mục đích và tuân thủ quy định của pháp luật về cho vay đặc biệt;\nb) Báo cáo cụ thể các nội dung: tổ chức bảo hiểm tiền gửi thuộc trường hợp được vay đặc biệt Ngân hàng Nhà nước theo quy định tại khoản 1 Điều 38 Luật số 111/2025/QH15; giải trình cụ thể về số tiền đề nghị vay đặc biệt không vượt quá số tiền trong quỹ dự phòng nghiệp vụ không đủ để trả tiền bảo hiểm, thời hạn vay đặc biệt; lộ trình trả nợ vay đặc biệt và nguồn dự kiến trả nợ vay đặc biệt Ngân hàng Nhà nước (trong đó nêu rõ các nguồn tiền quy định tại khoản 2 Điều 38 Luật số 111/2025/QH15);\nc) Nghị quyết của Hội đồng quản trị tổ chức bảo hiểm tiền gửi thông qua việc đề nghị vay đặc biệt Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "29b",
+   "ten_dieu": "Trình tự cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 20 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị của tổ chức bảo hiểm tiền gửi, Thống đốc Ngân hàng Nhà nước xem xét, quyết định việc cho vay đặc biệt đối với tổ chức bảo hiểm tiền gửi.",
+   "amendments": []
+  },
+  {
+   "dieu": "29c",
+   "ten_dieu": "Gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Khi có nhu cầu gia hạn thời hạn vay đặc biệt, trong thời hạn tối thiểu 40 ngày làm việc trước ngày đến hạn trả nợ, tổ chức bảo hiểm tiền gửi gửi 02 bộ hồ sơ đề nghị gia hạn thời hạn cho vay đặc biệt đến Ngân hàng Nhà nước. Hồ sơ đề nghị gồm:\na) Giấy đề nghị gia hạn thời hạn vay đặc biệt, trong đó nêu rõ: tên tổ chức bảo hiểm tiền gửi; lý do, số tiền, thời hạn đề nghị gia hạn; cam kết tuân thủ quy định của pháp luật về việc cho vay đặc biệt;\nb) Báo cáo cụ thể các nội dung: Giải trình cụ thể về số tiền, thời hạn đề nghị gia hạn; lý do tổ chức bảo hiểm tiền gửi chưa trả được nợ vay đặc biệt (trong đó nêu rõ các biện pháp đã thực hiện để trả nợ vay đặc biệt; tình hình thực hiện lộ trình trả nợ vay đặc biệt, nguồn trả nợ vay đặc biệt đã báo cáo Ngân hàng Nhà nước tại Hồ sơ đề nghị cho vay đặc biệt); các biện pháp dự kiến thực hiện để trả nợ vay đặc biệt, lộ trình trả nợ vay đặc biệt và nguồn dự kiến trả nợ vay đặc biệt (trong đó nêu rõ các nguồn tiền quy định tại khoản 2 Điều 38 Luật số\nc) Nghị quyết của Hội đồng quản trị tổ chức bảo hiểm tiền gửi thông qua đề nghị gia hạn thời hạn cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "29c",
+   "ten_dieu": "Gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 20 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị của tổ chức bảo hiểm tiền gửi, Thống đốc Ngân hàng Nhà nước xem xét, quyết định việc gia hạn thời hạn cho vay đặc biệt đối với tổ chức bảo hiểm tiền gửi.",
+   "amendments": []
+  },
+  {
+   "dieu": "29d",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt, giải ngân khoản vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Trên cơ sở Quyết định cho vay đặc biệt quy định tại khoản 2 Điều 29b Thông tư này, Ngân hàng Nhà nước (Sở Giao dịch) và tổ chức bảo hiểm tiền gửi ký hợp đồng cho vay đặc biệt với các nội dung cơ bản theo Phụ lục VII ban hành kèm theo Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "29d",
+   "ten_dieu": "Ký hợp đồng cho vay đặc biệt, giải ngân khoản vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Giải ngân cho vay đặc biệt:\na) Khi có nhu cầu được giải ngân vốn vay đặc biệt, tổ chức bảo hiểm tiền gửi gửi văn bản đề nghị giải ngân vốn vay đặc biệt đến Ngân hàng Nhà nước (Sở Giao dịch); trong đó nêu rõ số tiền, thời điểm, lý do đề nghị giải ngân;\nb) Trên cơ sở hợp đồng cho vay đặc biệt đã ký, trong thời hạn 02 ngày làm việc kể từ ngày nhận được văn bản đề nghị giải ngân vốn vay đặc biệt, Ngân hàng Nhà nước (Sở Giao dịch) phê duyệt, giải ngân vốn vay đặc biệt theo số tiền tại văn bản đề nghị giải ngân vốn vay đặc biệt của tổ chức bảo hiểm tiền gửi.",
+   "amendments": []
+  },
+  {
+   "dieu": "29đ",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Khi khoản vay đặc biệt đến hạn, tổ chức bảo hiểm tiền gửi phải trả hết nợ cho Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "29đ",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Tổ chức bảo hiểm tiền gửi có thể trả nợ vay đặc biệt trước hạn; tổ chức bảo hiểm tiền gửi không phải trả phí trả nợ trước hạn.",
+   "amendments": []
+  },
+  {
+   "dieu": "29đ",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trường hợp tổ chức bảo hiểm tiền gửi có tiền thu được từ các nguồn quy định tại khoản 2 Điều 38 Luật số 111/2025/QH15, trong thời hạn 05 ngày làm việc đầu tháng tiếp theo (tháng T+1), tổ chức bảo hiểm tiền gửi phải sử dụng số tiền thu được trong tháng trước liền kề (tháng T) để trả nợ vay đặc biệt Ngân hàng Nhà nước sau khi trừ đi số tiền bảo hiểm phải trả cho người được bảo hiểm tiền gửi theo quy định của Luật số 111/2025/QH15 (nếu có phát sinh) và số tiền thu phí bảo hiểm được sử dụng để bù đắp các khoản chi theo quy định tại khoản 5 Điều 30 Luật số 111/2025/QH15.",
+   "amendments": []
+  },
+  {
+   "dieu": "29đ",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "4",
+   "fns": [],
+   "text": "Trường hợp bị phát hiện không trả nợ vay đặc biệt theo quy định tại khoản 3 Điều này, trong thời hạn 07 ngày làm việc kể từ ngày Ngân hàng Nhà nước có văn bản thông báo vi phạm theo điểm c khoản 2, điểm c khoản 3 Điều 36b Thông tư này, tổ chức bảo hiểm tiền gửi phải trả nợ số tiền vay đặc biệt phải trả theo quy định nhưng chưa được trả đúng hạn.",
+   "amendments": []
+  },
+  {
+   "dieu": "29đ",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "5",
+   "fns": [],
+   "text": "Trường hợp qua công tác thanh tra, giám sát phát hiện tổ chức bảo hiểm tiền gửi sử dụng số tiền vay đặc biệt không đúng mục đích, trong thời hạn 07 ngày làm việc kể từ ngày Ngân hàng Nhà nước có văn bản thông báo vi phạm theo điểm c khoản 2, điểm c khoản 3 Điều 36b Thông tư này, tổ chức bảo hiểm tiền gửi phải trả nợ số tiền vay đặc biệt bị phát hiện sử dụng không đúng mục đích.",
+   "amendments": []
+  },
+  {
+   "dieu": "29đ",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "6",
+   "fns": [],
+   "text": "Trường hợp tổ chức bảo hiểm tiền gửi không trả nợ theo quy định tại khoản 1 Điều này, Ngân hàng Nhà nước sẽ áp dụng các biện pháp xử lý sau:\na) Chuyển dư nợ khoản vay đặc biệt sang theo dõi quá hạn theo quy định của Ngân hàng Nhà nước về phương pháp tính và hạch toán thu, trả lãi trong hoạt động nhận tiền gửi và cho vay giữa Ngân hàng Nhà nước với tổ chức tín dụng và các tổ chức khác;\nb) Trích tiền từ tài khoản của tổ chức bảo hiểm tiền gửi tại Ngân hàng Nhà nước để thu hồi nợ vay đặc biệt quá hạn trong thời hạn 05 ngày làm việc kể từ ngày Ngân hàng Nhà nước có văn bản thông báo cho tổ chức bảo hiểm tiền gửi về việc trích tiền từ tài khoản của tổ chức bảo hiểm tiền gửi tại Ngân hàng Nhà nước để thu nợ; trường hợp chưa thu hồi đủ số tiền vay đặc biệt phải trả, Ngân hàng Nhà nước tiếp tục theo dõi, trích tiền từ tài khoản của tổ chức bảo hiểm tiền gửi cho đến khi thu hồi hết nợ.",
+   "amendments": []
+  },
+  {
+   "dieu": "29đ",
+   "ten_dieu": "Trả nợ vay đặc biệt",
+   "khoan": "7",
+   "fns": [],
+   "text": "Trường hợp tổ chức bảo hiểm tiền gửi không trả nợ theo quy định tại khoản 4 và khoản 5 Điều này, Ngân hàng Nhà nước thực hiện trích tiền từ tài khoản của tổ chức bảo hiểm tiền gửi tại Ngân hàng Nhà nước để thu hồi nợ vay đặc biệt vào ngày làm việc tiếp theo ngày hết thời hạn trả nợ vay đặc biệt theo quy định tại khoản 4 và khoản 5 Điều này; trường hợp chưa thu hồi đủ số tiền vay đặc biệt phải trả, Ngân hàng Nhà nước tiếp tục theo dõi, trích tiền từ tài khoản của tổ chức bảo hiểm tiền gửi cho đến khi thu hồi hết nợ.",
+   "amendments": []
+  },
+  {
+   "dieu": "30",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "đối với tổ chức tín dụng bị rút tiền hàng loạt",
+   "amendments": []
+  },
+  {
+   "dieu": "30",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [
+    19
+   ],
+   "text": "Khi có nhu cầu vay đặc biệt quy định tại điểm c khoản 1 Điều 35 Luật số 111/2025/QH15, điểm a khoản 2, điểm a khoản 3 Điều 4 Thông tư này, tổ chức tín dụng gửi hồ sơ đề nghị đến tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác theo quy định nội bộ của tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác về việc cho vay đặc biệt đối với tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "30",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Trong thời hạn tối đa 05 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị quy định tại khoản 1 Điều này, trường hợp có thể cho vay đặc biệt, tổ chức bảo hiểm tiền gửi20, tổ chức tín dụng khác gửi hồ sơ đề nghị quy định tại khoản 1 Điều này để lấy ý kiến Ngân hàng Nhà nước Khu vực (trường hợp tổ chức tín dụng đề nghị vay đặc biệt là quỹ tín dụng nhân dân) hoặc Cục Quản lý, giám sát tổ chức tín dụng (trường hợp tổ chức tín dụng đề nghị vay đặc biệt không phải là quỹ tín dụng nhân dân) về các nội dung sau:\na) Thông tin về việc tổ chức tín dụng đề nghị vay đặc biệt bị rút tiền hàng loạt;\nb) Nội dung về biện pháp vay đặc biệt tổ chức bảo hiểm tiền gửi21, tổ chức tín dụng khác trong phương án khắc phục, phương án cơ cấu lại đã được phê duyệt của tổ chức tín dụng đề nghị vay đặc biệt (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "30",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "3",
+   "fns": [
+    22
+   ],
+   "text": "Tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác xem xét, quyết định đối với đề nghị vay đặc biệt của tổ chức tín dụng theo quy định nội bộ về cho vay đặc biệt của mình.",
+   "amendments": []
+  },
+  {
+   "dieu": "30",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "4",
+   "fns": [
+    23
+   ],
+   "text": "Khi có nhu cầu gia hạn thời hạn của khoản vay đặc biệt quy định tại điểm c khoản 1 Điều 35 Luật số 111/2025/QH15, điểm a khoản 2, điểm a khoản 3 Điều 4 Thông tư này:\na) Bên vay đặc biệt gửi hồ sơ đề nghị đến bên cho vay đặc biệt theo quy định nội bộ của bên cho vay đặc biệt về việc cho vay đặc biệt đối với tổ chức tín dụng;\nb) Bên cho vay đặc biệt xem xét, quyết định việc gia hạn thời hạn cho vay đặc biệt đối với bên vay đặc biệt theo quy định nội bộ về cho vay đặc biệt của mình.",
+   "amendments": []
+  },
+  {
+   "dieu": "31",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "để thực hiện phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt24",
+   "amendments": []
+  },
+  {
+   "dieu": "31",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Khi có nhu cầu vay đặc biệt, gia hạn thời hạn vay đặc biệt quy định tại điểm a, điểm b khoản 1 Điều 35 Luật số 111/2025/QH15, điểm b khoản 2, điểm b, điểm c khoản 3 Điều 4 Thông tư này, tổ chức tín dụng gửi hồ sơ đề nghị đến tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác theo quy định nội bộ của tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác về việc cho vay đặc biệt đối với tổ chức tín dụng.",
+   "amendments": []
+  },
+  {
+   "dieu": "31",
+   "ten_dieu": "Trình tự cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác quyết định cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt theo quy định nội bộ về việc cho vay đặc biệt đối với tổ chức tín dụng và phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Cung cấp đầy đủ, kịp thời, chính xác cho bên cho vay đặc biệt các văn bản về việc vay đặc biệt; chịu trách nhiệm trước pháp luật về tính chính xác, hợp pháp của các văn bản đã cung cấp; tự chịu trách nhiệm về việc tuân thủ quy định của pháp luật về hoạt động cấp tín dụng đối với hợp đồng, thỏa thuận cấp tín dụng phát sinh quyền đòi nợ gốc, khoản lãi phải thu làm tài sản bảo đảm cho khoản vay đặc biệt (trừ trường hợp quyền đòi nợ gốc, khoản lãi phải thu được mua từ tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc).",
+   "amendments": []
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Chịu trách nhiệm về:\na) Tài sản bảo đảm cho khoản vay đặc biệt từ Ngân hàng Nhà nước đáp ứng đầy đủ các điều kiện quy định tại Điều 15 hoặc Điều 24 Thông tư này (trong trường hợp vay đặc biệt có tài sản bảo đảm);\nb) Chỉ sử dụng tài sản bảo đảm quy định tại khoản 2 Điều 14 Thông tư này khi đã sử dụng hết tài sản quy định tại khoản 1 Điều 14 Thông tư này (trường hợp đề nghị vay đặc biệt theo quy định tại điểm a khoản 1 Điều 4 Thông tư này).",
+   "amendments": []
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Sử dụng tiền vay đặc biệt đúng mục đích, trả nợ vay đặc biệt theo quy định tại Thông tư này, phương án cơ cấu lại đã được phê duyệt và hợp đồng cho vay đặc biệt đã ký; cung cấp đầy đủ, kịp thời, chính xác các văn bản chứng minh việc sử dụng tiền vay đặc biệt đúng mục đích theo yêu cầu của đơn vị có trách nhiệm giám sát việc sử dụng tiền vay đặc biệt quy định tại khoản 3 Điều 34, khoản 1 Điều 35 và khoản 2, khoản 5 Điều 36 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "4",
+   "fns": [],
+   "text": "Trong thời gian vay đặc biệt, bên vay đặc biệt có trách nhiệm:\na) Không sử dụng tài sản bảo đảm cho khoản vay đặc biệt vào mục đích khác;\nb) Theo dõi, đánh giá điều kiện của tài sản bảo đảm cho khoản vay đặc biệt; bổ sung, thay thế tài sản bảo đảm; bảo quản, lưu giữ các hồ sơ tín dụng phát sinh quyền đòi nợ gốc, khoản lãi phải thu làm tài sản bảo đảm cho khoản vay đặc biệt theo quy định tại Thông tư này;\nc) Bổ sung tài sản theo quy định tại khoản 1, khoản 2, điểm a và điểm b khoản 3 Điều 24 Thông tư này làm tài sản bảo đảm trong trường hợp vay đặc biệt quy định tại Điều 25 Thông tư này theo phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "5",
+   "fns": [],
+   "text": "Báo cáo Ban kiểm soát đặc biệt:\na) Khi phát sinh trường hợp tài sản bảo đảm không đủ điều kiện quy định tại khoản 4 Điều 14, điểm a khoản 4 Điều 24 Thông tư này hoặc khi đã sử dụng hết tài sản bảo đảm quy định tại khoản 1 Điều 14 Thông tư này;\nb) Số tiền thu hồi từ tài sản bảo đảm và nguồn thu của bên vay đặc biệt quy định tại điểm a, điểm c khoản 3 Điều 17 Thông tư này trong thời hạn 03 ngày làm việc kể từ ngày phát sinh;\nc) Việc trả nợ vay đặc biệt trong thời hạn 02 ngày làm việc kể từ ngày trả nợ;\nd) Kịp thời báo cáo về các vấn đề phát sinh liên quan đến khoản vay đặc biệt và đề xuất biện pháp xử lý.",
+   "amendments": []
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "6",
+   "fns": [],
+   "text": "Xử lý tài sản bảo đảm theo quy định và chuyển tiền thu hồi được từ xử lý tài sản bảo đảm về tài khoản mở tại Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt để trả nợ vay đặc biệt (đối với trường hợp Ngân hàng Nhà nước cho vay đặc biệt).",
+   "amendments": []
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "7",
+   "fns": [
+    27
+   ],
+   "text": "Định kỳ trong thời hạn 05 ngày làm việc đầu tiên hàng tháng và khi cần thiết, bên vay đặc biệt báo cáo dưới hình thức văn bản giấy về việc sử dụng khoản vay đặc biệt, gửi trực tiếp hoặc qua dịch vụ bưu chính đến:\na) Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt (đối với trường hợp Ngân hàng Nhà nước cho vay đặc biệt);\nb) Bên cho vay đặc biệt (đối với trường hợp tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác cho vay đặc biệt).",
+   "amendments": [
+    {
+     "circular": "02/2026/TT-NHNN",
+     "kind": "sửa đổi",
+     "effective": "01/05/2026",
+     "note": "Điểm này được sửa đổi theo quy định tại Điều 12 của Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng, có hiệu lực kể từ ngày 01/05/2026."
+    }
+   ]
+  },
+  {
+   "dieu": "32",
+   "ten_dieu": "Trách nhiệm của bên vay đặc biệt",
+   "khoan": "8",
+   "fns": [],
+   "text": "Thực hiện các trách nhiệm khác quy định tại Thông tư này, quy định của pháp luật có liên quan, hợp đồng cho vay đặc biệt đã ký và các nội dung về biện pháp cho vay đặc biệt tại phương án cơ cấu lại, phương án chuyển giao bắt buộc theo Luật Các tổ chức tín dụng năm 2010 đã được phê duyệt của bên vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "33",
+   "ten_dieu": "Trách nhiệm của tổ chức tín dụng hỗ trợ, bên nhận chuyển",
+   "khoan": "",
+   "fns": [],
+   "text": "giao bắt buộc",
+   "amendments": []
+  },
+  {
+   "dieu": "33",
+   "ten_dieu": "Trách nhiệm của tổ chức tín dụng hỗ trợ, bên nhận chuyển",
+   "khoan": "1",
+   "fns": [],
+   "text": "Thực hiện trách nhiệm quy định tại điểm a khoản 6 Điều 26 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "33",
+   "ten_dieu": "Trách nhiệm của tổ chức tín dụng hỗ trợ, bên nhận chuyển",
+   "khoan": "2",
+   "fns": [],
+   "text": "Phối hợp theo đề nghị của Ban kiểm soát đặc biệt trong việc thực hiện quy định tại Điều 35 Thông tư này (trường hợp cho vay đặc biệt để thực hiện phương án phục hồi, phương án chuyển giao bắt buộc).",
+   "amendments": []
+  },
+  {
+   "dieu": "34",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi, tổ chức tín dụng",
+   "khoan": "",
+   "fns": [],
+   "text": "cho vay đặc biệt28",
+   "amendments": []
+  },
+  {
+   "dieu": "34",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi, tổ chức tín dụng",
+   "khoan": "1",
+   "fns": [],
+   "text": "Xem xét, quyết định việc cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt đối với tổ chức tín dụng theo quy định tại Thông tư này; báo cáo Ngân hàng Nhà nước (đơn vị được lấy ý kiến theo quy định tại khoản 2 Điều 30 Thông tư này) việc chấp thuận hoặc không chấp thuận cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "34",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi, tổ chức tín dụng",
+   "khoan": "2",
+   "fns": [],
+   "text": "Ban hành quy định nội bộ về việc cho vay đặc biệt đối với tổ chức tín dụng, trong đó tối thiểu có các nội dung về hồ sơ đề nghị cho vay đặc biệt, xem xét, quyết định cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt, giải ngân, thu nợ cho vay đặc biệt, tài sản bảo đảm, xử lý tài sản bảo đảm.",
+   "amendments": []
+  },
+  {
+   "dieu": "34",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi, tổ chức tín dụng",
+   "khoan": "3",
+   "fns": [],
+   "text": "Trong trường hợp cho vay đặc biệt theo quy định tại khoản 1a29, khoản 2, khoản 3 Điều 4 Thông tư này:\na) Đầu mối giám sát việc sử dụng vốn vay đặc biệt của bên vay đặc biệt;\nb) Đôn đốc, yêu cầu bên vay đặc biệt trả nợ vay đặc biệt theo quy định tại Thông tư này, phương án cơ cấu lại đã được phê duyệt, hợp đồng cho vay đặc biệt đã ký;\nc) Nhận tài sản bảo đảm, xử lý tài sản bảo đảm theo thỏa thuận với bên vay đặc biệt và quy định của pháp luật về bảo đảm thực hiện nghĩa vụ;\nd) Trong thời hạn 07 ngày làm việc đầu tiên của tháng tiếp theo của tháng có dư nợ cho vay đặc biệt hoặc có thay đổi về khoản cho vay đặc biệt, báo cáo Ngân hàng Nhà nước theo Phụ lục VI ban hành kèm theo Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "34",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi, tổ chức tín dụng",
+   "khoan": "4",
+   "fns": [],
+   "text": "Thực hiện các trách nhiệm khác quy định tại Thông tư này và quy định của pháp luật có liên quan.",
+   "amendments": []
+  },
+  {
+   "dieu": "35",
+   "ten_dieu": "Trách nhiệm của Ban kiểm soát đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Đầu mối giám sát việc bên vay đặc biệt sử dụng vốn vay đặc biệt từ Ngân hàng Nhà nước; trường hợp phát hiện bên vay đặc biệt sử dụng tiền vay đặc biệt không đúng mục đích, Ban kiểm soát đặc biệt thông báo bằng văn bản cho Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "35",
+   "ten_dieu": "Trách nhiệm của Ban kiểm soát đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Đầu mối giám sát các khoản thu của bên vay đặc biệt (bao gồm cả tiền thanh toán, thu hồi từ tài sản bảo đảm cho khoản vay đặc biệt) để kiến nghị thu hồi nợ cho vay đặc biệt của Ngân hàng Nhà nước; đôn đốc, yêu cầu bên vay đặc biệt xử lý tài sản bảo đảm, trả nợ vay đặc biệt theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "35",
+   "ten_dieu": "Trách nhiệm của Ban kiểm soát đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Kiến nghị Thống đốc Ngân hàng Nhà nước việc thu nợ và biện pháp thu nợ đối với khoản cho vay đặc biệt của Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "35",
+   "ten_dieu": "Trách nhiệm của Ban kiểm soát đặc biệt",
+   "khoan": "4",
+   "fns": [],
+   "text": "Trên cơ sở báo cáo của bên vay đặc biệt quy định tại điểm a khoản 5 Điều 32 Thông tư này, đôn đốc bên vay đặc biệt rà soát, bổ sung, thay thế tài sản bảo đảm theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "35",
+   "ten_dieu": "Trách nhiệm của Ban kiểm soát đặc biệt",
+   "khoan": "5",
+   "fns": [],
+   "text": "Thông báo bằng văn bản cho Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt về việc bên vay đặc biệt không trả nợ vay đặc biệt theo quy định tại khoản 3 Điều 17, khoản 3 Điều 26 Thông tư này; thông báo bằng văn bản cho Sở Giao dịch Ngân hàng Nhà nước, Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt về việc tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc không thực hiện quy định tại điểm a khoản 6 Điều 26 Thông tư này và số tiền cần trích từ tài khoản của tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc.",
+   "amendments": []
+  },
+  {
+   "dieu": "35",
+   "ten_dieu": "Trách nhiệm của Ban kiểm soát đặc biệt",
+   "khoan": "6",
+   "fns": [],
+   "text": "Kịp thời báo cáo Thống đốc Ngân hàng Nhà nước vấn đề phát sinh liên quan đến khoản cho vay đặc biệt của Ngân hàng Nhà nước và đề xuất biện pháp xử lý. 6a.30 Cung cấp thông tin cho bên cho vay đặc biệt là tổ chức bảo hiểm tiền gửi, tổ chức tín dụng khác về các vấn đề phát sinh liên quan đến khoản cho vay đặc biệt của bên cho vay đặc biệt đó và kiến nghị biện pháp xử lý (nếu có).",
+   "amendments": []
+  },
+  {
+   "dieu": "35",
+   "ten_dieu": "Trách nhiệm của Ban kiểm soát đặc biệt",
+   "khoan": "7",
+   "fns": [],
+   "text": "Thực hiện các trách nhiệm khác quy định tại Thông tư này và quy định của pháp luật có liên quan.",
+   "amendments": []
+  },
+  {
+   "dieu": "36",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "1",
+   "fns": [],
+   "text": "Vụ Chính sách tiền tệ\na) Đầu mối trình Thống đốc Ngân hàng Nhà nước xem xét, quyết định cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt, sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước theo quy định tại Thông tư này;\nb) Tổng hợp số liệu cho vay đặc biệt của Ngân hàng Nhà nước để định kỳ hàng tháng báo cáo Thống đốc Ngân hàng Nhà nước;\nc) Tham mưu Thống đốc Ngân hàng Nhà nước giao các đơn vị liên quan trong Ngân hàng Nhà nước tham mưu, xử lý các đề xuất, kiến nghị, nội dung liên quan đến cho vay đặc biệt thuộc chức năng, nhiệm vụ của các đơn vị.",
+   "amendments": []
+  },
+  {
+   "dieu": "36",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "2",
+   "fns": [],
+   "text": "Cục Quản lý, giám sát tổ chức tín dụng\na) Phối hợp với Vụ Chính sách tiền tệ thực hiện quy định tại điểm a khoản 1 Điều này;\nb) Giám sát và xử lý vi phạm theo thẩm quyền đối với tổ chức tín dụng thuộc đối tượng giám sát an toàn vi mô của Cục Quản lý, giám sát tổ chức tín dụng trong việc thực hiện các quy định tại Thông tư này;\nc) Trường hợp nhận được thông báo từ cơ quan có thẩm quyền hoặc qua công tác giám sát phát hiện tổ chức tín dụng thuộc đối tượng giám sát an toàn vi mô của Cục Quản lý, giám sát tổ chức tín dụng sử dụng tiền vay đặc biệt không đúng mục đích, Cục Quản lý, giám sát tổ chức tín dụng có văn bản thông báo vi phạm gửi bên vay đặc biệt, Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt, đồng thời gửi Ban kiểm soát đặc biệt, Vụ Chính sách tiền tệ; văn bản thông báo vi phạm tối thiểu có nội dung về việc vi phạm của bên vay đặc biệt sử dụng tiền vay không đúng mục đích;\nd) Thực hiện các trách nhiệm khác theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "3",
+   "fns": [],
+   "text": "Thanh tra Ngân hàng Nhà nước\na) Thanh tra, xử lý vi phạm theo thẩm quyền đối với tổ chức tín dụng thuộc đối tượng thanh tra của Thanh tra Ngân hàng Nhà nước trong việc thực hiện các quy định tại Thông tư này;\nb) Trường hợp qua công tác thanh tra phát hiện tổ chức tín dụng thuộc đối tượng thanh tra của Thanh tra Ngân hàng Nhà nước sử dụng tiền vay đặc biệt không đúng mục đích, Thanh tra Ngân hàng Nhà nước có văn bản thông báo vi phạm gửi bên vay đặc biệt, Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt, đồng thời gửi Ban kiểm soát đặc biệt, Vụ Chính sách tiền tệ, Cục Quản lý, giám sát tổ chức tín dụng; văn bản thông báo vi phạm tối thiểu có nội dung về việc vi phạm của bên vay đặc biệt sử dụng tiền vay không đúng mục đích.",
+   "amendments": []
+  },
+  {
+   "dieu": "36",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "4",
+   "fns": [],
+   "text": "Sở Giao dịch Ngân hàng Nhà nước\na) Phối hợp với Vụ Chính sách tiền tệ thực hiện quy định tại điểm a khoản 1 Điều này;\nb) Căn cứ Quyết định kiểm soát đặc biệt tổ chức tín dụng, hạch toán chuyển khoản vay tái cấp vốn của tổ chức tín dụng đó tại Sở Giao dịch Ngân hàng Nhà nước thành khoản vay đặc biệt; tiếp tục thực hiện các trách nhiệm đối với khoản vay đặc biệt này theo cơ chế vay tái cấp vốn của khoản vay tái cấp vốn;\nc) Thực hiện hạch toán, cầm cố, giải toả tài sản bảo đảm là giấy tờ có giá; phối hợp theo đề nghị của Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt trong việc thực hiện thay thế, bổ sung, chấm dứt cầm cố tài sản bảo đảm theo quy định tại Thông tư này và việc thực hiện biện pháp xử lý quy định tại khoản 5, khoản 6 Điều 17, khoản 5 Điều 26 Thông tư này;\nd) Trên cơ sở văn bản thông báo của Ban kiểm soát đặc biệt theo quy định tại khoản 5 Điều 35 Thông tư này, Sở Giao dịch thông báo bằng văn bản cho tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc về việc trích tài khoản để thu hồi nợ cho vay đặc biệt và thực hiện quy định tại điểm b khoản 6 Điều 26 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "5",
+   "fns": [],
+   "text": "Ngân hàng Nhà nước chi nhánh Khu vực\na) Xem xét, quyết định cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt đối với quỹ tín dụng nhân dân;\nb) Giám sát, kiểm tra, thanh tra và xử lý vi phạm theo thẩm quyền đối với tổ chức tín dụng thuộc đối tượng thanh tra, giám sát an toàn vi mô của Ngân hàng Nhà nước Khu vực trong việc thực hiện các quy định tại Thông tư này;\nc) Căn cứ Quyết định kiểm soát đặc biệt tổ chức tín dụng, hạch toán chuyển khoản vay tái cấp vốn của tổ chức tín dụng đó tại Ngân hàng Nhà nước Khu vực thành khoản vay đặc biệt; tiếp tục thực hiện các trách nhiệm đối với khoản vay đặc biệt này theo cơ chế vay tái cấp vốn của khoản vay tái cấp vốn;\nd) Thực hiện ký hợp đồng cho vay đặc biệt theo Phụ lục V ban hành kèm theo Thông tư này, giải ngân, gia hạn thời hạn cho vay đặc biệt, thu nợ cho vay đặc biệt theo quy định tại Thông tư này, Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, Quyết định gia hạn thời hạn cho vay đặc biệt và các quy định của pháp luật có liên quan;\nđ) Đầu mối thực hiện thay thế, bổ sung tài sản bảo đảm theo quy định tại Thông tư này; đầu mối thực hiện chấm dứt cầm cố, chấm dứt thế chấp tài sản bảo đảm cho khoản vay đặc biệt trong thời hạn 07 ngày làm việc kể từ ngày nhận được văn bản đề nghị chấm dứt cầm cố, chấm dứt thế chấp tài sản bảo đảm của bên vay đặc biệt;\ne) Thông báo bằng văn bản cho bên vay đặc biệt về việc trích tài khoản để thu hồi nợ; đầu mối thực hiện biện pháp xử lý quy định tại khoản 5, khoản 6 Điều 17, khoản 5 Điều 26 Thông tư này;\ng) Phối hợp theo đề nghị của Ban kiểm soát đặc biệt trong việc thực hiện quy định tại khoản 1, 2 Điều 35 Thông tư này;\nh) Trong thời hạn 07 ngày làm việc đầu tiên của tháng tiếp theo tháng có dư nợ cho vay đặc biệt hoặc có thay đổi về khoản cho vay đặc biệt tại Ngân hàng Nhà nước Khu vực, gửi Cục Quản lý, giám sát tổ chức tín dụng, Vụ Chính sách tiền tệ báo cáo theo Phụ lục VI ban hành kèm theo Thông tư này;\ni) Trường hợp nhận được thông báo từ cơ quan có thẩm quyền hoặc qua công tác thanh tra, giám sát phát hiện tổ chức tín dụng thuộc đối tượng giám sát an toàn vi mô của Ngân hàng Nhà nước Khu vực sử dụng tiền vay đặc biệt không đúng mục đích, Ngân hàng Nhà nước Khu vực có văn bản thông báo vi phạm gửi bên vay đặc biệt, Ban kiểm soát đặc biệt; văn bản thông báo vi phạm tối thiểu có nội dung về việc vi phạm của bên vay đặc biệt sử dụng tiền vay không đúng mục đích;\nk) Thực hiện các trách nhiệm khác theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "6",
+   "fns": [],
+   "text": "Vụ Tài chính - Kế toán Hướng dẫn hạch toán kế toán liên quan đến việc Ngân hàng Nhà nước cho vay đặc biệt đối với tổ chức tín dụng, bao gồm cả việc chuyển dư nợ gốc, lãi khoản tái cấp vốn thành dư nợ cho vay đặc biệt và việc nhận tài sản bảo đảm cho khoản cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "36",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "7",
+   "fns": [],
+   "text": "Các đơn vị liên quan thuộc Ngân hàng Nhà nước Phối hợp xử lý các vấn đề liên quan đến việc cho vay đặc biệt quy định tại Thông tư này theo phân công của Thống đốc Ngân hàng Nhà nước hoặc theo đề nghị của đơn vị đầu mối đối với các nội dung thuộc chức năng, nhiệm vụ.",
+   "amendments": []
+  },
+  {
+   "dieu": "36a",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi",
+   "khoan": "1",
+   "fns": [],
+   "text": "Cung cấp đầy đủ, kịp thời, chính xác cho Ngân hàng Nhà nước các văn bản, tài liệu về việc vay đặc biệt, gia hạn thời hạn vay đặc biệt; chịu trách nhiệm trước pháp luật về tính chính xác, hợp pháp về nội dung, số liệu của các văn bản đã cung cấp; tự chịu trách nhiệm về việc tuân thủ quy định của pháp luật đối với việc chi trả tiền bảo hiểm cho người gửi tiền.",
+   "amendments": []
+  },
+  {
+   "dieu": "36a",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi",
+   "khoan": "2",
+   "fns": [],
+   "text": "Sử dụng tiền vay đặc biệt đúng mục đích, trả nợ vay đặc biệt theo quy định tại Thông tư này, hợp đồng cho vay đặc biệt đã ký và quy định pháp luật có liên quan.",
+   "amendments": []
+  },
+  {
+   "dieu": "36a",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi",
+   "khoan": "3",
+   "fns": [],
+   "text": "Thực hiện ký hợp đồng cho vay đặc biệt, nhận giải ngân tiền vay đặc biệt và trả nợ vay đặc biệt theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36a",
+   "ten_dieu": "Trách nhiệm của tổ chức bảo hiểm tiền gửi",
+   "khoan": "4",
+   "fns": [],
+   "text": "Thực hiện các trách nhiệm khác quy định tại Thông tư này, quy định của pháp luật có liên quan, hợp đồng cho vay đặc biệt đã ký.",
+   "amendments": []
+  },
+  {
+   "dieu": "36b",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "1",
+   "fns": [],
+   "text": "Vụ Chính sách tiền tệ: Đầu mối trình Thống đốc Ngân hàng Nhà nước xem xét, quyết định cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36b",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "2",
+   "fns": [],
+   "text": "Cục Quản lý, giám sát tổ chức tín dụng:\na) Phối hợp với Vụ Chính sách tiền tệ thực hiện quy định tại khoản 1 Điều này;\nb) Giám sát và xử lý theo thẩm quyền đối với tổ chức bảo hiểm tiền gửi trong việc thực hiện các quy định tại Thông tư này;\nc) Trường hợp nhận được thông báo từ cơ quan có thẩm quyền hoặc qua công tác giám sát phát hiện tổ chức bảo hiểm tiền gửi sử dụng tiền vay đặc biệt không đúng mục đích hoặc không trả nợ vay đặc biệt theo quy định tại khoản 3 Điều 29đ Thông tư này, Cục Quản lý, giám sát tổ chức tín dụng có văn bản thông báo vi phạm gửi tổ chức bảo hiểm tiền gửi, Sở Giao dịch, đồng thời gửi Vụ Chính sách tiền tệ;\nd) Thực hiện các trách nhiệm khác theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36b",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "3",
+   "fns": [],
+   "text": "Thanh tra Ngân hàng Nhà nước:\na) Phối hợp với Vụ Chính sách tiền tệ thực hiện quy định tại khoản 1 Điều này;\nb) Thanh tra, xử lý vi phạm theo thẩm quyền đối với tổ chức bảo hiểm tiền gửi trong việc thực hiện các quy định tại Thông tư này;\nc) Trường hợp qua công tác thanh tra phát hiện tổ chức bảo hiểm tiền gửi sử dụng tiền vay đặc biệt không đúng mục đích hoặc không trả nợ vay đặc biệt theo quy định tại khoản 3 Điều 29đ Thông tư này, Thanh tra Ngân hàng Nhà nước có văn bản thông báo vi phạm gửi tổ chức bảo hiểm tiền gửi, Sở Giao dịch, đồng thời gửi Vụ Chính sách tiền tệ, Cục Quản lý, giám sát tổ chức tín dụng;\nd) Thực hiện các trách nhiệm khác theo quy định tại Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36b",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "4",
+   "fns": [],
+   "text": "Sở Giao dịch:\na) Thực hiện ký hợp đồng cho vay đặc biệt theo Phụ lục VII ban hành kèm theo Thông tư này, giải ngân, thu nợ cho vay đặc biệt theo quy định tại Thông tư này, Quyết định cho vay đặc biệt, Quyết định gia hạn thời hạn cho vay đặc biệt và các quy định pháp luật có liên quan;\nb) Thực hiện quy định tại khoản 6 và khoản 7 Điều 29đ Thông tư này;\nc) Trong thời hạn 07 ngày làm việc đầu tiên của tháng tiếp theo tháng có dư nợ cho vay đặc biệt hoặc có thay đổi về khoản cho vay đặc biệt đối với tổ chức bảo hiểm tiền gửi, báo cáo Thống đốc Ngân hàng Nhà nước, đồng thời gửi Cục Quản lý, giám sát tổ chức tín dụng, Vụ Chính sách tiền tệ số liệu cho vay đặc biệt đối với tổ chức bảo hiểm tiền gửi theo Phụ lục VIII ban hành kèm theo Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "36b",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "5",
+   "fns": [],
+   "text": "Vụ Tài chính – Kế toán: Hướng dẫn hạch toán kế toán liên quan đến việc Ngân hàng Nhà nước cho vay đặc biệt đối với tổ chức bảo hiểm tiền gửi.",
+   "amendments": []
+  },
+  {
+   "dieu": "36b",
+   "ten_dieu": "Trách nhiệm của các đơn vị thuộc Ngân hàng Nhà nước",
+   "khoan": "6",
+   "fns": [],
+   "text": "Các đơn vị liên quan thuộc Ngân hàng Nhà nước: Phối hợp xử lý các vấn đề liên quan đến việc cho vay đặc biệt, gia hạn thời hạn cho vay đặc biệt quy định tại Thông tư này theo phân công của Thống đốc Ngân hàng Nhà nước hoặc theo đề nghị của đơn vị đầu mối đối với các nội dung thuộc chức năng, nhiệm vụ.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "1",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt để thực hiện phương án chuyển giao bắt buộc đang còn dư nợ gốc tại ngày Thông tư này có hiệu lực thi hành, các bên tiếp tục thực hiện theo Quyết định của Thủ tướng Chính phủ về việc cho vay đặc biệt, Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, hợp đồng cho vay đặc biệt đã ký.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "2",
+   "fns": [],
+   "text": "Đối với các khoản cho vay đặc biệt có lãi suất 0%/năm và không có tài sản bảo đảm của Ngân hàng Nhà nước đối với tổ chức tín dụng được kiểm soát đặc biệt bị rút tiền hàng loạt, đang còn dư nợ gốc tại ngày Thông tư này có hiệu lực thi hành:\na) Các bên tiếp tục thực hiện (bao gồm việc giải ngân cho vay đặc biệt) theo Quyết định của Thủ tướng Chính phủ về việc cho vay đặc biệt, Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, hợp đồng cho vay đặc biệt đã ký (nếu có);\nb) Trong trường hợp bên vay đặc biệt chưa có phương án cơ cấu lại được phê duyệt, việc gia hạn thời hạn cho vay đặc biệt với lãi suất 0%/năm được thực hiện theo quy định tại khoản 3 Điều này; trường hợp sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, nội dung sửa đổi, bổ sung phải phù hợp với quy định tại Chương II Thông tư này, Phương án về việc tiếp tục cho vay đặc biệt đối với bên vay đặc biệt được Ngân hàng Nhà nước xây dựng theo Nghị quyết số 02/NQ-CP ngày 14 tháng 01 năm 2023 của Chính phủ (sau đây gọi là Phương án tiếp tục cho vay đặc biệt) và không sửa đổi, bổ sung các nội dung đã được quy định tại Quyết định của Thủ tướng Chính phủ;\nc) Từ ngày phương án cơ cấu lại được phê duyệt, khoản cho vay đặc biệt thực hiện theo phương án cơ cấu lại đã được phê duyệt; trình tự sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước thực hiện theo quy định tại Điều 9 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "3",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại khoản 2 Điều này mà bên vay đặc biệt chưa có phương án cơ cấu lại đã được phê duyệt:\na) Khi có nhu cầu gia hạn thời hạn cho vay đặc biệt, bên vay đặc biệt phải gửi đến Ban kiểm soát đặc biệt 03 bộ hồ sơ đề nghị theo quy định đối với trường hợp gia hạn thời hạn cho vay đặc biệt không có tài sản bảo đảm tại điểm a, điểm b, điểm c, điểm d và điểm đ khoản 1 Điều 19 Thông tư này;\nb) Trường hợp kiến nghị gia hạn thời hạn cho vay đặc biệt đối với bên vay đặc biệt, Ban kiểm soát đặc biệt gửi 02 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ) kèm theo văn bản ý kiến của Ban kiểm soát đặc biệt theo quy định đối với trường hợp gia hạn thời hạn cho vay đặc biệt không có tài sản bảo đảm tại điểm a, điểm b, điểm c khoản 2 Điều 19 Thông tư này;\nc) Ngân hàng Nhà nước xem xét gia hạn thời hạn cho vay đặc biệt trên cơ sở tình hình khả năng chi trả của bên vay đặc biệt hoặc phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại đang được Ngân hàng Nhà nước trình cấp có thẩm quyền, phù hợp với Phương án tiếp tục cho vay đặc biệt; thời gian gia hạn, việc trả nợ vay đặc biệt thực hiện theo quy định tại khoản 2 Điều 12 và Điều 17 Thông tư này;\nd) Trường hợp đồng ý, Ngân hàng Nhà nước có Quyết định gia hạn thời hạn cho vay đặc biệt; trường hợp không đồng ý gia hạn thời hạn cho vay đặc biệt, Ngân hàng Nhà nước có văn bản gửi bên vay đặc biệt và nêu rõ lý do.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "4",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt có lãi suất của Ngân hàng Nhà nước phát sinh sau ngày Luật số 17/2017/QH14 có hiệu lực thi hành mà còn dư nợ gốc và lãi đến ngày Thông tư này có hiệu lực thi hành:\na) Các bên tiếp tục thực hiện theo Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, hợp đồng cho vay đặc biệt đã được ký kết trước ngày Thông tư này có hiệu lực thi hành;\nb) Trong trường hợp bên vay đặc biệt chưa có phương án cơ cấu lại được phê duyệt, việc gia hạn thời hạn cho vay đặc biệt được thực hiện theo quy định tại khoản 5, khoản 6 và khoản 7 Điều này; trường hợp sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước, nội dung sửa đổi, bổ sung phải phù hợp với quy định tại Chương II Thông tư này, Phương án tiếp tục cho vay đặc biệt và không sửa đổi, bổ sung nội dung về lãi suất cho vay đặc biệt;\nc) Từ ngày phương án cơ cấu lại được phê duyệt, khoản cho vay đặc biệt thực hiện theo phương án cơ cấu lại đã được phê duyệt; trình tự sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước thực hiện theo quy định tại Điều 9 Thông tư này.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "5",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại khoản 4 Điều này mà Ngân hàng Nhà nước đã nhận được văn bản kiến nghị gia hạn cho vay đặc biệt của Ban kiểm soát đặc biệt kèm theo hồ sơ đề nghị gia hạn cho vay đặc biệt của bên vay đặc biệt trước ngày Thông tư này có hiệu lực thi hành:\na) Ngân hàng Nhà nước tiếp tục sử dụng hồ sơ đề nghị, văn bản kiến nghị gia hạn cho vay đặc biệt đã nhận được để xem xét, quyết định việc gia hạn thời hạn cho vay đặc biệt;\nb) Ngân hàng Nhà nước xem xét gia hạn thời hạn cho vay đặc biệt trên cơ sở tình hình khả năng chi trả của bên vay đặc biệt hoặc phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại đang được Ngân hàng Nhà nước trình cơ quan Nhà nước có thẩm quyền, phù hợp với Phương án tiếp tục cho vay đặc biệt. Thời gian gia hạn, tài sản bảo đảm (nếu có), việc trả nợ vay đặc biệt thực hiện theo quy định tại khoản 2 Điều 12, Điều 14, Điều 15 và Điều 17 Thông tư này; lãi suất gia hạn bằng lãi suất cho vay cầm cố của Ngân hàng Nhà nước tại ngày bắt đầu gia hạn thời hạn cho vay đặc biệt;\nc) Trường hợp đồng ý, Ngân hàng Nhà nước có Quyết định gia hạn thời hạn cho vay đặc biệt; trường hợp không đồng ý gia hạn thời hạn cho vay đặc biệt, Ngân hàng Nhà nước có văn bản gửi bên vay đặc biệt và nêu rõ lý do.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "6",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại khoản 4 Điều này mà có tài sản bảo đảm và bên vay đặc biệt chưa có phương án cơ cấu lại đã được phê duyệt, trừ trường hợp quy định tại khoản 5 Điều này:\na) Khi có nhu cầu gia hạn thời hạn vay đặc biệt, trong thời hạn tối thiểu 40 ngày làm việc trước ngày đến hạn trả nợ, bên vay đặc biệt phải gửi đến Ban kiểm soát đặc biệt 03 bộ hồ sơ đề nghị theo quy định đối với trường hợp gia hạn thời hạn cho vay đặc biệt có tài sản bảo đảm tại điểm a, điểm b, điểm c, điểm d và điểm đ khoản 1 Điều 19 Thông tư này;\nb) Trong thời hạn tối đa 05 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị quy định tại điểm a khoản này, trường hợp kiến nghị gia hạn thời hạn cho vay đặc biệt đối với bên vay đặc biệt, Ban kiểm soát đặc biệt gửi 02 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ). Khi gửi hồ sơ đề nghị, Ban kiểm soát đặc biệt gửi kèm theo văn bản ý kiến của Ban kiểm soát đặc biệt theo quy định đối với trường hợp gia hạn thời hạn cho vay đặc biệt có tài sản bảo đảm tại điểm a, điểm b, điểm c khoản 2 Điều 19 Thông tư này;\nc) Ngân hàng Nhà nước xem xét gia hạn thời hạn cho vay đặc biệt trên cơ sở tình hình khả năng chi trả của bên vay đặc biệt hoặc phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại đang được Ngân hàng Nhà nước trình cơ quan Nhà nước có thẩm quyền, phù hợp với Phương án tiếp tục cho vay đặc biệt. Thời gian gia hạn, tài sản bảo đảm, việc trả nợ vay đặc biệt thực hiện theo quy định tại khoản 2 Điều 12, Điều 14, Điều 15 và Điều 17 Thông tư này; lãi suất gia hạn bằng lãi suất cho vay cầm cố của Ngân hàng Nhà nước tại ngày bắt đầu gia hạn thời hạn cho vay đặc biệt;\nd) Trường hợp đồng ý, Ngân hàng Nhà nước có Quyết định gia hạn thời hạn cho vay đặc biệt; trường hợp không đồng ý gia hạn thời hạn cho vay đặc biệt, Ngân hàng Nhà nước có văn bản gửi bên vay đặc biệt và nêu rõ lý do.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "7",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt quy định tại khoản 4 Điều này mà không có tài sản bảo đảm và bên vay đặc biệt chưa có phương án cơ cấu lại đã được phê duyệt, trừ trường hợp quy định tại khoản 5 Điều này:\na) Khi có nhu cầu gia hạn thời hạn vay đặc biệt, trong thời hạn tối thiểu 40 ngày làm việc trước ngày đến hạn trả nợ, bên vay đặc biệt phải gửi đến Ban kiểm soát đặc biệt 03 bộ hồ sơ đề nghị theo quy định đối với trường hợp gia hạn thời hạn cho vay đặc biệt không có tài sản bảo đảm tại điểm a, điểm b, điểm c, điểm d và điểm đ khoản 1 Điều 19 Thông tư này;\nb) Trong thời hạn tối đa 05 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ đề nghị quy định tại điểm a khoản này, trường hợp kiến nghị gia hạn thời hạn cho vay đặc biệt đối với bên vay đặc biệt, Ban kiểm soát đặc biệt gửi 02 bộ hồ sơ đề nghị đến Ngân hàng Nhà nước (Vụ Chính sách tiền tệ). Khi gửi hồ sơ đề nghị, Ban kiểm soát đặc biệt gửi kèm theo văn bản ý kiến của Ban kiểm soát đặc biệt theo quy định đối với trường hợp gia hạn thời hạn cho vay đặc biệt không có tài sản bảo đảm tại điểm a, điểm b, điểm c khoản 2 Điều 19 Thông tư này;\nc) Ngân hàng Nhà nước xem xét gia hạn thời hạn cho vay đặc biệt trên cơ sở tình hình khả năng chi trả của bên vay đặc biệt hoặc phương án xử lý khoản vay đặc biệt đã vay tại phương án cơ cấu lại đang được Ngân hàng Nhà nước trình cơ quan Nhà nước có thẩm quyền, phù hợp với Phương án tiếp tục cho vay đặc biệt. Thời gian gia hạn, việc trả nợ vay đặc biệt thực hiện theo quy định tại khoản 2 Điều 12 và Điều 17 Thông tư này; lãi suất gia hạn bằng lãi suất cho vay cầm cố của Ngân hàng Nhà nước tại ngày bắt đầu gia hạn thời hạn cho vay đặc biệt;\nd) Trường hợp đồng ý, Ngân hàng Nhà nước có Quyết định gia hạn thời hạn cho vay đặc biệt; trường hợp không đồng ý gia hạn thời hạn cho vay đặc biệt, Ngân hàng Nhà nước có văn bản gửi bên vay đặc biệt và nêu rõ lý do.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "8",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt của Ngân hàng Nhà nước đã phát sinh trước ngày Luật số 17/2017/QH14 có hiệu lực thi hành, còn dư nợ gốc và/hoặc dư nợ lãi đến ngày Thông tư này có hiệu lực thi hành mà bên vay đặc biệt có phương án chuyển giao bắt buộc đã được phê duyệt:\na) Trường hợp Quyết định cho vay đặc biệt của Ngân hàng Nhà nước đã được sửa đổi, bổ sung trên cơ sở phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt, các bên tiếp tục thực hiện theo Quyết định cho vay đặc biệt của Ngân hàng Nhà nước đã được sửa đổi, bổ sung;\nb) Trường hợp Quyết định cho vay đặc biệt của Ngân hàng Nhà nước chưa được sửa đổi, bổ sung, các bên sửa đổi, bổ sung Quyết định cho vay đặc biệt của Ngân hàng Nhà nước theo trình tự quy định tại Điều 9 Thông tư này, phù hợp với phương án chuyển giao bắt buộc bên vay đặc biệt đã được phê duyệt và thực hiện theo Quyết định cho vay đặc biệt của Ngân hàng Nhà nước được sửa đổi, bổ sung.",
+   "amendments": []
+  },
+  {
+   "dieu": "37",
+   "ten_dieu": "Điều khoản chuyển tiếp",
+   "khoan": "9",
+   "fns": [],
+   "text": "Đối với khoản cho vay đặc biệt của Ngân hàng Nhà nước chỉ còn dư nợ lãi đến ngày Thông tư này có hiệu lực thi hành mà bên vay đặc biệt chưa có phương án cơ cấu lại đã được phê duyệt, việc thu nợ vay đặc biệt thực hiện theo kiến nghị của Ban kiểm soát đặc biệt, văn bản yêu cầu, hướng dẫn (nếu có) của Ngân hàng Nhà nước.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "1",
+   "fns": [],
+   "text": "Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 10 năm 2025.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "2",
+   "fns": [],
+   "text": "Kể từ ngày Thông tư này có hiệu lực thi hành, các Thông tư sau hết hiệu lực thi hành:\na) Khoản 1 Điều 11, Điều 14, Điều 18, điểm b khoản 1 và khoản 4 Điều 27 Thông tư số 08/2021/TT-NHNN ngày 06 tháng 7 năm 2021 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay đặc biệt đối với tổ chức tín dụng được kiểm soát đặc biệt được sửa đổi, bổ sung bởi Thông tư số 02/2022/TT- NHNN ngày 31 tháng 3 năm 2022 và Thông tư số 13/2022/TT-NHNN ngày 28 tháng 10 năm 2022;\nb) Thông tư số 37/2024/TT-NHNN ngày 30 tháng 6 năm 2024 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "3",
+   "fns": [],
+   "text": "Chánh Văn phòng, Vụ trưởng Vụ Chính sách tiền tệ, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước; Ban kiểm soát đặc biệt tổ chức tín dụng được kiểm soát, tổ chức tín dụng chịu trách nhiệm tổ chức thực hiện Thông tư này./. Phụ lục I (Ban hành kèm theo Thông tư số 35/2025/TT-NHNN của Thống đốc Ngân hàng Nhà nước quy định về cho vay đặc biệt đối với tổ chức tín dụng) Tên tổ chức tín dụng: … Số văn bản: … Ngày … tháng … năm … Đơn vị: triệu đồng Chỉ tiêu Tiền gửi của cá nhân (1) (2) I. Tổng số (=II+III) … II. Tiền gửi không kỳ hạn … III. Tiền gửi có kỳ hạn … Trong đó,",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "1",
+   "fns": [],
+   "text": "Tiền gửi có kỳ hạn đến hạn trong 10 ngày tiếp theo …",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "2",
+   "fns": [],
+   "text": "Tiền gửi có kỳ hạn đến hạn trong 20 ngày tiếp theo …",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "3",
+   "fns": [],
+   "text": "Tiền gửi có kỳ hạn đến hạn trong 1 tháng tiếp theo …",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "4",
+   "fns": [],
+   "text": "Tiền gửi có kỳ hạn đến hạn trong 3 tháng tiếp theo …",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "5",
+   "fns": [],
+   "text": "Tiền gửi có kỳ hạn đến hạn trong 6 tháng tiếp theo … ……, ngày … tháng … năm … Xác nhận của Ban Kiểm soát đặc biệt Lập biểu Kiểm soát Người đại diện hợp pháp của tổ chức tín dụng (Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn lập biểu: - Số liệu tiền gửi bằng đồng Việt Nam của khách hàng là cá nhân tính đến thời điểm gần nhất khi tổ chức tín dụng gửi hồ sơ đề nghị vay đặc biệt; không bao gồm tiền gửi của các đối tượng quy định tại khoản 2 Điều 10 Thông tư số 35/2025/TT-NHNN. - Số liệu tiền gửi có kỳ hạn đến hạn trong 10 ngày, 20 ngày, 1 tháng, 3 tháng, 6 tháng tiếp theo kể từ ngày chốt số liệu báo cáo. - Ban kiểm soát đặc biệt xác nhận thông tin, số liệu tại Phụ lục (một phần hoặc toàn bộ) trên cơ sở thông tin, số liệu do tổ chức tín dụng báo cáo, chịu trách nhiệm và theo phạm vi thông tin, số liệu mà Ban kiểm soát đặc biệt thu thập được. Phụ lục II (Ban hành kèm theo Thông tư số 35/2025/TT-NHNN của Thống đốc Ngân hàng Nhà nước quy định về cho vay đặc biệt đối với tổ chức tín dụng) Tên tổ chức tín dụng … Số văn bản: … Đơn vị: triệu đồng STT Chỉ tiêu Ngày cuối năm trước liền kề Ngày cuối tháng trước liền kề Ngày … (Ngày chốt số liệu báo cáo) Số dư Thay đổi so với cuối năm trước Thay đổi so với cuối tháng trước (1) (2) (3) (4) (5) (6) = (5) - (3) (7) = (5) - (4) I Nguồn vốn VND Tiền gửi từ cá nhân, tổ chức (trừ TCTD) … … … … … A Cá nhân … … … … … B Tổ chức (trừ TCTD) … … … … … Tiền gửi của Kho bạc Nhà nước … … … … … Vay, nhận tiền gửi từ TCTD khác … … … … … Vay NHNN … … … … … II Sử dụng vốn VND Tiền mặt tại quỹ … … … … … Tiền gửi tại NHNN … … … … … Cho vay, gửi tiền tại TCTD khác … … … … … Tín dụng đối với nền kinh tế … … … … … Mua, đầu tư GTCG … … … … … A Trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh … … … … … B Tín phiếu NHNN … … … … … C GTCG khác (ghi rõ) … … … … … …….., ngày ...... tháng …… năm ...... Xác nhận của Ban kiểm soát đặc biệt Lập biểu Kiểm soát Người đại diện hợp pháp của tổ chức tín dụng (Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn lập biểu: Ban kiểm soát đặc biệt xác nhận thông tin, số liệu tại Phụ lục (một phần hoặc toàn bộ) trên cơ sở thông tin, số liệu do tổ chức tín dụng báo cáo, chịu trách nhiệm và theo phạm vi thông tin, số liệu mà Ban kiểm soát đặc biệt thu thập được. Phụ lục IIIA (Ban hành kèm theo Thông tư số 35/2025/TT-NHNN của Thống đốc Ngân hàng Nhà nước quy định về cho vay đặc biệt đối với tổ chức tín dụng) Tên tổ chức tín dụng … Số văn bản: … (trường hợp tổ chức tín dụng bị rút tiền hàng loạt và được kiểm soát đặc biệt vay đặc biệt) Ngày ... tháng ... năm ...",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "1",
+   "fns": [],
+   "text": "Giấy tờ có giá (GTCG) bằng đồng Việt Nam quy định tại điểm a khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN STT Loại Mã Tổ chức phát hành Tổ chức lưu ký Phương thức thanh toán gốc, lãi Lãi suất tại thời điểm định giá của Ngày phát hành Ngày đến hạn Thời hạn còn lại của (ngày) Mệnh giá (đồng) Giá trị của tại ngày … (đồng) Tỷ lệ quy đổi Giá trị quy đổi của TSBĐ là (đồng) (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) = (12)/(13) … Tổng … … - Lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố là …%/năm để xác định giá trị của GTCG (cột 12) theo quy định tại Phụ lục IV Thông tư số 35/2025/TT-NHNN. - Tỷ lệ quy đổi (TL) theo quy định tại điểm c khoản 3 Điều 14 Thông tư số 35/2025/TT-NHNN. - Tổ chức tín dụng cam kết và chịu trách nhiệm về việc các GTCG nêu trên đáp ứng đầy đủ các điều kiện quy định tại khoản 1 Điều 15 Thông tư số 35/2025/TT- NHNN; tổng giá trị quy đổi của các tài sản bảo đảm là GTCG đủ điều kiện tại Danh mục này không thấp hơn số tiền đề nghị vay đặc biệt, gia hạn thời hạn vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "2",
+   "fns": [],
+   "text": "Giấy tờ có giá (GTCG) bằng đồng Việt Nam quy định tại điểm b, điểm c khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN STT Mã Tổ chức phát hành Tổ chức lưu ký Ngày phát hành Ngày đến hạn Thời hạn còn lại của (ngày) Mệnh giá (đồng) Giá trị TSBĐ của (đồng) Giá trị ghi sổ của GTCG tại ngày … (đồng) Dự phòng rủi ro của GTCG tại ngày … (đồng) Giá trị của GTCG (GT) tại ngày … (đồng) Giá trị quy đổi của TSBĐ là GTCG (TS) (đồng) (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) = (10)-(11) (13) = (11)/120% … Tổng … … … - Các GTCG quy định tại điểm c khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN đang được niêm yết theo quy định của pháp luật. - Tổ chức tín dụng cam kết và chịu trách nhiệm về việc các GTCG nêu trên đáp ứng đầy đủ các điều kiện quy định tại khoản 1, khoản 2 Điều 15 Thông tư số 35/2025/TT-NHNN; tổng giá trị quy đổi của các tài sản bảo đảm là GTCG đủ điều kiện tại Danh mục này không thấp hơn số tiền đề nghị vay đặc biệt, gia hạn thời hạn vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "3",
+   "fns": [],
+   "text": "Quyền đòi nợ gốc theo quy định tại điểm a khoản 2 Điều 14 Thông tư số 35/2025/TT-NHNN STT Khoản cấp tín dụng (đang được bảo đảm bằng tài sản) của TCTD đối với khách hàng TSBĐ cho khoản vay đặc biệt Tên chi nhánh của TCTD Tên khách hàng Số hiệu hợp đồng, thỏa thuận cấp tín dụng Ngày giải ngân Ngày đến hạn Giá trị của quyền đòi nợ gốc (GT) tại ngày … (đồng) Giá trị quy đổi của TSBĐ (TS) (đồng) (1) (2) (3) (4) (5) (6) (7) (8) = (7)/120% … Tổng … … Tổ chức tín dụng cam kết và chịu trách nhiệm về việc tổ chức tín dụng đã sử dụng hết tài sản bảo đảm quy định tại khoản 1 Điều 14 Thông tư số 35/2025/TT- NHNN tại thời điểm đề nghị vay đặc biệt/đề nghị gia hạn thời hạn vay đặc biệt; các khoản cấp tín dụng nêu trên đáp ứng điều kiện quy định tại khoản 3 Điều 15 Thông tư số 35/2025/TT-NHNN; tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện tại Danh mục này không thấp hơn số tiền đề nghị vay đặc biệt/gia hạn thời hạn vay đặc biệt. Tổ chức tín dụng tự chịu trách nhiệm về việc tuân thủ quy định của pháp luật về hoạt động cấp tín dụng đối với các hợp đồng, thỏa thuận cấp tín dụng nêu trên.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "4",
+   "fns": [],
+   "text": "Khoản lãi phải thu theo quy định tại điểm b khoản 2 Ðiều 14 Thông tư số 35/2025/TT-NHNN STT Khoản lãi phải thu từ khoản cấp tín dụng (đang được bảo đảm bằng tài sản) của TCTD đối với khách hàng TSBĐ cho khoản vay đặc biệt Tên chi nhánh của TCTD Tên khách hàng Số hiệu hợp đồng, thỏa thuận cấp tín dụng Ngày đến hạn của kỳ trả lãi Giá trị của quyền tài sản (GT) tại ngày … (đồng) Giá trị quy đổi của TSBĐ (TS) (đồng) (1) (2) (3) (4) (5) (6) (7) = (6)/120% … Tổng … … Tổ chức tín dụng cam kết và chịu trách nhiệm về việc tổ chức tín dụng đã sử dụng hết tài sản bảo đảm quy định tại khoản 1 Điều 14 Thông tư số 35/2025/TT- NHNN tại thời điểm đề nghị vay đặc biệt/đề nghị gia hạn thời hạn vay đặc biệt; các khoản cấp tín dụng nêu trên đáp ứng điều kiện quy định tại khoản 3 Điều 15 Thông tư số 35/2025/TT-NHNN; tổng giá trị quy đổi của các tài sản bảo đảm đủ điều kiện tại Danh mục này không thấp hơn số tiền đề nghị vay đặc biệt/gia hạn thời hạn vay đặc biệt. Tổ chức tín dụng tự chịu trách nhiệm về việc tuân thủ quy định của pháp luật về hoạt động cấp tín dụng đối với các hợp đồng, thỏa thuận cấp tín dụng nêu trên. …….., ngày ...... tháng …… năm ...... Xác nhận của Ban kiểm soát đặc biệt đối với cột 12 và cột 13 Mục 2, Mục 3, Mục 4 (trường hợp tổ chức tín dụng đề nghị vay đặc biệt hoặc đề nghị gia hạn thời hạn vay đặc biệt) Lập biểu Kiểm soát Người đại diện hợp pháp của tổ chức tín dụng (Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn lập biểu: - Cột (12) Mục 1, Cột (12) Mục 2: Giá trị của giấy tờ có giá (GT) tại ngày chốt số liệu được xác định theo quy định tại Phụ lục IV ban hành kèm theo Thông tư số 35/2025/TT-NHNN. - Cột (7) Mục 3, Cột (6) Mục 4: Giá trị của quyền đòi nợ gốc, quyền tài sản (GT) tại ngày chốt số liệu được xác định theo quy định tại Phụ lục IV ban hành kèm theo Thông tư số 35/2025/TT-NHNN. - Ban kiểm soát đặc biệt xác nhận cột 12 và cột 13 Mục 2, Mục 3, Mục 4 trên cơ sở thông tin, số liệu do bên vay đặc biệt báo cáo, chịu trách nhiệm và theo phạm vi thông tin, số liệu mà Ban kiểm soát đặc biệt thu thập được. Phụ lục IIIB (Ban hành kèm theo Thông tư số 35/2025/TT-NHNN của Thống đốc Ngân hàng Nhà nước quy định về cho vay đặc biệt đối với tổ chức tín dụng) Tên tổ chức tín dụng … Số văn bản: … (trường hợp vay đặc biệt để thực hiện phương án phục hồi, phương án chuyển giao bắt buộc) Ngày ... tháng ... năm ...",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "1",
+   "fns": [],
+   "text": "Giấy tờ có giá (GTCG) bằng đồng Việt Nam quy định tại điểm a khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN STT Loại Mã Tổ chức phát hành Tổ chức lưu ký Phương thức thanh toán gốc, lãi Lãi suất tại thời điểm định giá của Ngày phát hành Ngày đến hạn Mệnh giá (đồng) Giá trị của GTCG (GT) tại ngày … (đồng) Giá trị quy đổi của TSBĐ là GTCG (TS) (đồng) (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) … Tổng … … - Lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố là …%/năm để xác định giá trị của GTCG (cột 11) theo quy định tại Phụ lục IV Thông tư số 35/2025/TT-NHNN. - Tỷ lệ quy đổi (TL) của tài sản bảo đảm là GTCG là …, phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt (đối với trường hợp phương án phục hồi, phương án chuyển giao bắt buộc có nội dung về tỷ lệ quy đổi). - Tổ chức tín dụng cam kết và chịu trách nhiệm về việc các GTCG nêu trên đáp ứng đầy đủ các điều kiện, tỷ lệ quy định tại phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "2",
+   "fns": [],
+   "text": "Giấy tờ có giá (GTCG) bằng đồng Việt Nam quy định tại điểm b, điểm c khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN STT Mã Tổ chức phát hành Tổ chức lưu ký Ngày phát hành Ngày đến hạn Mệnh giá (đồng) Giá trị TSBĐ của GTCG (đồng) Giá trị ghi sổ của GTCG tại ngày … (đồng) Dự phòng rủi ro của GTCG tại ngày … (đồng) Giá trị của GTCG (GT) tại ngày … (đồng) Giá trị quy đổi của TSBĐ là (đồng) (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) = (9) – (10) … Tổng … … … - Tỷ lệ quy đổi (TL) của tài sản bảo đảm là …, phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt (đối với trường hợp phương án phục hồi, phương án chuyển giao bắt buộc có nội dung về tỷ lệ quy đổi). - Tổ chức tín dụng cam kết và chịu trách nhiệm về việc các GTCG nêu trên đáp ứng đầy đủ các điều kiện, tỷ lệ quy định tại phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "3",
+   "fns": [],
+   "text": "Quyền đòi nợ gốc theo quy định tại điểm a khoản 2 Điều 14 Thông tư số 35/2025/TT-NHNN\na) Trường hợp khoản cấp tín dụng do bên vay đặc biệt mua từ tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc STT Khoản cấp tín dụng của TCTD đối với khách hàng TSBĐ cho khoản vay đặc biệt Tên khách hàng Số hiệu hợp đồng, thỏa thuận cấp tín dụng Ngày giải ngân Ngày đến hạn Giá trị của quyền đòi nợ gốc (GT) tại ngày … (đồng) Giá trị quy đổi của TSBĐ (TS) (đồng) (1) (2) (3) (4) (5) (6) … Tổng … … - Các khoản cấp tín dụng được phân loại vào nhóm nợ …, phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt. - Tỷ lệ quy đổi (TL) của tài sản bảo đảm là …, phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt (đối với trường hợp phương án phục hồi, phương án chuyển giao bắt buộc có nội dung về tỷ lệ quy đổi). - Tổ chức tín dụng cam kết và chịu trách nhiệm về việc các khoản cấp tín dụng nêu trên đáp ứng đầy đủ các điều kiện, tỷ lệ quy định tại phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt và tuân thủ quy định của pháp luật về hoạt động cấp tín dụng.\nb) Đối với các khoản cấp tín dụng khác của bên vay đặc biệt STT Khoản cấp tín dụng của TCTD đối với khách hàng TSBĐ cho khoản vay đặc biệt Tên chi nhánh của TCTD Tên khách hàng Số hiệu hợp đồng, thỏa thuận cấp tín dụng Ngày giải ngân Ngày đến hạn Giá trị của quyền đòi nợ gốc (GT) tại ngày … (đồng) Giá trị quy đổi của TSBĐ (đồng) (1) (2) (3) (4) (5) (6) (7) … Tổng … … - Các khoản cấp tín dụng được phân loại vào nhóm nợ …, phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt. - Tỷ lệ quy đổi (TL) của tài sản bảo đảm là …, phù hợp với phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt (đối với trường hợp phương án phục hồi, phương án chuyển giao bắt buộc có nội dung về tỷ lệ quy đổi). - Tổ chức tín dụng cam kết và chịu trách nhiệm về việc các khoản cấp tín dụng nêu trên đáp ứng đầy đủ các điều kiện, tỷ lệ quy định tại phương án phục hồi, phương án chuyển giao bắt buộc đã được phê duyệt. Tổ chức tín dụng tự chịu trách nhiệm về việc tuân thủ quy định của pháp luật về hoạt động cấp tín dụng đối với các hợp đồng, thỏa thuận cấp tín dụng nêu trên. …….., ngày ...... tháng …… năm ...... Xác nhận của Ban kiểm soát đặc biệt (đối với cột 11 và cột 12 Mục 2, Mục 3b) Xác nhận của tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc (đối với Mục 3a) Lập biểu Kiểm soát Người đại diện hợp pháp của tổ chức tín dụng (Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn lập biểu: - Cột (11) Mục 1, Cột (11) Mục 2: Giá trị của giấy tờ có giá (GT) tại ngày chốt số liệu được xác định theo quy định tại Phụ lục IV ban hành kèm theo Thông tư số 35/2025/TT-NHNN. - Cột (8) Mục 2 áp dụng với tài sản bảo đảm là GTCG quy định tại điểm c khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN. - Cột (6) Mục 3a, Cột (7) Mục 3b: Giá trị của quyền đòi nợ gốc (GT) tại ngày chốt số liệu được xác định theo quy định tại Phụ lục IV ban hành kèm theo Thông tư số 35/2025/TT-NHNN. - Danh mục tài sản bảo đảm có xác nhận của Ban kiểm soát đặc biệt đối với cột 11, cột 12 Mục 2 và Mục 3b, xác nhận của tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc đối với Mục 3a. - Ban kiểm soát đặc biệt xác nhận cột 11, cột 12 Mục 2 và Mục 3b trên cơ sở thông tin, số liệu do bên vay đặc biệt báo cáo, chịu trách nhiệm và theo phạm vi thông tin, số liệu mà Ban kiểm soát đặc biệt thu thập được. Phụ lục IV (Ban hành kèm theo Thông tư số 35/2025/TT-NHNN của Thống đốc Ngân hàng Nhà nước quy định về cho vay đặc biệt đối với tổ chức tín dụng)",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "1",
+   "fns": [],
+   "text": "Đối với tài sản bảo đảm là giấy tờ có giá quy định tại điểm a khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN Giá trị của tài sản bảo đảm là giấy tờ có giá tại thời điểm định giá được xác định như sau:",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "1",
+   "fns": [],
+   "text": "Đối với giấy tờ có giá ngắn hạn:\na) Giấy tờ có giá ngắn hạn thanh toán lãi ngay khi phát hành: GT= MG (1+ L*t 365 ) Trong đó: GT: Giá trị giấy tờ có giá tại thời điểm định giá MG: Mệnh giá của giấy tờ có giá L: Mức lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố tại thời điểm định giá (%/năm) t: Thời hạn còn lại của giấy tờ có giá (số ngày).\nb) Giấy tờ có giá ngắn hạn, thanh toán gốc, lãi một lần khi đến hạn: (1+ L*t 365 ) Trong đó: Ls*n 365 ) GT: Giá trị giấy tờ có giá tại thời điểm định giá GTĐH: Giá trị của giấy tờ có giá khi đến hạn thanh toán bao gồm mệnh giá và tiền lãi MG: Mệnh giá của giấy tờ có giá L: Mức lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố tại thời điểm định giá (%/năm) t: Thời hạn còn lại của giấy tờ có giá (số ngày) Ls: Lãi suất phát hành của giấy tờ có giá (%/năm) n: Kỳ hạn của giấy tờ có giá (số ngày).",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "2",
+   "fns": [],
+   "text": "Đối với giấy tờ có giá dài hạn:\na) Đối với giấy tờ có giá dài hạn, thanh toán lãi ngay khi phát hành: GT= MG (1+L)t/365 Trong đó: GT: Giá trị giấy tờ có giá tại thời điểm định giá MG: Mệnh giá của giấy tờ có giá L: Mức lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố tại thời điểm định giá (%/năm) t: Thời hạn còn lại của giấy tờ có giá (số ngày).\nb) Đối với giấy tờ có giá dài hạn, thanh toán gốc, lãi một lần khi đến hạn (lãi không nhập gốc): (1+ L*t 365 ) Trong đó: GTĐH=MG*[1+(Ls*n)] GT: Giá trị giấy tờ có giá tại thời điểm định giá GTĐH: Giá trị của giấy tờ có giá khi đến hạn thanh toán, bao gồm mệnh giá và tiền lãi MG: Mệnh giá của giấy tờ có giá L: Mức lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố tại thời điểm định giá (%/năm) t: Thời hạn còn lại của giấy tờ có giá (số ngày) Ls: Lãi suất phát hành của giấy tờ có giá (%/năm) n: Kỳ hạn của giấy tờ có giá (năm).\nc) Đối với giấy tờ có giá dài hạn, thanh toán gốc, lãi một lần khi đến hạn (lãi nhập gốc): (1+L)t/365 Trong đó: GTĐH=MG*(1+Ls)n GT: Giá trị giấy tờ có giá tại thời điểm định giá GTĐH: Giá trị của giấy tờ có giá khi đến hạn thanh toán bao gồm mệnh giá và tiền lãi MG: Mệnh giá của giấy tờ có giá L: Mức lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố tại thời điểm định giá (%/năm) t: Thời hạn còn lại của giấy tờ có giá (số ngày) Ls: Lãi suất phát hành của giấy tờ có giá (%/năm) n: Kỳ hạn của giấy tờ có giá (năm).\nd) Đối với giấy tờ có giá dài hạn, thanh toán lãi định kỳ: Ci k) (Ti*k)/365 i, Ti>0 Trong đó: GT: Giá trị giấy tờ có giá tại thời điểm định giá Ci: Số tiền thanh toán lãi, vốn gốc lần thứ i (không bao gồm số tiền thanh toán lãi, gốc có ngày đăng ký cuối cùng hưởng lãi, gốc giấy tờ có giá trước ngày định giá). i: Lần thanh toán lãi, gốc thứ i L: Mức lãi suất tái cấp vốn do Ngân hàng Nhà nước công bố tại thời điểm định giá (%/năm) Ti: Thời hạn tính từ ngày định giá đến ngày đến hạn thanh toán lãi, gốc lần thứ i (số ngày) k: Số lần trả lãi định kỳ trong năm.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "2",
+   "fns": [],
+   "text": "Đối với tài sản bảo đảm là giấy tờ có giá quy định tại điểm b và điểm c khoản 1 Điều 14 Thông tư số 35/2025/TT-NHNN\na) Đối với khoản cho vay đặc biệt quy định tại điểm a, điểm b và điểm c khoản 1 Điều 4 Thông tư này: Giá trị của tài sản bảo đảm là giấy tờ có giá tại thời điểm định giá bằng giá trị ghi sổ đã giảm trừ dự phòng rủi ro cho từng giấy tờ có giá. Trong đó: - Giá trị ghi sổ của giấy tờ có giá được xác định theo văn bản hướng dẫn của NHNN về hạch toán nghiệp vụ kinh doanh, đầu tư chứng khoán. - Dự phòng rủi ro cho từng giấy tờ có giá được xác định theo quy định của Bộ Tài chính về hướng dẫn trích lập và xử lý khoản dự phòng tổn thất các khoản đầu tư. Số liệu giá trị ghi sổ của giấy tờ có giá và dự phòng rủi ro cho từng giấy tờ có giá là số liệu được hạch toán trong Bảng Cân đối tài khoản kế toán của tổ chức tín dụng tại thời điểm xác định giá trị của tài sản bảo đảm.\nb) Đối với khoản cho vay đặc biệt quy định tại điểm d khoản 1 Điều 4 Thông tư này, giá trị của tài sản bảo đảm là giấy tờ có giá thực hiện theo phương án chuyển giao bắt buộc theo Luật Các tổ chức tín dụng năm 2010 đã được phê duyệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "3",
+   "fns": [],
+   "text": "Đối với tài sản bảo đảm là quyền đòi nợ gốc quy định tại điểm a khoản 2 Điều 14 Thông tư số 35/2025/TT-NHNN Giá trị của tài sản bảo đảm bằng dư nợ gốc của khoản cấp tín dụng đối với khách hàng được hạch toán trong Bảng Cân đối tài khoản kế toán của tổ chức tín dụng tại thời điểm xác định giá trị của tài sản bảo đảm.",
+   "amendments": []
+  },
+  {
+   "dieu": "38",
+   "ten_dieu": "Hiệu lực thi hành",
+   "khoan": "4",
+   "fns": [],
+   "text": "Đối với tài sản bảo đảm là khoản lãi phải thu quy định tại điểm b khoản 2 Điều 14 Thông tư số 35/2025/TT-NHNN Giá trị của tài sản bảo đảm bằng số dư lãi phải thu của khoản cấp tín dụng đối với khách hàng được hạch toán vào khoản lãi phải thu trong Bảng Cân đối kế toán hoặc được hạch toán vào tài khoản ngoài Bảng Cân đối kế toán của tổ chức tín dụng tại thời điểm xác định giá trị của tài sản bảo đảm. Phụ lục V (Ban hành kèm theo Thông tư số 35/2025/TT-NHNN của Thống đốc Ngân hàng Nhà nước quy định về cho vay đặc biệt đối với tổ chức tín dụng) I. PHẦN I (Áp dụng đối với trường hợp quy định tại điểm a khoản 1 Điều 4 Thông tư số 35/2025/TT-NHNN) Độc lập - Tự do - Hạnh phúc Số: ...... Căn cứ Thông tư số 35/2025/TT-NHNN ngày 14 tháng 10 năm 2025 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay đặc biệt đối với tổ chức tín dụng (sau đây gọi là Thông tư số 35/2025/TT-NHNN); Căn cứ Quyết định/ Văn bản số … ngày … tháng … năm … của Thống đốc Ngân hàng Nhà nước Việt Nam về việc cho vay đặc biệt đối với ... (tên tổ chức tín dụng), Hôm nay, ngày ... tháng ... năm ... tại …, chúng tôi gồm: Bên cho vay đặc biệt (Bên A): Ngân hàng Nhà nước chi nhánh Khu vực … Địa chỉ: ....................................... Điện thoại: ..................................... Fax: ....................................... Số hiệu tài khoản tiền vay bằng đồng Việt Nam:..………… tại …………… Tên người đại diện: ...................... Chức vụ: ............................... Bên vay đặc biệt (Bên B): Tên tổ chức tín dụng đi vay Địa chỉ: ......................................... Điện thoại: ..................................... Fax: ... ................................ Số hiệu tài khoản thanh toán bằng đồng Việt Nam: ……………… tại Ngân hàng Nhà nước chi nhánh Khu vực… Tên người đại diện: ... .................... Chức vụ: ............................ Theo giấy ủy quyền số ……… của .... (nếu có) Hai bên thống nhất việc Bên A cho vay đặc biệt đối với Bên B theo các nội dung sau:",
+   "amendments": []
+  },
+  {
+   "dieu": "1",
+   "ten_dieu": "Số tiền cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Bằng số: .................................. - Bằng chữ: ................................",
+   "amendments": []
+  },
+  {
+   "dieu": "2",
+   "ten_dieu": "Lãi suất cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Lãi suất cho vay đặc biệt: … - Lãi suất đối với nợ gốc cho vay đặc biệt quá hạn: ... - Không áp dụng lãi suất đối với nợ lãi chậm trả của khoản cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Thời hạn cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Thời hạn cho vay đặc biệt: … - Thời hạn cho vay tính cả ngày nghỉ, ngày lễ và ngày Tết. Trường hợp ngày trả nợ trùng vào ngày nghỉ, ngày lễ, ngày Tết thì thời hạn cho vay đặc biệt được kéo dài đến ngày làm việc tiếp theo.",
+   "amendments": []
+  },
+  {
+   "dieu": "4",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "...",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Tài sản bảo đảm",
+   "khoan": "",
+   "fns": [],
+   "text": "... Các tài sản bảo đảm cho khoản cho vay đặc biệt liệt kê theo Danh mục đính kèm Hợp đồng này.",
+   "amendments": []
+  },
+  {
+   "dieu": "6",
+   "ten_dieu": "Việc trả nợ khoản vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "...",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Các cam kết, thỏa thuận:",
+   "khoan": "",
+   "fns": [],
+   "text": "- Bên B tuân thủ và chịu trách nhiệm thực hiện đúng các quy định tại Thông tư số 35/2025/TT-NHNN. - Trong trường hợp Bên B không trả nợ vay đặc biệt theo quy định tại khoản 1, khoản 3, khoản 4 Điều 17 Thông tư số 35/2025/TT-NHNN, Bên A sẽ thực hiện các biện pháp theo quy định tại khoản 5, khoản 6 Điều 17 Thông tư số - Các cam kết, thỏa thuận khác (nếu có): …",
+   "amendments": []
+  },
+  {
+   "dieu": "8",
+   "ten_dieu": "Hiệu lực của hợp đồng",
+   "khoan": "",
+   "fns": [],
+   "text": "Hợp đồng này được lập thành 06 bản có giá trị như nhau, mỗi bên giữ 03 bản và có hiệu lực kể từ ngày ký./. (Ký tên, ghi rõ họ tên và đóng dấu) (Ký tên, ghi rõ họ tên và đóng dấu) II. PHẦN II (Áp dụng đối với trường hợp quy định tại điểm b, điểm c khoản 1 Điều 4 Thông tư số 35/2025/TT-NHNN) Độc lập - Tự do - Hạnh phúc Số: ……. Căn cứ Thông tư số 35/2025/TT-NHNN ngày 14 tháng 10 năm 2025 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay đặc biệt đối với tổ chức tín dụng (sau đây gọi là Thông tư số 35/2025/TT-NHNN); Căn cứ Phương án phục hồi/Phương án chuyển giao bắt buộc … đã được phê duyệt theo Văn bản số … ngày … tháng … năm … của … (sau đây gọi là Phương án) Căn cứ Quyết định/ Văn bản số … ngày … tháng … năm … của Thống đốc Ngân hàng Nhà nước Việt Nam về việc cho vay đặc biệt đối với ... (sau đây gọi là Quyết định cho vay đặc biệt), Hôm nay, ngày ... tháng ... năm ... tại …, chúng tôi gồm: Bên cho vay đặc biệt (Bên A): Ngân hàng Nhà nước chi nhánh Khu vực … Địa chỉ: ....................................... Điện thoại: ..................................... Fax: ...................................... Số hiệu tài khoản tiền vay bằng đồng Việt Nam:..………… tại ……… Tên người đại diện: ...................... Chức vụ: .............................. Bên vay đặc biệt (Bên B): Tên tổ chức tín dụng đi vay Địa chỉ: ....................................... ... Điện thoại: ..................................... Fax: ... ................................ Số hiệu tài khoản thanh toán bằng đồng Việt Nam: ……………… tại Ngân hàng Nhà nước chi nhánh Khu vực… Tên người đại diện: ... .................... Chức vụ: ............................ Theo giấy ủy quyền số ……… của .... (nếu có) Bên C: Tên tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc Địa chỉ: .......................................... Điện thoại: ..................................... Fax: ... ................................ Số hiệu tài khoản thanh toán bằng đồng Việt Nam: ……………… tại Ngân hàng Nhà nước chi nhánh Khu vực… Tên người đại diện: ... .................... Chức vụ: ............................ Theo giấy ủy quyền số ……… của .... (nếu có) Các bên thống nhất việc Bên A cho vay đặc biệt đối với Bên B theo phương án và trách nhiệm của các bên theo các nội dung sau:",
+   "amendments": []
+  },
+  {
+   "dieu": "1",
+   "ten_dieu": "Số tiền cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Bằng số:…. - Bằng chữ:…",
+   "amendments": []
+  },
+  {
+   "dieu": "2",
+   "ten_dieu": "Lãi suất cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Lãi suất cho vay đặc biệt: … - Lãi suất đối với nợ gốc cho vay đặc biệt quá hạn: ... - Không áp dụng lãi suất đối với nợ lãi chậm trả của khoản cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Thời hạn cho vay đặc biệt và/hoặc thời điểm trả nợ của khoản",
+   "khoan": "",
+   "fns": [],
+   "text": "cho vay đặc biệt - Thời hạn cho vay đặc biệt và/hoặc thời điểm trả nợ của khoản cho vay đặc biệt: … - Thời hạn cho vay tính cả ngày nghỉ, ngày lễ và ngày Tết. Trường hợp ngày trả nợ trùng vào ngày nghỉ, ngày lễ, ngày Tết thì thời hạn cho vay đặc biệt và/hoặc thời điểm trả nợ của khoản cho vay đặc biệt được kéo dài đến ngày làm việc tiếp theo.",
+   "amendments": []
+  },
+  {
+   "dieu": "4",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "...",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Tài sản bảo đảm khoản vay đặc biệt",
+   "khoan": "1",
+   "fns": [],
+   "text": "Các loại tài sản bảo đảm: …",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Tài sản bảo đảm khoản vay đặc biệt",
+   "khoan": "2",
+   "fns": [],
+   "text": "Điều kiện của tài sản bảo đảm: …",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Tài sản bảo đảm khoản vay đặc biệt",
+   "khoan": "3",
+   "fns": [],
+   "text": "Tỷ lệ tài sản bảo đảm/dư nợ vay đặc biệt: …",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Tài sản bảo đảm khoản vay đặc biệt",
+   "khoan": "4",
+   "fns": [],
+   "text": "Danh mục tài sản bảo đảm cho khoản vay đặc biệt là Danh mục tài sản tại Văn bản số…. Danh mục tài sản bảo đảm này được sửa đổi, bổ sung trên cơ sở Bên B thay thế, bổ sung tài sản bảo đảm theo quy định tại phương án và tại Quyết định cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "6",
+   "ten_dieu": "Việc trả nợ khoản vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "…",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Cam kết, thỏa thuận:",
+   "khoan": "",
+   "fns": [],
+   "text": "- Bên B và Bên C tuân thủ và chịu trách nhiệm thực hiện đúng các quy định tại Thông tư số 35/2025/TT-NHNN, phương án. - Trong trường hợp Bên B không trả nợ vay đặc biệt theo quy định tại khoản 1, khoản 3, khoản 4 Điều 26 Thông tư số 35/2025/TT-NHNN, Bên A và Bên C thực hiện các biện pháp theo quy định tại khoản 5 và khoản 6 Điều 26 Thông tư số 35/2025/TT-NHNN. - Các cam kết, thỏa thuận khác (nếu có): …",
+   "amendments": []
+  },
+  {
+   "dieu": "8",
+   "ten_dieu": "Hiệu lực của Hợp đồng",
+   "khoan": "",
+   "fns": [],
+   "text": "Hợp đồng này được lập thành 09 bản có giá trị như nhau, mỗi bên giữ 03 bản và có hiệu lực kể từ ngày ký./. Giám đốc Ngân hàng Nhà nước chi nhánh Khu vực … (Bên A) (Ký tên, ghi rõ họ tên và đóng dấu) Người đại diện hợp pháp của tổ chức tín dụng vay đặc biệt (Bên B) (Ký tên, ghi rõ họ tên và đóng dấu) Người đại diện hợp pháp của tổ chức tín dụng hỗ trợ, bên nhận chuyển giao bắt buộc (Bên C) (Ký tên, ghi rõ họ tên và đóng dấu) Phụ lục VI (Ban hành kèm theo Thông tư số 35/2025/TT-NHNN của Thống đốc Ngân hàng Nhà nước quy định về cho vay đặc biệt đối với tổ chức tín dụng) Tên đơn vị báo cáo … Số văn bản: … Tháng … năm … Đơn vị: đồng STT Tên vay đặc biệt Số hiệu văn bản cho vay đặc biệt Số tiền được chấp thuận cho vay đặc biệt Giải ngân Thu nợ Chuyển quá hạn Số dư cuối tháng báo cáo Số tiền Ngày Số tiền Ngày Số tiền Ngày Trong hạn Quá hạn Tổng số …, ngày … tháng … năm … Lập biểu Kiểm soát Thủ trưởng đơn vị (Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn lập biểu:",
+   "amendments": []
+  },
+  {
+   "dieu": "8",
+   "ten_dieu": "Hiệu lực của Hợp đồng",
+   "khoan": "1",
+   "fns": [],
+   "text": "Đơn vị thực hiện báo cáo: Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt; tổ chức bảo hiểm tiền gửi32, tổ chức tín dụng cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "8",
+   "ten_dieu": "Hiệu lực của Hợp đồng",
+   "khoan": "2",
+   "fns": [],
+   "text": "Đơn vị nhận báo cáo: - Đối với báo cáo do Ngân hàng Nhà nước chi nhánh Khu vực đang hạch toán khoản cho vay đặc biệt thực hiện, đơn vị nhận báo cáo gồm: Cục Quản lý, giám sát tổ chức tín dụng; Vụ Chính sách tiền tệ. - Đối với báo cáo do tổ chức bảo hiểm tiền gửi33, tổ chức tín dụng cho vay đặc biệt thực hiện, đơn vị nhận báo cáo gồm: Cục Quản lý, giám sát tổ chức tín dụng; Ngân hàng Nhà nước Khu vực (trường hợp bên vay đặc biệt là quỹ tín dụng nhân dân).",
+   "amendments": []
+  },
+  {
+   "dieu": "8",
+   "ten_dieu": "Hiệu lực của Hợp đồng",
+   "khoan": "3",
+   "fns": [],
+   "text": "Phương thức gửi báo cáo: Báo cáo dưới hình thức văn bản giấy, gửi trực tiếp hoặc qua dịch vụ bưu chính.",
+   "amendments": []
+  },
+  {
+   "dieu": "8",
+   "ten_dieu": "Hiệu lực của Hợp đồng",
+   "khoan": "4",
+   "fns": [],
+   "text": "Thời gian chốt số liệu báo cáo: Từ ngày 01 đến hết ngày cuối cùng của tháng báo cáo. Phụ lục VII34 (Ban hành kèm theo Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng) Độc lập - Tự do - Hạnh phúc Số: ...... Căn cứ Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng được sửa đổi, bổ sung bởi Thông tư số 02/2026/TT-NHNN ngày 31 tháng 3 năm 2026 (sau đây gọi là Thông tư số 35/2025/TT-NHNN); Căn cứ Quyết định số … của Thống đốc Ngân hàng Nhà nước Việt Nam về việc cho vay đặc biệt lãi suất 0%/năm, không tài sản bảo đảm đối với ...; Hôm nay, ngày ... tháng ... năm ... tại …, chúng tôi gồm: Bên cho vay đặc biệt (Bên A): Ngân hàng Nhà nước Việt Nam (Sở giao dịch) Địa chỉ: ....................................... Điện thoại: …………….. Fax: ....................................... Số hiệu tài khoản tiền vay bằng đồng Việt Nam:..………… tại …………… Tên người đại diện: ...................... Chức vụ: ............................... Theo giấy ủy quyền số ……… của .... (nếu có) Bên vay đặc biệt (Bên B): Tên tổ chức bảo hiểm tiền gửi Địa chỉ: ......................................... Điện thoại: ..................................... Fax: ... ................................ Số hiệu tài khoản thanh toán bằng đồng Việt Nam: ……..mở tại… Tên người đại diện: ... .................... Chức vụ: ............................ Theo giấy ủy quyền số ……… của .... (nếu có) Hai bên thống nhất việc Bên A cho vay đặc biệt đối với Bên B theo các nội dung sau:",
+   "amendments": []
+  },
+  {
+   "dieu": "1",
+   "ten_dieu": "Số tiền cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Bằng số: .................................. - Bằng chữ: ................................",
+   "amendments": []
+  },
+  {
+   "dieu": "2",
+   "ten_dieu": "Lãi suất cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Lãi suất cho vay đặc biệt: 0%/năm. - Không áp dụng lãi suất quá hạn, lãi suất đối với nợ lãi chậm trả của khoản cho vay đặc biệt.",
+   "amendments": []
+  },
+  {
+   "dieu": "3",
+   "ten_dieu": "Thời hạn cho vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "- Thời hạn cho vay đặc biệt: … - Thời hạn cho vay tính cả ngày nghỉ, ngày lễ và ngày Tết. Trường hợp ngày trả nợ trùng vào ngày nghỉ, ngày lễ, ngày Tết thì thời hạn cho vay đặc biệt được kéo dài đến ngày làm việc tiếp theo.",
+   "amendments": []
+  },
+  {
+   "dieu": "4",
+   "ten_dieu": "Mục đích sử dụng tiền vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "...",
+   "amendments": []
+  },
+  {
+   "dieu": "5",
+   "ten_dieu": "Việc trả nợ khoản vay đặc biệt",
+   "khoan": "",
+   "fns": [],
+   "text": "...",
+   "amendments": []
+  },
+  {
+   "dieu": "6",
+   "ten_dieu": "Các cam kết, thỏa thuận",
+   "khoan": "",
+   "fns": [],
+   "text": "- Bên B tuân thủ và chịu trách nhiệm thực hiện đúng các quy định tại Thông tư số 35/2025/TT-NHNN. - Trong trường hợp Bên B không trả nợ vay đặc biệt theo quy định tại khoản 1, khoản 4, khoản 5 Điều 29đ Thông tư số 35/2025/TT-NHNN, Bên A sẽ thực hiện các biện pháp theo quy định tại khoản 6, khoản 7 Điều 29đ Thông tư số - Các cam kết, thỏa thuận khác (nếu có): …",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Hiệu lực của hợp đồng",
+   "khoan": "",
+   "fns": [],
+   "text": "Hợp đồng này được lập thành … bản có giá trị như nhau, mỗi bên giữ.... bản và có hiệu lực kể từ ngày ký./. (Ký tên, ghi rõ họ tên và đóng dấu) (Ký tên, ghi rõ họ tên và đóng dấu) Ghi chú: Phụ lục VII hướng dẫn các nội dung cơ bản tại Hợp đồng cho vay đặc biệt. Sở giao dịch và tổ chức bảo hiểm tiền gửi xem xét, bổ sung nội dung khác (nếu có) phù hợp với yêu cầu thực tế, quy định pháp luật. Phụ lục VIII35 (Ban hành kèm theo Thông tư số 02/2026/TT-NHNN sửa đổi, bổ sung một số điều của Thông tư số 35/2025/TT-NHNN quy định về cho vay đặc biệt đối với tổ chức tín dụng) Tên đơn vị báo cáo … Số văn bản: … Tháng … năm … Đơn vị: đồng STT Số hiệu văn bản cho vay đặc biệt Số tiền được chấp thuận cho vay đặc biệt Giải ngân Chuyển nợ quá hạn Thu nợ Số dư cuối tháng báo cáo Số tiền Ngày Số tiền Ngày Số tiền Ngày Trong hạn Quá hạn Tổng số …, ngày … tháng … năm … Lập biểu Kiểm soát Thủ trưởng đơn vị (Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn lập biểu:",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Hiệu lực của hợp đồng",
+   "khoan": "1",
+   "fns": [],
+   "text": "Đơn vị thực hiện báo cáo: Sở Giao dịch",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Hiệu lực của hợp đồng",
+   "khoan": "2",
+   "fns": [],
+   "text": "Đơn vị nhận báo cáo: Thống đốc Ngân hàng Nhà nước; Cục Quản lý, giám sát tổ chức tín dụng, Vụ Chính sách tiền tệ.",
+   "amendments": []
+  },
+  {
+   "dieu": "7",
+   "ten_dieu": "Hiệu lực của hợp đồng",
+   "khoan": "3",
+   "fns": [],
+   "text": "Thời gian chốt số liệu báo cáo: Từ ngày 01 đến hết ngày cuối cùng của tháng báo cáo. Số: /VBHN-NHNN Nơi nhận: - Ban lãnh đạo NHNN; -Văn phòng Chính phủ (để đăng Công báo); - Cổng thông tin điện tử NHNN; - Lưu: VP, PC3. Hà Nội, ngày tháng năm 2026 Đoàn Thái Sơn",
+   "amendments": []
+  }
+ ],
+ "n_footnotes": 23
+}

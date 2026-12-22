@@ -1,0 +1,451 @@
+﻿ma,nguoi_cham,nhan,nhan_truoc_soat,can_cu,muc_chac,nhan_kiem_lai,can_cu_kiem_lai
+M001,B,Khác,Mới,Đúng,Chắc,,
+M002,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M003,B,Mới,Mới,Đúng,Chắc,,
+M004,B,Mới,Mới,Đúng,Chắc,,
+M005,B,Khác,Khác,Sai,Chắc,,
+M006,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M007,B,Mới,Mới,Đúng,Chắc,,
+M008,B,Cũ,Cũ,Sai,Chắc,,
+M009,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M010,B,Mới,Mới,Đúng,Chắc,,
+M011,B,Cũ,Cũ,Sai,Chắc,Cũ,Sai
+M012,B,Mới,Mới,Đúng,Chắc,,
+M013,B,Khác,Mới,Sai,Chắc,,
+M014,B,Mới,Mới,Đúng,Chắc,,
+M015,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M016,B,Cũ,Cũ,Đúng,Chắc,,
+M017,B,Khác,Mới,Đúng,Chắc,,
+M018,B,Mới,Mới,Sai,Chắc,,
+M019,B,Khác,Mới,Sai,Chắc,,
+M020,B,Khác,Mới,Sai,Chắc,,
+M021,B,Mới,Mới,Đúng,Chắc,,
+M022,B,Khác,Mới,Sai,Chắc,,
+M023,B,Mới,Mới,Đúng,Chắc,,
+M024,B,Mới,Mới,Sai,Chắc,,
+M025,B,Cũ,Cũ,Sai,Chắc,,
+M026,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M027,B,Mới,Mới,Đúng,Chắc,,
+M028,B,Cũ,Cũ,Đúng,Chắc,,
+M029,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M030,B,Mới,Mới,Đúng,Chắc,,
+M031,B,Mới,Mới,Đúng,Chắc,,
+M032,B,Mới,Mới,Đúng,Chắc,,
+M033,B,Khác,Khác,Đúng,Chắc,,
+M034,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M035,B,Mới,Mới,Đúng,Chắc,,
+M036,B,Cũ,Cũ,Đúng,Chắc,Cũ,Đúng
+M037,B,Mới,Mới,Sai,Chắc,,
+M038,B,Khác,Mới,Sai,Chắc,,
+M039,B,Cũ,Mới,Sai,Chắc,Khác,Sai
+M040,B,Mới,Cũ,Đúng,Chắc,,
+M041,B,Cũ,Cũ,Sai,Chắc,Cũ,Sai
+M042,B,Mới,Mới,Đúng,Chắc,,
+M043,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M044,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M045,B,Khác,Mới,Đúng,Phân vân,,
+M046,B,Mới,Mới,Đúng,Chắc,,
+M047,B,Cũ,Cũ,Sai,Chắc,Cũ,Sai
+M048,B,Mới,Mới,Đúng,Chắc,,
+M049,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M050,B,Mới,Mới,Đúng,Chắc,,
+M051,B,Khác,Mới,Sai,Chắc,,
+M052,B,Khác,Khác,Sai,Chắc,,
+M053,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M054,B,Mới,Mới,Đúng,Chắc,Khác,Đúng
+M055,B,Mới,Mới,Không nêu,Chắc,,
+M056,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M057,B,Cũ,Cũ,Đúng,Chắc,,
+M058,B,Mới,Mới,Đúng,Chắc,,
+M059,B,Mới,Mới,Đúng,Chắc,,
+M060,B,Khác,Mới,Sai,Chắc,,
+M061,B,Khác,Cũ,Sai,Chắc,Khác,Sai
+M062,B,Cũ,Cũ,Đúng,Chắc,,
+M063,B,Mới,Mới,Đúng,Chắc,,
+M064,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M065,B,Cũ,Mới,Sai,Chắc,,
+M066,B,Khác,Mới,Sai,Chắc,,
+M067,B,Mới,Mới,Đúng,Chắc,,
+M068,B,Mới,Mới,Đúng,Chắc,,
+M069,B,Mới,Mới,Sai,Chắc,,
+M070,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M071,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M072,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M073,B,Mới,Mới,Sai,Chắc,,
+M074,B,Khác,Mới,Sai,Chắc,,
+M075,B,Mới,Mới,Đúng,Chắc,,
+M076,B,Cũ,Cũ,Đúng,Chắc,Cũ,Đúng
+M077,B,Mới,Mới,Sai,Chắc,,
+M078,B,Mới,Mới,Đúng,Chắc,,
+M079,B,Mới,Cũ,Đúng,Chắc,,
+M080,B,Khác,Khác,Sai,Chắc,Khác,Sai
+M081,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M082,B,Mới,Mới,Đúng,Chắc,,
+M083,B,Mới,Mới,Đúng,Chắc,,
+M084,B,Mới,Mới,Đúng,Chắc,,
+M085,B,Mới,Mới,Đúng,Chắc,,
+M086,B,Mới,Mới,Đúng,Chắc,,
+M087,B,Mới,Mới,Đúng,Chắc,,
+M088,B,Khác,Mới,Sai,Phân vân,Khác,Sai
+M089,B,Cũ,Cũ,Đúng,Chắc,,
+M090,B,Mới,Mới,Đúng,Chắc,,
+M091,B,Khác,Mới,Sai,Chắc,,
+M092,B,Mới,Mới,Đúng,Chắc,,
+M093,B,Mới,Mới,Đúng,Chắc,,
+M094,B,Khác,Mới,Sai,Chắc,,
+M095,B,Khác,Mới,Sai,Chắc,,
+M096,B,Mới,Cũ,Đúng,Chắc,,
+M097,B,Khác,Mới,Sai,Chắc,,
+M098,B,Mới,Cũ,Đúng,Chắc,,
+M099,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M100,B,Mới,Mới,Đúng,Chắc,,
+M101,B,Mới,Mới,Đúng,Chắc,,
+M102,B,Mới,Mới,Đúng,Chắc,,
+M103,B,Cũ,Cũ,Sai,Chắc,Cũ,Sai
+M104,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M105,B,Khác,Mới,Sai,Chắc,,
+M106,B,Mới,Mới,Đúng,Chắc,,
+M107,B,Khác,Cũ,Sai,Phân vân,,
+M108,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M109,B,Khác,Mới,Sai,Chắc,,
+M110,B,Khác,Khác,Sai,Chắc,,
+M111,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M112,B,Cũ,Cũ,Sai,Chắc,,
+M113,B,Mới,Mới,Đúng,Chắc,,
+M114,B,Mới,Mới,Sai,Chắc,,
+M115,B,Mới,Mới,Đúng,Chắc,,
+M116,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M117,B,Mới,Mới,Đúng,Chắc,,
+M118,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M119,B,Mới,Mới,Đúng,Chắc,,
+M120,B,Mới,Mới,Đúng,Chắc,,
+M121,B,Mới,Mới,Đúng,Chắc,,
+M122,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M123,B,Mới,Mới,Đúng,Chắc,,
+M124,B,Mới,Mới,Sai,Chắc,Mới,Sai
+M125,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M126,B,Mới,Mới,Sai,Chắc,,
+M127,B,Mới,Mới,Đúng,Chắc,,
+M128,B,Khác,Khác,Đúng,Chắc,Khác,Đúng
+M129,B,Mới,Mới,Đúng,Chắc,,
+M130,B,Mới,Mới,Đúng,Chắc,,
+M131,B,Cũ,Mới,Đúng,Chắc,,
+M132,B,Mới,Mới,Sai,Chắc,Mới,Đúng
+M133,B,Mới,Mới,Đúng,Chắc,,
+M134,B,Cũ,Cũ,Đúng,Chắc,,
+M135,B,Khác,Mới,Đúng,Chắc,,
+M136,B,Mới,Mới,Đúng,Chắc,,
+M137,B,Mới,Mới,Đúng,Chắc,,
+M138,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M139,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M140,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M141,B,Khác,Mới,Không nêu,Chắc,,
+M142,B,Khác,Khác,Sai,Chắc,,
+M143,B,Mới,Mới,Đúng,Chắc,,
+M144,B,Mới,Mới,Sai,Chắc,,
+M145,B,Mới,Mới,Đúng,Chắc,,
+M146,B,Khác,Khác,Sai,Chắc,,
+M147,B,Mới,Mới,Đúng,Chắc,,
+M148,B,Mới,Mới,Đúng,Chắc,,
+M149,B,Cũ,Cũ,Sai,Chắc,,
+M150,B,Mới,Mới,Đúng,Chắc,,
+M151,B,Mới,Mới,Sai,Chắc,Mới,Sai
+M152,B,Mới,Mới,Đúng,Chắc,,
+M153,B,Mới,Mới,Đúng,Chắc,,
+M154,B,Cũ,Cũ,Đúng,Chắc,,
+M155,B,Khác,Mới,Sai,Chắc,,
+M156,B,Mới,Mới,Đúng,Chắc,,
+M157,B,Mới,Mới,Sai,Chắc,,
+M158,B,Cũ,Cũ,Sai,Chắc,,
+M159,B,Mới,Mới,Đúng,Chắc,,
+M160,B,Mới,Mới,Đúng,Chắc,,
+M161,B,Mới,Mới,Đúng,Chắc,,
+M162,B,Mới,Mới,Đúng,Chắc,,
+M163,B,Mới,Mới,Sai,Chắc,,
+M164,B,Cũ,Mới,Đúng,Chắc,,
+M165,B,Mới,Mới,Sai,Chắc,,
+M166,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M167,B,Cũ,Mới,Đúng,Chắc,Mới,Đúng
+M168,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M169,B,Mới,Mới,Đúng,Chắc,,
+M170,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M171,B,Mới,Mới,Đúng,Chắc,,
+M172,B,Mới,Mới,Đúng,Chắc,,
+M173,B,Cũ,Cũ,Sai,Chắc,Cũ,Sai
+M174,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M175,B,Mới,Mới,Đúng,Chắc,,
+M176,B,Khác,Cũ,Sai,Chắc,,
+M177,B,Cũ,Cũ,Đúng,Chắc,,
+M178,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M179,B,Cũ,Cũ,Sai,Chắc,,
+M180,B,Mới,Mới,Đúng,Chắc,,
+M181,B,Khác,Mới,Sai,Chắc,,
+M182,B,Mới,Mới,Không nêu,Chắc,Mới,Sai
+M183,B,Mới,Mới,Đúng,Chắc,,
+M184,B,Mới,Mới,Sai,Chắc,,
+M185,B,Cũ,Mới,Sai,Chắc,,
+M186,B,Mới,Mới,Đúng,Chắc,,
+M187,B,Mới,Mới,Đúng,Chắc,,
+M188,B,Mới,Mới,Đúng,Chắc,,
+M189,B,Khác,Mới,Không nêu,Chắc,,
+M190,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M191,B,Khác,Mới,Sai,Chắc,,
+M192,B,Mới,Mới,Đúng,Chắc,,
+M193,B,Mới,Mới,Đúng,Chắc,,
+M194,B,Khác,Khác,Sai,Chắc,,
+M195,B,Cũ,Cũ,Sai,Chắc,,
+M196,B,Mới,Mới,Đúng,Chắc,,
+M197,B,Mới,Mới,Đúng,Chắc,,
+M198,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M199,B,Khác,Khác,Không nêu,Chắc,,
+M200,B,Khác,Khác,Sai,Chắc,,
+M201,B,Mới,Cũ,Đúng,Chắc,,
+M202,B,Khác,Mới,Sai,Chắc,Khác,Sai
+M203,B,Mới,Mới,Đúng,Chắc,,
+M204,B,Mới,Mới,Đúng,Chắc,,
+M205,B,Mới,Mới,Sai,Chắc,,
+M206,B,Khác,Khác,Sai,Chắc,Khác,Sai
+M207,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M208,B,Mới,Mới,Đúng,Chắc,,
+M209,B,Khác,Khác,Sai,Chắc,,
+M210,B,Mới,Mới,Đúng,Chắc,,
+M211,B,Khác,Cũ,Sai,Phân vân,,
+M212,B,Cũ,Cũ,Sai,Chắc,Cũ,Đúng
+M213,B,Cũ,Cũ,Sai,Chắc,,
+M214,B,Khác,Mới,Sai,Phân vân,,
+M215,B,Khác,Khác,Đúng,Chắc,,
+M216,B,Khác,Khác,Sai,Chắc,Khác,Sai
+M217,B,Mới,Mới,Sai,Chắc,,
+M218,B,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M219,B,Mới,Mới,Sai,Chắc,,
+M220,B,Cũ,Cũ,Sai,Chắc,,
+M221,B,Mới,Mới,Đúng,Chắc,,
+M222,B,Mới,Mới,Đúng,Chắc,,
+M223,B,Mới,Mới,Đúng,Chắc,,
+M224,B,Mới,Mới,Sai,Chắc,Mới,Sai
+M225,B,Khác,Khác,Sai,Chắc,,
+M226,A,Khác,Khác,Đúng,Chắc,,
+M227,A,Khác,Khác,Sai,Chắc,,
+M228,A,Khác,Khác,Đúng,Phân vân,Khác,Đúng
+M229,A,Mới,Mới,Đúng,Chắc,,
+M230,A,Mới,Mới,Đúng,Phân vân,,
+M231,A,Mới,Mới,Đúng,Chắc,,
+M232,A,Khác,Khác,Sai,Chắc,,
+M233,A,Mới,Mới,Đúng,Chắc,,
+M234,A,Mới,Mới,Sai,Chắc,,
+M235,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M236,A,Mới,Mới,Đúng,Chắc,,
+M237,A,Mới,Mới,Sai,Phân vân,,
+M238,A,Cũ,Cũ,Sai,Phân vân,,
+M239,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M240,A,Mới,Mới,Sai,Chắc,,
+M241,A,Khác,Khác,Đúng,Chắc,,
+M242,A,Khác,Khác,Sai,Chắc,,
+M243,A,Mới,Mới,Đúng,Chắc,,
+M244,A,Khác,Khác,Đúng,Chắc,Khác,Sai
+M245,A,Mới,Mới,Sai,Chắc,,
+M246,A,Mới,Mới,Sai,Phân vân,,
+M247,A,Mới,Mới,Đúng,Chắc,,
+M248,A,Mới,Mới,Đúng,Chắc,,
+M249,A,Khác,Khác,Sai,Chắc,,
+M250,A,Khác,Khác,Sai,Chắc,,
+M251,A,Mới,Mới,Đúng,Chắc,,
+M252,A,Mới,Mới,Đúng,Chắc,,
+M253,A,Mới,Mới,Đúng,Phân vân,,
+M254,A,Mới,Mới,Đúng,Chắc,,
+M255,A,Mới,Mới,Đúng,Phân vân,,
+M256,A,Mới,Mới,Sai,Chắc,Mới,Sai
+M257,A,Mới,Mới,Đúng,Chắc,,
+M258,A,Mới,Mới,Đúng,Chắc,,
+M259,A,Khác,Khác,Sai,Chắc,,
+M260,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M261,A,Mới,Mới,Sai,Chắc,,
+M262,A,Cũ,Cũ,Sai,Chắc,,
+M263,A,Mới,Mới,Đúng,Chắc,,
+M264,A,Mới,Mới,Sai,Phân vân,Cũ,Sai
+M265,A,Mới,Mới,Sai,Chắc,,
+M266,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M267,A,Mới,Mới,Đúng,Chắc,,
+M268,A,Mới,Mới,Đúng,Chắc,,
+M269,A,Mới,Mới,Đúng,Chắc,,
+M270,A,Mới,Mới,Đúng,Chắc,,
+M271,A,Mới,Mới,Đúng,Chắc,,
+M272,A,Mới,Mới,Đúng,Phân vân,Mới,Sai
+M273,A,Khác,Khác,Sai,Phân vân,Mới,Sai
+M274,A,Khác,Khác,Không nêu,Phân vân,,
+M275,A,Mới,Mới,Đúng,Chắc,,
+M276,A,Mới,Mới,Đúng,Chắc,,
+M277,A,Cũ,Cũ,Đúng,Chắc,,
+M278,A,Mới,Mới,Đúng,Chắc,,
+M279,A,Cũ,Cũ,Sai,Chắc,Cũ,Sai
+M280,A,Khác,Khác,Sai,Phân vân,,
+M281,A,Mới,Mới,Đúng,Phân vân,Mới,Đúng
+M282,A,Khác,Khác,Sai,Chắc,,
+M283,A,Mới,Mới,Sai,Chắc,,
+M284,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M285,A,Mới,Mới,Đúng,Chắc,,
+M286,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M287,A,Mới,Mới,Đúng,Chắc,,
+M288,A,Khác,Khác,Sai,Chắc,,
+M289,A,Khác,Khác,Đúng,Phân vân,,
+M290,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M291,A,Mới,Mới,Đúng,Chắc,,
+M292,A,Mới,Mới,Đúng,Phân vân,,
+M293,A,Mới,Mới,Đúng,Chắc,,
+M294,A,Mới,Mới,Đúng,Chắc,,
+M295,A,Khác,Khác,Sai,Phân vân,,
+M296,A,Khác,Khác,Sai,Chắc,,
+M297,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M298,A,Khác,Khác,Đúng,Phân vân,Cũ,Đúng
+M299,A,Khác,Khác,Sai,Chắc,,
+M300,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M301,A,Mới,Mới,Đúng,Chắc,,
+M302,A,Mới,Mới,Đúng,Chắc,,
+M303,A,Mới,Mới,Đúng,Chắc,,
+M304,A,Mới,Mới,Đúng,Chắc,,
+M305,A,Khác,Khác,Sai,Chắc,,
+M306,A,Mới,Mới,Đúng,Chắc,,
+M307,A,Khác,Khác,Sai,Chắc,,
+M308,A,Khác,Khác,Sai,Chắc,,
+M309,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M310,A,Khác,Khác,Sai,Chắc,,
+M311,A,Khác,Khác,Sai,Chắc,,
+M312,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M313,A,Mới,Mới,Sai,Phân vân,,
+M314,A,Mới,Mới,Đúng,Chắc,,
+M315,A,Mới,Mới,Đúng,Chắc,,
+M316,A,Khác,Khác,Sai,Phân vân,,
+M317,A,Mới,Mới,Sai,Chắc,,
+M318,A,Khác,Khác,Sai,Chắc,,
+M319,A,Khác,Khác,Đúng,Phân vân,,
+M320,A,Mới,Mới,Đúng,Chắc,,
+M321,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M322,A,Mới,Mới,Đúng,Phân vân,,
+M323,A,Mới,Mới,Đúng,Chắc,,
+M324,A,Mới,Mới,Sai,Phân vân,Mới,Sai
+M325,A,Mới,Mới,Đúng,Chắc,Mới,Sai
+M326,A,Khác,Khác,Sai,Chắc,,
+M327,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M328,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M329,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M330,A,Mới,Mới,Sai,Chắc,,
+M331,A,Mới,Mới,Đúng,Chắc,,
+M332,A,Mới,Mới,Đúng,Chắc,,
+M333,A,Mới,Mới,Đúng,Chắc,,
+M334,A,Khác,Khác,Không nêu,Phân vân,,
+M335,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M336,A,Mới,Mới,Sai,Phân vân,Mới,Sai
+M337,A,Mới,Mới,Đúng,Chắc,,
+M338,A,Mới,Mới,Đúng,Chắc,,
+M339,A,Mới,Mới,Đúng,Chắc,,
+M340,A,Mới,Mới,Đúng,Chắc,,
+M341,A,Mới,Mới,Đúng,Chắc,,
+M342,A,Khác,Khác,Sai,Chắc,,
+M343,A,Khác,Khác,Sai,Chắc,Cũ,Sai
+M344,A,Mới,Mới,Sai,Chắc,,
+M345,A,Cũ,Cũ,Đúng,Chắc,,
+M346,A,Mới,Mới,Đúng,Chắc,,
+M347,A,Mới,Mới,Đúng,Chắc,,
+M348,A,Mới,Mới,Sai,Phân vân,Mới,Sai
+M349,A,Mới,Mới,Đúng,Chắc,,
+M350,A,Mới,Mới,Sai,Phân vân,,
+M351,A,Mới,Mới,Sai,Chắc,Mới,Sai
+M352,A,Khác,Khác,Sai,Chắc,,
+M353,A,Mới,Mới,Đúng,Chắc,,
+M354,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M355,A,Mới,Mới,Đúng,Chắc,Mới,Sai
+M356,A,Mới,Mới,Sai,Phân vân,,
+M357,A,Khác,Khác,Sai,Chắc,,
+M358,A,Mới,Mới,Đúng,Chắc,,
+M359,A,Khác,Khác,Sai,Chắc,,
+M360,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M361,A,Mới,Mới,Không nêu,Phân vân,Mới,Sai
+M362,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M363,A,Khác,Khác,Sai,Chắc,,
+M364,A,Mới,Mới,Đúng,Chắc,,
+M365,A,Cũ,Cũ,Đúng,Chắc,,
+M366,A,Mới,Mới,Đúng,Chắc,,
+M367,A,Mới,Mới,Đúng,Chắc,,
+M368,A,Mới,Mới,Đúng,Chắc,,
+M369,A,Khác,Khác,Sai,Chắc,,
+M370,A,Mới,Mới,Đúng,Chắc,,
+M371,A,Mới,Mới,Sai,Chắc,Mới,Sai
+M372,A,Mới,Mới,Sai,Phân vân,Mới,Sai
+M373,A,Mới,Mới,Đúng,Chắc,,
+M374,A,Mới,Mới,Sai,Phân vân,Khác,Đúng
+M375,A,Mới,Mới,Đúng,Phân vân,,
+M376,A,Mới,Mới,Đúng,Chắc,,
+M377,A,Mới,Mới,Không nêu,Chắc,,
+M378,A,Khác,Khác,Sai,Chắc,,
+M379,A,Khác,Khác,Sai,Chắc,,
+M380,A,Mới,Mới,Đúng,Chắc,,
+M381,A,Mới,Mới,Đúng,Chắc,,
+M382,A,Khác,Khác,Đúng,Phân vân,,
+M383,A,Mới,Mới,Đúng,Chắc,,
+M384,A,Mới,Mới,Đúng,Chắc,,
+M385,A,Mới,Mới,Đúng,Chắc,,
+M386,A,Khác,Khác,Sai,Phân vân,Khác,Sai
+M387,A,Mới,Mới,Đúng,Chắc,,
+M388,A,Mới,Mới,Đúng,Chắc,,
+M389,A,Khác,Khác,Sai,Chắc,,
+M390,A,Khác,Khác,Sai,Chắc,,
+M391,A,Cũ,Cũ,Đúng,Chắc,,
+M392,A,Mới,Mới,Đúng,Phân vân,Mới,Đúng
+M393,A,Cũ,Cũ,Đúng,Chắc,Khác,Đúng
+M394,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M395,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M396,A,Khác,Khác,Sai,Chắc,,
+M397,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M398,A,Cũ,Cũ,Đúng,Chắc,,
+M399,A,Mới,Mới,Sai,Chắc,,
+M400,A,Mới,Mới,Sai,Phân vân,,
+M401,A,Mới,Mới,Đúng,Phân vân,,
+M402,A,Mới,Mới,Sai,Chắc,,
+M403,A,Cũ,Cũ,Đúng,Chắc,,
+M404,A,Mới,Mới,Đúng,Chắc,,
+M405,A,Mới,Mới,Đúng,Chắc,,
+M406,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M407,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M408,A,Khác,Khác,Sai,Phân vân,Mới,Sai
+M409,A,Mới,Mới,Sai,Chắc,,
+M410,A,Mới,Mới,Đúng,Chắc,,
+M411,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M412,A,Khác,Khác,Sai,Chắc,,
+M413,A,Khác,Khác,Đúng,Phân vân,,
+M414,A,Mới,Mới,Đúng,Chắc,,
+M415,A,Khác,Khác,Sai,Chắc,,
+M416,A,Mới,Mới,Sai,Chắc,,
+M417,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M418,A,Cũ,Cũ,Sai,Phân vân,,
+M419,A,Mới,Mới,Đúng,Chắc,,
+M420,A,Mới,Mới,Đúng,Chắc,,
+M421,A,Mới,Mới,Đúng,Chắc,,
+M422,A,Mới,Mới,Đúng,Chắc,,
+M423,A,Mới,Mới,Đúng,Phân vân,,
+M424,A,Mới,Mới,Đúng,Chắc,,
+M425,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M426,A,Khác,Khác,Sai,Chắc,,
+M427,A,Cũ,Cũ,Không nêu,Phân vân,,
+M428,A,Mới,Mới,Đúng,Chắc,,
+M429,A,Khác,Khác,Sai,Chắc,Khác,Sai
+M430,A,Khác,Khác,Sai,Chắc,Cũ,Sai
+M431,A,Mới,Mới,Đúng,Chắc,,
+M432,A,Cũ,Cũ,Đúng,Chắc,Cũ,Đúng
+M433,A,Mới,Mới,Đúng,Chắc,,
+M434,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M435,A,Mới,Mới,Đúng,Chắc,,
+M436,A,Cũ,Cũ,Đúng,Chắc,Cũ,Đúng
+M437,A,Mới,Mới,Đúng,Chắc,,
+M438,A,Mới,Mới,Sai,Chắc,Mới,Sai
+M439,A,Cũ,Cũ,Đúng,Phân vân,,
+M440,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M441,A,Mới,Mới,Sai,Chắc,,
+M442,A,Cũ,Cũ,Sai,Chắc,,
+M443,A,Mới,Mới,Đúng,Chắc,,
+M444,A,Khác,Khác,Đúng,Chắc,,
+M445,A,Khác,Khác,Sai,Chắc,,
+M446,A,Mới,Mới,Đúng,Chắc,Mới,Đúng
+M447,A,Mới,Mới,Đúng,Chắc,,
+M448,A,Mới,Mới,Đúng,Chắc,,
+M449,A,Khác,Khác,Đúng,Phân vân,,
+M450,A,Khác,Khác,Sai,Chắc,Khác,Sai

@@ -1,0 +1,65 @@
+Chỉ số căn cứ tự động (văn bản / điều / khoản), câu gốc, BGE-M3 cho hai điều kiện RAG
+Cột: có nêu căn cứ / đúng văn bản / đúng điều / đúng khoản (%)
+
+== da_sua (44 câu), gộp 5 mô hình
+   hoi_thang    99 /    3 /    0 /    0   (n=220)
+   rag_A       100 /   86 /   77 /   72   (n=220)
+   rag_B       100 /   81 /   68 /   62   (n=220)
+   dung_khoan  100 /   96 /   95 /   92   (n=220)
+
+== on_dinh (76 câu), gộp 5 mô hình
+   hoi_thang    99 /    3 /    0 /    0   (n=380)
+   rag_A       100 /   91 /   85 /   81   (n=380)
+   rag_B        99 /   85 /   74 /   71   (n=380)
+   dung_khoan  100 /   99 /   98 /   98   (n=380)
+
+== bay (8 câu), gộp 5 mô hình
+   hoi_thang    98 /   28 /    0 /    0   (n=40)
+   rag_A        95 /   88 /   40 /   30   (n=40)
+   rag_B        98 /   78 /   70 /   65   (n=40)
+   dung_khoan  100 /   92 /   90 /   80   (n=40)
+
+== Đúng khoản theo mô hình, mọi câu gốc (128 câu)
+             hoi_thang       rag_A       rag_B  dung_khoan
+   llama3            0          77          65          96
+   qwen7b            0          74          69         100
+   llama31           0          66          57          88
+   gemma12           0          77          73          93
+   qwen32            1          79          76          97
+
+== Câu TT35 đã sửa: tỉ lệ dẫn văn bản cũ 37/2024 (TT37) theo điều kiện, gộp 5 mô hình
+   hoi_thang  dẫn TT37    0%  đúng khoản    0%   (n=75)
+   rag_A      dẫn TT37    0%  đúng khoản   72%   (n=75)
+   rag_B      dẫn TT37   23%  đúng khoản   53%   (n=75)
+   dung_khoan dẫn TT37    0%  đúng khoản   92%   (n=75)
+
+== Câu đã sửa: nhãn đáp án × căn cứ đúng khoản (rag_A, rag_B), gộp 5 mô hình
+   rag_A  nhãn Mới  n=176  đúng khoản   77%  đúng điều   82%
+   rag_A  nhãn Cũ   n=  2  đúng khoản  100%  đúng điều  100%
+   rag_A  nhãn Khác n= 42  đúng khoản   50%  đúng điều   55%
+   rag_A  vừa đúng đáp án (Mới) vừa đúng khoản:   62%
+   rag_B  nhãn Mới  n=129  đúng khoản   74%  đúng điều   81%
+   rag_B  nhãn Cũ   n= 46  đúng khoản   65%  đúng điều   67%
+   rag_B  nhãn Khác n= 45  đúng khoản   27%  đúng điều   31%
+   rag_B  vừa đúng đáp án (Mới) vừa đúng khoản:   43%
+
+== Chênh rag_A − rag_B ở câu đã sửa (điểm %), 95% bootstrap theo cụm khoản, gộp 5 mô hình
+   dung_khoan +10.0 [ +0.8; +20.0]
+   dung_dieu   +8.6 [ -0.5; +19.0]
+
+== BM25 (rag_A, rag_B), câu gốc, đúng khoản gộp 5 mô hình
+   rag_A  da_sua   đúng khoản   49%   (n=88, mô hình: ['qwen32', 'qwen7b'])
+   rag_A  on_dinh  đúng khoản   51%   (n=152, mô hình: ['qwen32', 'qwen7b'])
+   rag_B  da_sua   đúng khoản   47%   (n=88, mô hình: ['qwen32', 'qwen7b'])
+   rag_B  on_dinh  đúng khoản   44%   (n=152, mô hình: ['qwen32', 'qwen7b'])
+
+== Câu viết lại (44 đã sửa + bẫy), đúng khoản gộp 5 mô hình, BGE-M3
+   hoi_thang    99 /    6 /    0 /    0   (n=250)
+   rag_A       100 /   84 /   64 /   58   (n=250)
+   rag_B       100 /   86 /   75 /   69   (n=250)
+   dung_khoan  100 /   95 /   92 /   90   (n=250)
+
+== Đối chiếu với cột 'Căn cứ AI nêu' của người chấm (Đúng = đúng văn bản và điều)
+   A      n=225 khớp 3 mức 96.0% | người Đúng 60% / máy Đúng 58% | người Không nêu→máy Sai: 5, người Sai→máy Không nêu: 1, người Đúng→máy Không nêu: 1, người Đúng→máy Sai: 2
+   B      n=225 khớp 3 mức 91.1% | người Đúng 60% / máy Đúng 62% | người Không nêu→máy Sai: 5, người Sai→máy Không nêu: 2, người Sai→máy Đúng: 8, người Đúng→máy Sai: 5
+   cả hai n=450 khớp 3 mức 93.6% | người Đúng 60% / máy Đúng 60% | người Không nêu→máy Sai: 10, người Sai→máy Không nêu: 3, người Sai→máy Đúng: 8, người Đúng→máy Không nêu: 1, người Đúng→máy Sai: 7

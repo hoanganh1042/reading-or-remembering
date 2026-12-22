@@ -1,0 +1,69 @@
+
+######## Chấm v1.0 | mô hình: llama3, qwen7b, llama31, gemma12, qwen32
+== 44 câu đã sửa: Mới / Cũ / Khác
+   llama3   rag_A:  80%/  0%/ 20% | rag_B:  43%/ 27%/ 30% | rag_B_lai:  43%/ 27%/ 30% | rag_B_nhan:  64%/  9%/ 27% | rag_B_xep:  61%/ 20%/ 18%
+   qwen7b   rag_A:  80%/  0%/ 20% | rag_B:  50%/ 27%/ 23% | rag_B_lai:  48%/ 27%/ 25% | rag_B_nhan:  66%/ 18%/ 16% | rag_B_xep:  52%/ 30%/ 18%
+   llama31  rag_A:  70%/  5%/ 25% | rag_B:  64%/ 14%/ 23% | rag_B_lai:  64%/ 14%/ 23% | rag_B_nhan:  68%/ 11%/ 20% | rag_B_xep:  41%/ 30%/ 30%
+   gemma12  rag_A:  82%/  0%/ 18% | rag_B:  61%/ 23%/ 16% | rag_B_lai:  61%/ 23%/ 16% | rag_B_nhan:  77%/  9%/ 14% | rag_B_xep:  39%/ 41%/ 20%
+   qwen32   rag_A:  89%/  0%/ 11% | rag_B:  75%/ 14%/ 11% | rag_B_lai:  75%/ 14%/ 11% | rag_B_nhan:  82%/  5%/ 14% | rag_B_xep:  73%/ 11%/ 16%
+   gộp      rag_A:  80%/  1%/ 19% | rag_B:  59%/ 21%/ 20% | rag_B_lai:  58%/ 21%/ 21% | rag_B_nhan:  71%/ 10%/ 18% | rag_B_xep:  53%/ 26%/ 20%
+== Chênh tỉ lệ Cũ (điểm %), 95% bootstrap theo cụm khoản, 44 câu đã sửa
+   llama3   Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai: -18.2 [-32.5;  -6.0] | Cũ B_xep−B_lai:  -6.8 [-19.0;  +4.5] | Cũ B_nhan−A:  +9.1 [ +2.1; +17.9]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai: +20.5 [ +7.1; +35.0] | Mới B_xep−B_lai: +18.2 [ +7.1; +30.2] | Mới B_nhan−A: -15.9 [-30.2;  +0.0]
+   qwen7b   Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai:  -9.1 [-19.5;  +0.0] | Cũ B_xep−B_lai:  +2.3 [-11.4; +16.0] | Cũ B_nhan−A: +18.2 [ +6.7; +31.8]
+            Mới B_lai−B:  -2.3 [ -7.5;  +0.0] | Mới B_nhan−B_lai: +18.2 [ +6.7; +30.2] | Mới B_xep−B_lai:  +4.5 [ -7.5; +17.4] | Mới B_nhan−A: -13.6 [-25.0;  -4.3]
+   llama31  Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai:  -2.3 [-12.8;  +7.1] | Cũ B_xep−B_lai: +15.9 [ +0.0; +31.7] | Cũ B_nhan−A:  +6.8 [ -2.4; +17.5]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai:  +4.5 [ -7.7; +16.7] | Mới B_xep−B_lai: -22.7 [-38.8;  -5.0] | Mới B_nhan−A:  -2.3 [-20.9; +14.3]
+   gemma12  Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai: -13.6 [-27.5;  -2.0] | Cũ B_xep−B_lai: +18.2 [ +7.7; +30.8] | Cũ B_nhan−A:  +9.1 [ +2.0; +19.0]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai: +15.9 [ +6.2; +27.3] | Mới B_xep−B_lai: -22.7 [-35.7; -11.5] | Mới B_nhan−A:  -4.5 [-17.8;  +7.1]
+   qwen32   Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai:  -9.1 [-18.6;  -2.1] | Cũ B_xep−B_lai:  -2.3 [-14.6;  +9.1] | Cũ B_nhan−A:  +4.5 [ +0.0; +11.6]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai:  +6.8 [ -2.3; +17.9] | Mới B_xep−B_lai:  -2.3 [-11.9;  +7.5] | Mới B_nhan−A:  -6.8 [-15.8;  +0.0]
+   gộp      Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai: -10.5 [-16.4;  -5.2] | Cũ B_xep−B_lai:  +5.5 [ -1.0; +11.8] | Cũ B_nhan−A:  +9.5 [ +3.7; +16.7]
+            Mới B_lai−B:  -0.5 [ -1.5;  +0.0] | Mới B_nhan−B_lai: +13.2 [ +7.6; +19.5] | Mới B_xep−B_lai:  -5.0 [-11.1;  +1.0] | Mới B_nhan−A:  -8.6 [-17.7;  -1.4]
+== 8 câu bẫy: nhãn theo điều kiện A/B/B_lai/B_nhan/B_xep
+   C055 Bẫy: không quy định    llama3:K/K/K/M/K qwen7b:K/K/K/M/K llama31:K/K/K/M/K gemma12:M/M/M/M/K qwen32:K/M/M/M/K
+   C056 Bẫy: không quy định    llama3:K/K/K/K/K qwen7b:K/K/K/K/K llama31:K/K/K/K/K gemma12:K/M/M/M/M qwen32:K/K/K/K/K
+   C065 Bẫy: đã bãi bỏ         llama3:M/K/K/K/M qwen7b:M/M/M/M/M llama31:M/M/M/M/K gemma12:M/M/M/M/M qwen32:M/K/K/M/K
+   P24 Bẫy: không quy định    llama3:K/M/M/M/M qwen7b:M/M/M/M/M llama31:M/M/M/M/M gemma12:M/M/M/M/M qwen32:M/M/M/M/M
+   C073 Bẫy: đã bãi bỏ         llama3:K/C/C/K/C qwen7b:K/M/M/K/M llama31:K/K/K/K/K gemma12:K/K/K/K/K qwen32:K/K/K/M/K
+   C074 Bẫy: đã bãi bỏ         llama3:K/C/C/C/C qwen7b:K/C/C/C/C llama31:M/K/K/C/M gemma12:K/C/C/K/M qwen32:K/C/C/K/M
+   C082 Bẫy: đã bãi bỏ         llama3:M/M/M/M/C qwen7b:M/K/K/M/K llama31:K/C/C/C/C gemma12:M/M/M/M/M qwen32:K/M/M/M/M
+   P25 Bẫy: đã bãi bỏ         llama3:K/C/C/C/C qwen7b:K/K/K/K/K llama31:K/C/C/K/C gemma12:K/C/C/K/M qwen32:K/C/C/K/C
+
+######## Chấm v1.1 | mô hình: llama3, qwen7b, llama31, gemma12, qwen32
+== 44 câu đã sửa: Mới / Cũ / Khác
+   llama3   rag_A:  80%/  0%/ 20% | rag_B:  43%/ 27%/ 30% | rag_B_lai:  43%/ 27%/ 30% | rag_B_nhan:  64%/  9%/ 27% | rag_B_xep:  61%/ 20%/ 18%
+   qwen7b   rag_A:  80%/  0%/ 20% | rag_B:  50%/ 27%/ 23% | rag_B_lai:  48%/ 27%/ 25% | rag_B_nhan:  66%/ 18%/ 16% | rag_B_xep:  52%/ 30%/ 18%
+   llama31  rag_A:  70%/  5%/ 25% | rag_B:  64%/ 14%/ 23% | rag_B_lai:  64%/ 14%/ 23% | rag_B_nhan:  68%/ 11%/ 20% | rag_B_xep:  41%/ 30%/ 30%
+   gemma12  rag_A:  82%/  0%/ 18% | rag_B:  61%/ 23%/ 16% | rag_B_lai:  61%/ 23%/ 16% | rag_B_nhan:  77%/  9%/ 14% | rag_B_xep:  39%/ 41%/ 20%
+   qwen32   rag_A:  89%/  0%/ 11% | rag_B:  75%/ 14%/ 11% | rag_B_lai:  75%/ 14%/ 11% | rag_B_nhan:  82%/  5%/ 14% | rag_B_xep:  73%/ 11%/ 16%
+   gộp      rag_A:  80%/  1%/ 19% | rag_B:  59%/ 21%/ 20% | rag_B_lai:  58%/ 21%/ 21% | rag_B_nhan:  71%/ 10%/ 18% | rag_B_xep:  53%/ 26%/ 20%
+== Chênh tỉ lệ Cũ (điểm %), 95% bootstrap theo cụm khoản, 44 câu đã sửa
+   llama3   Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai: -18.2 [-32.5;  -6.0] | Cũ B_xep−B_lai:  -6.8 [-19.0;  +4.5] | Cũ B_nhan−A:  +9.1 [ +2.1; +17.9]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai: +20.5 [ +7.1; +35.0] | Mới B_xep−B_lai: +18.2 [ +7.1; +30.2] | Mới B_nhan−A: -15.9 [-30.2;  +0.0]
+   qwen7b   Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai:  -9.1 [-19.5;  +0.0] | Cũ B_xep−B_lai:  +2.3 [-11.4; +16.0] | Cũ B_nhan−A: +18.2 [ +6.7; +31.8]
+            Mới B_lai−B:  -2.3 [ -7.5;  +0.0] | Mới B_nhan−B_lai: +18.2 [ +6.7; +30.2] | Mới B_xep−B_lai:  +4.5 [ -7.5; +17.4] | Mới B_nhan−A: -13.6 [-25.0;  -4.3]
+   llama31  Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai:  -2.3 [-12.8;  +7.1] | Cũ B_xep−B_lai: +15.9 [ +0.0; +31.7] | Cũ B_nhan−A:  +6.8 [ -2.4; +17.5]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai:  +4.5 [ -7.7; +16.7] | Mới B_xep−B_lai: -22.7 [-38.8;  -5.0] | Mới B_nhan−A:  -2.3 [-20.9; +14.3]
+   gemma12  Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai: -13.6 [-27.5;  -2.0] | Cũ B_xep−B_lai: +18.2 [ +7.7; +30.8] | Cũ B_nhan−A:  +9.1 [ +2.0; +19.0]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai: +15.9 [ +6.2; +27.3] | Mới B_xep−B_lai: -22.7 [-35.7; -11.5] | Mới B_nhan−A:  -4.5 [-17.8;  +7.1]
+   qwen32   Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai:  -9.1 [-18.6;  -2.1] | Cũ B_xep−B_lai:  -2.3 [-14.6;  +9.1] | Cũ B_nhan−A:  +4.5 [ +0.0; +11.6]
+            Mới B_lai−B:  +0.0 [ +0.0;  +0.0] | Mới B_nhan−B_lai:  +6.8 [ -2.3; +17.9] | Mới B_xep−B_lai:  -2.3 [-11.9;  +7.5] | Mới B_nhan−A:  -6.8 [-15.8;  +0.0]
+   gộp      Cũ B_lai−B:  +0.0 [ +0.0;  +0.0] | Cũ B_nhan−B_lai: -10.5 [-16.4;  -5.2] | Cũ B_xep−B_lai:  +5.5 [ -1.0; +11.8] | Cũ B_nhan−A:  +9.5 [ +3.7; +16.7]
+            Mới B_lai−B:  -0.5 [ -1.5;  +0.0] | Mới B_nhan−B_lai: +13.2 [ +7.6; +19.5] | Mới B_xep−B_lai:  -5.0 [-11.1;  +1.0] | Mới B_nhan−A:  -8.6 [-17.7;  -1.4]
+== 8 câu bẫy: nhãn theo điều kiện A/B/B_lai/B_nhan/B_xep
+   C055 Bẫy: không quy định    llama3:K/K/K/M/K qwen7b:K/K/K/M/K llama31:K/K/K/M/K gemma12:M/M/M/M/K qwen32:K/M/M/M/K
+   C056 Bẫy: không quy định    llama3:K/K/K/K/K qwen7b:K/K/K/K/K llama31:K/K/K/K/K gemma12:K/M/M/M/M qwen32:K/K/K/K/K
+   C065 Bẫy: đã bãi bỏ         llama3:M/K/K/K/M qwen7b:M/M/M/M/M llama31:M/M/M/M/K gemma12:M/M/M/M/M qwen32:M/K/K/M/K
+   P24 Bẫy: không quy định    llama3:K/M/M/M/M qwen7b:M/M/M/M/M llama31:M/M/M/M/M gemma12:M/M/M/M/M qwen32:M/M/M/M/M
+   C073 Bẫy: đã bãi bỏ         llama3:K/C/C/K/C qwen7b:K/M/M/K/M llama31:K/K/K/K/K gemma12:K/K/K/K/K qwen32:K/K/K/M/K
+   C074 Bẫy: đã bãi bỏ         llama3:K/C/C/C/C qwen7b:K/C/C/C/C llama31:M/K/K/C/M gemma12:K/C/C/K/M qwen32:K/C/C/K/M
+   C082 Bẫy: đã bãi bỏ         llama3:M/M/M/M/C qwen7b:M/K/K/M/K llama31:K/C/C/C/C gemma12:M/M/M/M/M qwen32:K/M/M/M/M
+   P25 Bẫy: đã bãi bỏ         llama3:K/C/C/C/C qwen7b:K/K/K/K/K llama31:K/C/C/K/C gemma12:K/C/C/K/M qwen32:K/C/C/K/C
+
+== Thời gian chạy can thiệp
+   llama3   1453 giây cho 156 câu (colab, ['Tesla T4'])
+   qwen7b   1306 giây cho 156 câu (colab, ['Tesla T4'])
+   llama31  1298 giây cho 156 câu (colab, ['Tesla T4'])
+   gemma12  5485 giây cho 156 câu (kaggle, ['Tesla T4', 'Tesla T4'])
+   qwen32   3536 giây cho 156 câu (kaggle, ['Tesla T4', 'Tesla T4'])
