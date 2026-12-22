@@ -1,8 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this benchmark, please cite the paper."
+message: "If you use this benchmark, please cite this repository."
 title: "Reading or Remembering? A Clause-Level Benchmark of Amended Vietnamese Lending Regulations for Evaluating LLMs with and without Retrieval"
 authors:
-  - name: "TO BE FILLED BEFORE RELEASE"
+  - name: "Đỗ Ngọc Tường Vy"
+  - name: "Đặng Thị Kiều Oanh"
+  - name: "Ngô Thanh Tú"
+  - name: "Lê Hoàng Anh"
 version: "1.0"
-date-released: "2026-11-23"
+date-released: "2026-12-22"
 license: CC-BY-4.0

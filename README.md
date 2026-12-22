@@ -9,7 +9,7 @@ detected directly.
 This package holds the frozen question set, both retrieval corpora, the precomputed retrieval results, all model answers,
 the hand labels and the code that produces every number in the paper.
 
-> Status: private until the paper is submitted. Paper: *(add citation after acceptance)*.
+> Status: course project release (Group 6). The paper has not been published yet; see `CITATION.cff` to cite this repository.
 
 ## Contents at a glance
 

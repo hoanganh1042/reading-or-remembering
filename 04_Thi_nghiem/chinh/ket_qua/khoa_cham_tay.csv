@@ -1,4 +1,4 @@
-﻿ma,stt,nguoi_cham,ma_vy,stt_vy,model,condition,retriever,id,nhom_mau,ti_le_mau,nhan_may
+﻿ma,stt,nguoi_cham,ma_cu,stt_cu,model,condition,retriever,id,nhom_mau,ti_le_mau,nhan_may
 M001,1,B,,,llama3,dung_khoan,,C026,goc_on_dinh,0.0526,Khác
 M002,2,B,V050,50,llama31,rag_B,bge,T019,goc_da_sua,0.5,Mới
 M003,3,B,,,llama3,rag_A,bge,P21_V2,viet_lai_da_sua,0.0909,Mới
