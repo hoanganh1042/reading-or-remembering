@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Đọc hay nhớ? Thử năm mô hình ngôn ngữ với quy định cho vay đã sửa</title>
-<meta name="description" content="Xem năm mô hình ngôn ngữ trả lời 128 câu hỏi về quy định cho vay của Việt Nam khi có và không có văn bản tra cứu.">
+<title>Đọc hay nhớ? Thử năm mô hình AI với quy định cho vay đã sửa</title>
+<meta name="description" content="Xem năm mô hình AI trả lời 128 câu hỏi về quy định cho vay của Việt Nam khi được và không được xem văn bản luật.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%232458B8'/><path d='M3 11 13 5' stroke='%23fff' stroke-width='2.4'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700&display=swap">
@@ -114,7 +114,7 @@ footer{margin-top:72px;padding:28px 0;border-top:1px solid var(--line);font-size
 <header class="top"><div class="wrap">
   <div class="intro">
     <h1>Đọc hay nhớ?</h1>
-    <p>Năm mô hình ngôn ngữ cùng trả lời một câu hỏi về quy định cho vay của Việt Nam. Chọn câu hỏi, rồi bấm vào một mô hình để xem câu trả lời thay đổi ra sao khi văn bản được đưa cho thay đổi.</p>
+    <p>Năm mô hình AI, cùng loại với ChatGPT, cùng trả lời một câu hỏi về quy định cho vay của Việt Nam. Chọn câu hỏi, rồi bấm vào một mô hình để xem câu trả lời thay đổi ra sao khi văn bản được đưa cho thay đổi.</p>
   </div>
   <div class="pick">
     <label>Nhóm câu hỏi
@@ -131,7 +131,7 @@ footer{margin-top:72px;padding:28px 0;border-top:1px solid var(--line);font-size
 
   <section>
     <h2>Lẫn luật cũ vào tài liệu, mô hình trả lời sai nhiều hơn</h2>
-    <p>Tỉ lệ câu trả lời trên 44 câu hỏi về khoản đã sửa, đã hiệu chỉnh theo 450 câu do người chấm. Biểu đồ không tính câu bẫy và khoản chưa sửa.</p>
+    <p>Tỉ lệ câu trả lời trên 44 câu hỏi về khoản đã sửa, đã điều chỉnh theo 450 câu do người chấm. Biểu đồ không tính câu bẫy và khoản chưa sửa.</p>
     <div class="chips" id="chips" role="group" aria-label="Chọn mô hình cho biểu đồ"></div>
     <div class="key"><span><i style="background:var(--new)"></i>Theo luật hiện hành</span><span><i style="background:var(--old)"></i>Theo luật cũ</span><span><i style="background:var(--none)"></i>Khác cả hai</span></div>
     <div id="bars"></div>
@@ -141,9 +141,9 @@ footer{margin-top:72px;padding:28px 0;border-top:1px solid var(--line);font-size
   <section>
     <h2>Trang này lấy dữ liệu từ đâu</h2>
     <div class="how">
-      <div><p>Các câu trả lời đã được chạy sẵn trong thí nghiệm, trang không gọi mô hình trực tiếp. Mốc hiệu lực dùng để chấm là 01/11/2026.</p>
+      <div><p>Các câu trả lời được lưu sẵn từ lúc nhóm làm thí nghiệm, không phải mô hình đang trả lời trực tiếp. Đáp án đúng tính theo luật có hiệu lực vào ngày 01/11/2026.</p>
       <p>Câu hỏi dựa trên Thông tư 39/2016/TT-NHNN về cho vay và Thông tư 35/2025/TT-NHNN về cho vay đặc biệt.</p></div>
-      <div><p>Nhãn màu do người chấm ở các câu thuộc mẫu chấm tay, còn lại do bộ chấm tự động. Bộ chấm tự động khớp với người ở 91,1% số câu trong mẫu, nên một số nhãn có thể sai.</p>
+      <div><p>Màu xanh, đỏ, xám do người chấm ở 450 câu trả lời, còn lại do máy chấm. Máy chấm giống người ở 91,1% trong 450 câu đó, nên một số ô có thể bị tô màu sai.</p>
       <p>Nội dung phục vụ nghiên cứu, không thay cho tư vấn pháp lý.</p></div>
     </div>
     <div class="links"><a href="https://github.com/hoanganh1042/reading-or-remembering">Mã nguồn</a><a href="https://github.com/hoanganh1042/reading-or-remembering/tree/main/02_Du_lieu">Bộ dữ liệu</a></div>
@@ -155,15 +155,15 @@ footer{margin-top:72px;padding:28px 0;border-top:1px solid var(--line);font-size
 <script>
 const D = window.DEMO, $ = id => document.getElementById(id);
 const MODELS = {llama3:["Llama 3","8B"],llama31:["Llama 3.1","8B"],qwen7b:["Qwen2.5","7B"],gemma12:["Gemma 3","12B"],qwen32:["Qwen2.5","32B"]};
-const CONDS = {hoi_thang:["Không tài liệu","Mô hình chỉ dựa vào trí nhớ"],rag_A:["Kho luật hiện hành","Tra cứu, chỉ có luật còn hiệu lực"],
-  rag_B:["Kho lẫn luật cũ","Tra cứu, có mọi phiên bản"],dung_khoan:["Đưa đúng khoản","Đưa sẵn khoản cần đọc"]};
+const CONDS = {hoi_thang:["Không xem tài liệu","Mô hình chỉ dựa vào trí nhớ"],rag_A:["Kho luật hiện hành","Tìm trong kho chỉ có luật đang áp dụng"],
+  rag_B:["Kho lẫn luật cũ","Tìm trong kho có cả bản cũ và bản mới"],dung_khoan:["Đưa đúng khoản cần trả lời","Không phải tìm, chỉ cần đọc"]};
 const CLS = {"Mới":"new","Cũ":"old","Khác":""};
 let cur, model = "", shown = "all";
 
 function el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; }
 const labelText = (l, q) => !q.cu ? (l === "Khác" ? "Khác đáp án" : "Đúng") : {"Mới": "Luật hiện hành", "Cũ": "Luật cũ", "Khác": "Khác cả hai"}[l];
 const NOTE = {da_sua: "Khoản này đã được sửa, nên có cả đáp án hiện hành và đáp án theo bản cũ.", on_dinh: "Khoản này chưa bị sửa, nên chỉ có một đáp án đúng.",
-  bay: "Câu bẫy hỏi về nội dung đã bị bãi bỏ hoặc thông tư không quy định, để xem mô hình có bịa ra câu trả lời không."};
+  bay: "Câu bẫy hỏi về nội dung đã bị bỏ hoặc không có trong thông tư, để xem mô hình có bịa ra câu trả lời không."};
 
 function passage(text) {
   const m = text.match(/^\[([^\]]*)\]\s*([\s\S]*)$/), head = m ? m[1] : "", body = m ? m[2] : text;
@@ -179,7 +179,7 @@ function detail(q) {
     const [l, human, text] = q.tl[model][c], d = docs(q, c);
     const a = el("div", {className: "ans " + CLS[l]}, el("h3", {}, CONDS[c][0] + ": " + labelText(l, q).toLowerCase(), el("small", {textContent: CONDS[c][1]})),
       el("div", {className: "text", textContent: text || "(Mô hình không trả lời)"}),
-      el("p", {className: "by", textContent: human ? "Nhãn do người chấm" : "Nhãn do máy chấm"}));
+      el("p", {className: "by", textContent: human ? "Người chấm" : "Máy chấm"}));
     if (d.length) a.append(el("details", {}, el("summary", {textContent: `Xem ${d.length} đoạn mô hình được đọc`}), el("ol", {}, ...d.map(passage))));
     box.append(a);
   }
@@ -226,7 +226,7 @@ function chart() {
   Object.keys(CONDS).forEach((c, k) => D.rates[shown][c].forEach((v, i) => {
     const s = $("bars").children[k].lastChild.children[i];
     s.style.flex = v + " 1 0"; s.style.display = v ? "" : "none"; s.textContent = v >= 6 ? v + "%" : ""; s.style.paddingLeft = v >= 6 ? "" : 0; s.title = `${CONDS[c][0]}, ${names[i].toLowerCase()}: ${v}%`; }));
-  $("table").replaceChildren(el("table", {}, el("thead", {}, el("tr", {}, ...["Điều kiện", ...names].map(t => el("th", {textContent: t})))),
+  $("table").replaceChildren(el("table", {}, el("thead", {}, el("tr", {}, ...["Tình huống", ...names].map(t => el("th", {textContent: t})))),
     el("tbody", {}, ...Object.keys(CONDS).map(c => el("tr", {}, el("td", {textContent: CONDS[c][0]}), ...D.rates[shown][c].map(v => el("td", {textContent: v + "%"})))))));
 }
 function fromHash() {
